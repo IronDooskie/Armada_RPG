@@ -14,6 +14,10 @@ config/name="3D Game retry"
 run/main_scene="uid://bb8j3mb7bd5m4"
 config/features=PackedStringArray("4.5", "Forward Plus")
 
+[autoload]
+
+GameState="*res://Scripts/Autoload/game_state.gd"
+
 [filesystem]
 
 import/blender/enabled=false
