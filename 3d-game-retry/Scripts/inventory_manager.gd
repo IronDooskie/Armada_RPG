@@ -1,29 +1,30 @@
 extends Node
 
-signal inventory_changed
-
 const INVENTORY_SIZE = 20
 
-var standard_kit_issued := false
-var inventory: Array[ItemData] = []
-var equipment: Dictionary = {}
+# The actual data now lives in GameState (so it survives scene changes).
+# These "properties" just point to it, so the rest of this script
+# (and the HUD, Quartermaster, etc.) can keep working exactly as before.
+var inventory: Array[ItemData]:
+	get:
+		return GameState.inventory
 
+var equipment: Dictionary:
+	get:
+		return GameState.equipment
 
-func _ready() -> void:
-	# Create 20 empty inventory slots
-	inventory.resize(INVENTORY_SIZE)
-
-	# Create empty equipment slots
-	for slot in ItemData.EquipmentSlot.values():
-		if slot != ItemData.EquipmentSlot.NONE:
-			equipment[slot] = null
+var standard_kit_issued: bool:
+	get:
+		return GameState.standard_kit_issued
+	set(value):
+		GameState.standard_kit_issued = value
 
 
 func add_item(item: ItemData) -> bool:
 	for i in range(inventory.size()):
 		if inventory[i] == null:
 			inventory[i] = item
-			inventory_changed.emit()
+			GameState.inventory_changed.emit()
 			return true
 
 	return false
@@ -61,5 +62,5 @@ func equip_item(inventory_index: int) -> bool:
 	equipment[item.equipment_slot] = item
 	inventory[inventory_index] = null
 
-	inventory_changed.emit()
+	GameState.inventory_changed.emit()
 	return true

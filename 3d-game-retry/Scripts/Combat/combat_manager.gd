@@ -1,14 +1,20 @@
 extends Node
 
 @onready var combat_panel: Control = $CombatUI/CombatPanel
-@onready var tactical_grid = get_tree().get_first_node_in_group("tactical_grid")
+# These look up the CURRENT player and grid every time they're used,
+# so they keep working after the level changes.
+var tactical_grid:
+	get:
+		return get_tree().get_first_node_in_group("tactical_grid")
+var player:
+	get:
+		return get_tree().get_first_node_in_group("player")
 @onready var turn_label: Label = $CombatUI/CombatPanel/HBoxContainer/VBoxContainer/TurnLabel
 @onready var action_points_label: Label = $CombatUI/CombatPanel/HBoxContainer/VBoxContainer/ActionPointsLabel
 @onready var end_turn_button: Button = $CombatUI/CombatPanel/HBoxContainer/EndTurnButton
 @onready var move_button: Button = $CombatUI/CombatPanel/HBoxContainer/MoveButton
 @onready var shoot_button: Button = $CombatUI/CombatPanel/HBoxContainer/ShootButton
 @onready var combat_alert: Control = $CombatUI/CombatAlert
-@onready var player = get_tree().get_first_node_in_group("player")
 @onready var combat_interference: Control = $CombatUI/CombatInterference
 
 

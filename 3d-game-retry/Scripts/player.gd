@@ -39,7 +39,13 @@ var tactical_path_index: int = 0
 var tactical_move_speed: float = 6.0
 var is_in_low_cover: bool = false
 @export var max_health: float = 100.0
-var current_health: float = 100.0
+
+var current_health: float:
+	get:
+		return GameState.current_health
+	set(value):
+		GameState.current_health = value
+
 @export var combat_move_range: float = 8.0
 var movement_marker_scene: PackedScene = preload("res://Scenes/Combat/movement_marker.tscn")
 var movement_marker: Node3D
@@ -47,13 +53,12 @@ var preview_mesh := ImmediateMesh.new()
 var preview_material := StandardMaterial3D.new()
 
 func _ready():
-	current_health = max_health
 	$MovementPreview.mesh = preview_mesh
-	inventory_manager.inventory_changed.connect(update_weapon_model)
+	GameState.inventory_changed.connect(update_weapon_model)
 	update_weapon_model()
 
 	movement_marker = movement_marker_scene.instantiate()
-	get_tree().current_scene.add_child.call_deferred(movement_marker)
+	get_parent().add_child.call_deferred(movement_marker)
 	movement_marker.visible = false
 	preview_material.albedo_color = Color("#168BFF")
 	preview_material.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED

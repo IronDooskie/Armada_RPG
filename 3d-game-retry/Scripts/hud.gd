@@ -1,6 +1,12 @@
 extends Control
-@onready var player = $"../SubViewportContainer/SubViewport/Spaceship/Player"
-@onready var inventory_manager = player.get_node("InventoryManager")
+# These look up the CURRENT player every time they're used,
+# so they keep working after the level changes.
+var player:
+	get:
+		return get_tree().get_first_node_in_group("player")
+var inventory_manager:
+	get:
+		return player.get_node("InventoryManager")
 @onready var inventory_grid = $Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/InventoryGrid
 @onready var gear_panel = $Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/GearPanel
 
@@ -24,8 +30,8 @@ func _ready():
 	item_context_menu.add_item("Equip", 0)
 	inventory_tab.pressed.connect(show_inventory)
 	gear_tab.pressed.connect(show_gear)
-	inventory_manager.inventory_changed.connect(refresh_inventory)
-	inventory_manager.inventory_changed.connect(refresh_equipment)
+	GameState.inventory_changed.connect(refresh_inventory)
+	GameState.inventory_changed.connect(refresh_equipment)
 
 	refresh_inventory()
 	refresh_equipment()

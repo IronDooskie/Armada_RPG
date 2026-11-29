@@ -16,11 +16,13 @@ func _ready() -> void:
 
 func start_work_cycle() -> void:
 	await get_tree().create_timer(6.0).timeout
+	if not is_inside_tree(): return
 
 	while true:
 		# Wait until the player leaves
 		while interacting:
 			await get_tree().process_frame
+			if not is_inside_tree(): return
 
 		# Start working
 		animation_player.play("Fixing_Kneeling")
@@ -28,6 +30,7 @@ func start_work_cycle() -> void:
 		# Watch for the animation to finish or an interaction
 		while animation_player.current_animation == "Fixing_Kneeling" and animation_player.is_playing() and not interacting:
 			await get_tree().process_frame
+			if not is_inside_tree(): return
 
 		# If interrupted, wait for the player to leave
 		if interacting:
@@ -37,7 +40,7 @@ func start_work_cycle() -> void:
 		animation_player.play("Idle")
 
 		await get_tree().create_timer(6.0).timeout
-
+		if not is_inside_tree(): return
 
 func interact(player_node: Node3D) -> void:
 	interacting = true
