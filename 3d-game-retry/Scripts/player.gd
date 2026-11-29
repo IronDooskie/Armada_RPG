@@ -53,6 +53,7 @@ var preview_mesh := ImmediateMesh.new()
 var preview_material := StandardMaterial3D.new()
 
 func _ready():
+	print("NEW PLAYER READY")
 	$MovementPreview.mesh = preview_mesh
 	GameState.inventory_changed.connect(update_weapon_model)
 	update_weapon_model()
@@ -62,7 +63,10 @@ func _ready():
 	movement_marker.visible = false
 	preview_material.albedo_color = Color("#168BFF")
 	preview_material.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
-
+	set_process_input(true)
+	set_process_unhandled_input(true)
+	print("PLAYER INPUT ENABLED: ", is_processing_input())
+	print("PLAYER UNHANDLED INPUT ENABLED: ", is_processing_unhandled_input())
 
 func update_weapon_model():
 	var equipped_weapon = inventory_manager.equipment[ItemData.EquipmentSlot.MAIN_HAND]
@@ -248,6 +252,7 @@ func process_tactical_movement(delta: float) -> void:
 
 
 func _physics_process(delta: float) -> void:
+	#print("PLAYER PHYSICS RUNNING")
 	if is_in_combat and combat_manager.current_player_action == combat_manager.PlayerAction.MOVE:
 		var camera = get_viewport().get_camera_3d()
 		var mouse_position = get_viewport().get_mouse_position()
