@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dmv0hs0ivnx25"
+path="res://.godot/imported/of_black_knight.obj-7391e29439c90e19a93a0f4a792224fa.mesh"
+
+[deps]
+
+files=["res://.godot/imported/of_black_knight.obj-7391e29439c90e19a93a0f4a792224fa.mesh"]
+
+source_file="res://Assets/Characters/psx/PSX_Characters_Sampler/models/of_black_knight/of_black_knight.obj"
+dest_files=["res://.godot/imported/of_black_knight.obj-7391e29439c90e19a93a0f4a792224fa.mesh", "res://.godot/imported/of_black_knight.obj-7391e29439c90e19a93a0f4a792224fa.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

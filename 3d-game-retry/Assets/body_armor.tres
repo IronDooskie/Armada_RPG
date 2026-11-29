@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=3 format=3 uid="uid://bw0fve73mwhng"]
+
+[ext_resource type="Script" uid="uid://lb8s5ty0ic5v" path="res://Scripts/item_data.gd" id="1_li0x1"]
+[ext_resource type="Texture2D" uid="uid://dqu0xtrlbowe5" path="res://Assets/sci-fi armor.png" id="1_nm867"]
+
+[resource]
+script = ExtResource("1_li0x1")
+item_name = "Body Armor"
+item_icon = ExtResource("1_nm867")
+equipment_slot = 2
+metadata/_custom_type_script = "uid://lb8s5ty0ic5v"

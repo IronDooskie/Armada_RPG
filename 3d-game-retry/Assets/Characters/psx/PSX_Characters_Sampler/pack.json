@@ -1,0 +1,3390 @@
+{
+ "schema": "csaf-poly3d-pack/1",
+ "id": "p3-psx-characters-00-free-sampler",
+ "name": "PSX Characters Sampler - 28 free low-poly characters",
+ "line": "A1-sampler",
+ "version": "1.20.0",
+ "theme": "a free sampler of the PSX character family: one character from each paid pack (survival horror, fantasy, occult horror, modern military, medieval townsfolk, sci-fi horror, supernatural horror, sci-fi colony, orc and goblin, police, Christmas, infected and zombie, modern city, asylum horror, summer camp horror, post-apocalyptic, crime syndicate, WW2, retro FPS enemies, dark fantasy, plague village, royal court, containment facility, slasher horror, Japanese horror, post-Soviet, exclusion zone, Soviet industrial)",
+ "style": "PlayStation 1 era, hand painted 256 px textures (each character keeps its own pack's style)",
+ "texture": 256,
+ "trisBudget": 1500,
+ "generatedAt": "2026-11-23T04:36:14.748Z",
+ "counts": {
+  "bases": 28,
+  "skins": 85,
+  "entities": 85,
+  "clipsPerBase": 46
+ },
+ "entities": [
+  {
+   "id": "surv_mechanic",
+   "kind": "human",
+   "name": "Mechanic",
+   "tris": 1497,
+   "verts": 747,
+   "bones": 53,
+   "clips": 46,
+   "clipNames": [
+    "A_TPose",
+    "Crouch_Fwd_Loop",
+    "Crouch_Idle_Loop",
+    "Dance_Loop",
+    "Death01",
+    "Driving_Loop",
+    "Fixing_Kneeling",
+    "Hit_Chest",
+    "Hit_Head",
+    "Idle_Loop",
+    "Idle_Talking_Loop",
+    "Idle_Torch_Loop",
+    "Interact",
+    "Jog_Fwd_Loop",
+    "Jump_Land",
+    "Jump_Loop",
+    "Jump_Start",
+    "PickUp_Table",
+    "Pistol_Aim_Down",
+    "Pistol_Aim_Neutral",
+    "Pistol_Aim_Up",
+    "Pistol_Idle_Loop",
+    "Pistol_Reload",
+    "Pistol_Shoot",
+    "Punch_Cross",
+    "Punch_Enter",
+    "Punch_Jab",
+    "Push_Loop",
+    "Roll",
+    "Roll_RM",
+    "Sitting_Enter",
+    "Sitting_Exit",
+    "Sitting_Idle_Loop",
+    "Sitting_Talking_Loop",
+    "Spell_Simple_Enter",
+    "Spell_Simple_Exit",
+    "Spell_Simple_Idle_Loop",
+    "Spell_Simple_Shoot",
+    "Sprint_Loop",
+    "Swim_Fwd_Loop",
+    "Swim_Idle_Loop",
+    "Sword_Attack",
+    "Sword_Attack_RM",
+    "Sword_Idle",
+    "Walk_Formal_Loop",
+    "Walk_Loop"
+   ],
+   "skins": 4,
+   "texture": 256,
+   "files": [
+    {
+     "path": "models/surv_mechanic/textures/surv_mechanic_skin0.png",
+     "bytes": 66564,
+     "sha256": "c1b7518e404b360657c6ba0ee6746d6c091423bb824bca0184659b0e80c5406a"
+    },
+    {
+     "path": "models/surv_mechanic/textures/surv_mechanic_skin1.png",
+     "bytes": 60238,
+     "sha256": "55a8423fa5ae273fed5fdf356e550e35719594321e76d65cfc878765eef43190"
+    },
+    {
+     "path": "models/surv_mechanic/textures/surv_mechanic_skin2.png",
+     "bytes": 59473,
+     "sha256": "db2db836a546bcc24d579166216d85295a5e296a2f6e9da60f043ce6a0b37f88"
+    },
+    {
+     "path": "models/surv_mechanic/textures/surv_mechanic_skin3.png",
+     "bytes": 53195,
+     "sha256": "51be1d580a44f37409afa1823e79cf5c13750e682ab9e6cda768e22f8acd36d0"
+    },
+    {
+     "path": "models/surv_mechanic/surv_mechanic_skin0.glb",
+     "bytes": 2595632,
+     "sha256": "f534321f365ba7ccb53d357330cd01027a827a775c620e8b6693ef5c8f94f742"
+    },
+    {
+     "path": "models/surv_mechanic/surv_mechanic_skin1.glb",
+     "bytes": 152644,
+     "sha256": "402ed68d54914adaac7a0ba19e51d01cd337e25faebe98ad1f026b262fcf550f"
+    },
+    {
+     "path": "models/surv_mechanic/surv_mechanic_skin2.glb",
+     "bytes": 151880,
+     "sha256": "be2b861c010f8c080bc8c47b67056f64ede5e539c8c03f8e601f569dd39c18a5"
+    },
+    {
+     "path": "models/surv_mechanic/surv_mechanic_skin3.glb",
+     "bytes": 145600,
+     "sha256": "a0715ff4c85ad0aa9f9d5b052767cb60cd6fbd88b655039da114cb4eaa260006"
+    },
+    {
+     "path": "models/surv_mechanic/surv_mechanic.fbx",
+     "bytes": 13083372,
+     "sha256": "85880829da942ff04d4328f41437aca85fd11df83c5c0eef04025c79b982d894"
+    },
+    {
+     "path": "models/surv_mechanic/surv_mechanic.obj",
+     "bytes": 121789,
+     "sha256": "b0c43abe0904bfcf7e4340c8fca4d22e08378d084d9a6f7d1542124a715a8432"
+    },
+    {
+     "path": "models/surv_mechanic/surv_mechanic.mtl",
+     "bytes": 260,
+     "sha256": "e15a354e875e656a0b9c583ad6eaef9200630b232790e85067644128b53eb6b5"
+    },
+    {
+     "path": "blender_source/surv_mechanic.blend",
+     "bytes": 11454756,
+     "sha256": "22b14807fa8fe84e344dc1d0c1d2e3b374a1b3c1b78aa421261080e28e087795"
+    }
+   ],
+   "fromPack": {
+    "name": "Last Shift",
+    "folder": "LastShiftSurvivors",
+    "packId": "p3-last-shift-14-psx-survival-horror-survivors",
+    "url": "https://csaf.itch.io/last-shift-psx-survivors",
+    "theme": "survival horror",
+    "basesInPack": 13,
+    "entitiesInPack": 52
+   }
+  },
+  {
+   "id": "iv_knight",
+   "kind": "human",
+   "name": "Knight",
+   "tris": 1499,
+   "verts": 746,
+   "bones": 53,
+   "clips": 46,
+   "clipNames": [
+    "A_TPose",
+    "Crouch_Fwd_Loop",
+    "Crouch_Idle_Loop",
+    "Dance_Loop",
+    "Death01",
+    "Driving_Loop",
+    "Fixing_Kneeling",
+    "Hit_Chest",
+    "Hit_Head",
+    "Idle_Loop",
+    "Idle_Talking_Loop",
+    "Idle_Torch_Loop",
+    "Interact",
+    "Jog_Fwd_Loop",
+    "Jump_Land",
+    "Jump_Loop",
+    "Jump_Start",
+    "PickUp_Table",
+    "Pistol_Aim_Down",
+    "Pistol_Aim_Neutral",
+    "Pistol_Aim_Up",
+    "Pistol_Idle_Loop",
+    "Pistol_Reload",
+    "Pistol_Shoot",
+    "Punch_Cross",
+    "Punch_Enter",
+    "Punch_Jab",
+    "Push_Loop",
+    "Roll",
+    "Roll_RM",
+    "Sitting_Enter",
+    "Sitting_Exit",
+    "Sitting_Idle_Loop",
+    "Sitting_Talking_Loop",
+    "Spell_Simple_Enter",
+    "Spell_Simple_Exit",
+    "Spell_Simple_Idle_Loop",
+    "Spell_Simple_Shoot",
+    "Sprint_Loop",
+    "Swim_Fwd_Loop",
+    "Swim_Idle_Loop",
+    "Sword_Attack",
+    "Sword_Attack_RM",
+    "Sword_Idle",
+    "Walk_Formal_Loop",
+    "Walk_Loop"
+   ],
+   "skins": 3,
+   "texture": 256,
+   "files": [
+    {
+     "path": "models/iv_knight/textures/iv_knight_skin0.png",
+     "bytes": 84780,
+     "sha256": "f4777c1effa1a8247815c67bd00ed1389e7fe5759e53c34daa8d1791d3856a80"
+    },
+    {
+     "path": "models/iv_knight/textures/iv_knight_skin1.png",
+     "bytes": 86933,
+     "sha256": "fa192f1bda06defee54b16fee345290ad7efeca9679e36d010031f13295c0c6d"
+    },
+    {
+     "path": "models/iv_knight/textures/iv_knight_skin2.png",
+     "bytes": 86702,
+     "sha256": "189d2c56d46a73f4e171271a8c773ae8d1b9dc34a036c66b9d8be3a46b73555e"
+    },
+    {
+     "path": "models/iv_knight/iv_knight_skin0.glb",
+     "bytes": 2616168,
+     "sha256": "dfc8a9c6b951a1e86973bdd90a4ae992a2d7a4744064b8eacc6406d0e58c800b"
+    },
+    {
+     "path": "models/iv_knight/iv_knight_skin1.glb",
+     "bytes": 181616,
+     "sha256": "e9c59d1e424e5feb83494dc9fec00ee3ebda7e84914f713b4587a6cf147c5918"
+    },
+    {
+     "path": "models/iv_knight/iv_knight_skin2.glb",
+     "bytes": 181384,
+     "sha256": "b45baa06cb57c2689044b2de5ccdbb6e7003fc68d058a12d5885e91ff9dd2163"
+    },
+    {
+     "path": "models/iv_knight/iv_knight.fbx",
+     "bytes": 13082988,
+     "sha256": "dee39c1633ec87220a61cefae4bb96f19305d4817d7f0d98d00f5b5f093de066"
+    },
+    {
+     "path": "models/iv_knight/iv_knight.obj",
+     "bytes": 122748,
+     "sha256": "12a919ad80709aee23d511594203fe466507f37316484af4cdc7b54cae80d7fb"
+    },
+    {
+     "path": "models/iv_knight/iv_knight.mtl",
+     "bytes": 252,
+     "sha256": "e02fb41ef3105102e79eeef3b81ba6829a06a5b53f3fe9302aa7ed6724eb5401"
+    },
+    {
+     "path": "blender_source/iv_knight.blend",
+     "bytes": 11472586,
+     "sha256": "4d2d217071d1a7dc3e4b3c97c6323bf190d6e13a0e81838ca48ed902f24c7107"
+    }
+   ],
+   "fromPack": {
+    "name": "Ironvale",
+    "folder": "IronvaleAdventurers",
+    "packId": "p3-ironvale-14-psx-fantasy-adventurers",
+    "url": "https://csaf.itch.io/ironvale-psx-fantasy-adventurers",
+    "theme": "fantasy",
+    "basesInPack": 14,
+    "entitiesInPack": 42
+   }
+  },
+  {
+   "id": "cg_high_priest",
+   "kind": "human",
+   "name": "High priest",
+   "tris": 1495,
+   "verts": 748,
+   "bones": 53,
+   "clips": 46,
+   "clipNames": [
+    "A_TPose",
+    "Crouch_Fwd_Loop",
+    "Crouch_Idle_Loop",
+    "Dance_Loop",
+    "Death01",
+    "Driving_Loop",
+    "Fixing_Kneeling",
+    "Hit_Chest",
+    "Hit_Head",
+    "Idle_Loop",
+    "Idle_Talking_Loop",
+    "Idle_Torch_Loop",
+    "Interact",
+    "Jog_Fwd_Loop",
+    "Jump_Land",
+    "Jump_Loop",
+    "Jump_Start",
+    "PickUp_Table",
+    "Pistol_Aim_Down",
+    "Pistol_Aim_Neutral",
+    "Pistol_Aim_Up",
+    "Pistol_Idle_Loop",
+    "Pistol_Reload",
+    "Pistol_Shoot",
+    "Punch_Cross",
+    "Punch_Enter",
+    "Punch_Jab",
+    "Push_Loop",
+    "Roll",
+    "Roll_RM",
+    "Sitting_Enter",
+    "Sitting_Exit",
+    "Sitting_Idle_Loop",
+    "Sitting_Talking_Loop",
+    "Spell_Simple_Enter",
+    "Spell_Simple_Exit",
+    "Spell_Simple_Idle_Loop",
+    "Spell_Simple_Shoot",
+    "Sprint_Loop",
+    "Swim_Fwd_Loop",
+    "Swim_Idle_Loop",
+    "Sword_Attack",
+    "Sword_Attack_RM",
+    "Sword_Idle",
+    "Walk_Formal_Loop",
+    "Walk_Loop"
+   ],
+   "skins": 3,
+   "texture": 256,
+   "files": [
+    {
+     "path": "models/cg_high_priest/textures/cg_high_priest_skin0.png",
+     "bytes": 63288,
+     "sha256": "e18891e94674eef2b54b230c40ed8fb37568ad1d9fa221f654b2a360d97ae2aa"
+    },
+    {
+     "path": "models/cg_high_priest/textures/cg_high_priest_skin1.png",
+     "bytes": 61033,
+     "sha256": "d158b762a237f20403e67b2cf0419dd270761b2276a45ddf63680113ec8194e9"
+    },
+    {
+     "path": "models/cg_high_priest/textures/cg_high_priest_skin2.png",
+     "bytes": 61784,
+     "sha256": "480193bfeb5ebf01ceb078bc7fb1c592e79b68225750dffc9d5e6cf539639eb5"
+    },
+    {
+     "path": "models/cg_high_priest/cg_high_priest_skin0.glb",
+     "bytes": 2593908,
+     "sha256": "fc3db9184ba73c59e9ca289a8047ce0bfeaef5caf0622bac99ea815ba0bd77b3"
+    },
+    {
+     "path": "models/cg_high_priest/cg_high_priest_skin1.glb",
+     "bytes": 154992,
+     "sha256": "b0b5b7890b2367de76ea581368e04d9d58989b03b55d28eddfeb247de8b85f80"
+    },
+    {
+     "path": "models/cg_high_priest/cg_high_priest_skin2.glb",
+     "bytes": 155740,
+     "sha256": "dd7f6b0cbb43a2bff50ecfe553f732c2d6228a154a7c46810e7703957136e9ea"
+    },
+    {
+     "path": "models/cg_high_priest/cg_high_priest.fbx",
+     "bytes": 13084188,
+     "sha256": "3f7fccfcde82934ea9b661bf9a49ecf34bbf8fa4010d5cd9ee4899a5816053dc"
+    },
+    {
+     "path": "models/cg_high_priest/cg_high_priest.obj",
+     "bytes": 122856,
+     "sha256": "46ee9c829b4d9494f534c19a47554d7a7074ba9bde55e0d539b49526e0e9398c"
+    },
+    {
+     "path": "models/cg_high_priest/cg_high_priest.mtl",
+     "bytes": 262,
+     "sha256": "76b619481868d3afdd6e003d6ac0a1eb636e6dabb0caf97b06e5767fdbbac57f"
+    },
+    {
+     "path": "blender_source/cg_high_priest.blend",
+     "bytes": 11441674,
+     "sha256": "14cf012ca49c6d85f94972392286d8d631e81feb83309f77ab62228f4848a699"
+    }
+   ],
+   "fromPack": {
+    "name": "Hollow Congregation",
+    "folder": "HollowCongregation",
+    "packId": "p3-hollow-congregation-14-psx-cultists-and-occult-figures",
+    "url": "https://csaf.itch.io/hollow-congregation-psx-cultists",
+    "theme": "occult horror",
+    "basesInPack": 14,
+    "entitiesInPack": 42
+   }
+  },
+  {
+   "id": "fv_rifleman",
+   "kind": "human",
+   "name": "Rifleman",
+   "tris": 1496,
+   "verts": 748,
+   "bones": 53,
+   "clips": 46,
+   "clipNames": [
+    "A_TPose",
+    "Crouch_Fwd_Loop",
+    "Crouch_Idle_Loop",
+    "Dance_Loop",
+    "Death01",
+    "Driving_Loop",
+    "Fixing_Kneeling",
+    "Hit_Chest",
+    "Hit_Head",
+    "Idle_Loop",
+    "Idle_Talking_Loop",
+    "Idle_Torch_Loop",
+    "Interact",
+    "Jog_Fwd_Loop",
+    "Jump_Land",
+    "Jump_Loop",
+    "Jump_Start",
+    "PickUp_Table",
+    "Pistol_Aim_Down",
+    "Pistol_Aim_Neutral",
+    "Pistol_Aim_Up",
+    "Pistol_Idle_Loop",
+    "Pistol_Reload",
+    "Pistol_Shoot",
+    "Punch_Cross",
+    "Punch_Enter",
+    "Punch_Jab",
+    "Push_Loop",
+    "Roll",
+    "Roll_RM",
+    "Sitting_Enter",
+    "Sitting_Exit",
+    "Sitting_Idle_Loop",
+    "Sitting_Talking_Loop",
+    "Spell_Simple_Enter",
+    "Spell_Simple_Exit",
+    "Spell_Simple_Idle_Loop",
+    "Spell_Simple_Shoot",
+    "Sprint_Loop",
+    "Swim_Fwd_Loop",
+    "Swim_Idle_Loop",
+    "Sword_Attack",
+    "Sword_Attack_RM",
+    "Sword_Idle",
+    "Walk_Formal_Loop",
+    "Walk_Loop"
+   ],
+   "skins": 3,
+   "texture": 256,
+   "files": [
+    {
+     "path": "models/fv_rifleman/textures/fv_rifleman_skin0.png",
+     "bytes": 73605,
+     "sha256": "5b14383b87e26832f3c72a35c01f436869768342a4ff7bc92df1b86b3586a177"
+    },
+    {
+     "path": "models/fv_rifleman/textures/fv_rifleman_skin1.png",
+     "bytes": 72107,
+     "sha256": "3610e6a7128877bdfa5907b0c2a02435b3c5fe4e32aa61ac272b462492564079"
+    },
+    {
+     "path": "models/fv_rifleman/textures/fv_rifleman_skin2.png",
+     "bytes": 68021,
+     "sha256": "4b2c356277f7b64fe3c89a89a0e9d45e8d68a55065f7e3cb02f04ab3e8cb64a2"
+    },
+    {
+     "path": "models/fv_rifleman/fv_rifleman_skin0.glb",
+     "bytes": 2604600,
+     "sha256": "95004e8b4f6ebb7c9eb6d3a30d5a6988a453c7436eacd55c73f30d4bc9c3fac0"
+    },
+    {
+     "path": "models/fv_rifleman/fv_rifleman_skin1.glb",
+     "bytes": 166416,
+     "sha256": "39a3703a7f9d5e9d588ae620b6f715a6455b62925933b10e591d52fda073cdc1"
+    },
+    {
+     "path": "models/fv_rifleman/fv_rifleman_skin2.glb",
+     "bytes": 162332,
+     "sha256": "8655ebfac7502956be45db740ffcbf74d29817ef32eda252d85070a332a3d5a5"
+    },
+    {
+     "path": "models/fv_rifleman/fv_rifleman.fbx",
+     "bytes": 13083244,
+     "sha256": "39ab48d2c2b74e6222d69fdc3f4b5feed1816d72c9463240a117da76229b03b6"
+    },
+    {
+     "path": "models/fv_rifleman/fv_rifleman.obj",
+     "bytes": 123207,
+     "sha256": "9063af0740246cd08de8e6862546c919637cc8f577ac47d5f098b8ffdce7687f"
+    },
+    {
+     "path": "models/fv_rifleman/fv_rifleman.mtl",
+     "bytes": 256,
+     "sha256": "ed54840f0790a66615df6d3de686c236767619226dd74b864e06ad0b64cfce10"
+    },
+    {
+     "path": "blender_source/fv_rifleman.blend",
+     "bytes": 11461495,
+     "sha256": "1c9544becca26d053c3c615849e8b54e5ac0626c3112fa736653f637dd0e7e88"
+    }
+   ],
+   "fromPack": {
+    "name": "Fort Vale",
+    "folder": "FortVale",
+    "packId": "p3-fort-vale-14-psx-modern-soldiers-and-operators",
+    "url": "https://csaf.itch.io/fort-vale-psx-soldiers",
+    "theme": "modern military",
+    "basesInPack": 14,
+    "entitiesInPack": 42
+   }
+  },
+  {
+   "id": "gh_innkeeper",
+   "kind": "human",
+   "name": "Innkeeper",
+   "tris": 1497,
+   "verts": 750,
+   "bones": 53,
+   "clips": 46,
+   "clipNames": [
+    "A_TPose",
+    "Crouch_Fwd_Loop",
+    "Crouch_Idle_Loop",
+    "Dance_Loop",
+    "Death01",
+    "Driving_Loop",
+    "Fixing_Kneeling",
+    "Hit_Chest",
+    "Hit_Head",
+    "Idle_Loop",
+    "Idle_Talking_Loop",
+    "Idle_Torch_Loop",
+    "Interact",
+    "Jog_Fwd_Loop",
+    "Jump_Land",
+    "Jump_Loop",
+    "Jump_Start",
+    "PickUp_Table",
+    "Pistol_Aim_Down",
+    "Pistol_Aim_Neutral",
+    "Pistol_Aim_Up",
+    "Pistol_Idle_Loop",
+    "Pistol_Reload",
+    "Pistol_Shoot",
+    "Punch_Cross",
+    "Punch_Enter",
+    "Punch_Jab",
+    "Push_Loop",
+    "Roll",
+    "Roll_RM",
+    "Sitting_Enter",
+    "Sitting_Exit",
+    "Sitting_Idle_Loop",
+    "Sitting_Talking_Loop",
+    "Spell_Simple_Enter",
+    "Spell_Simple_Exit",
+    "Spell_Simple_Idle_Loop",
+    "Spell_Simple_Shoot",
+    "Sprint_Loop",
+    "Swim_Fwd_Loop",
+    "Swim_Idle_Loop",
+    "Sword_Attack",
+    "Sword_Attack_RM",
+    "Sword_Idle",
+    "Walk_Formal_Loop",
+    "Walk_Loop"
+   ],
+   "skins": 3,
+   "texture": 256,
+   "files": [
+    {
+     "path": "models/gh_innkeeper/textures/gh_innkeeper_skin0.png",
+     "bytes": 74388,
+     "sha256": "112d7307d3706c8629b796ef8b018465fd6efe26d7897effdb740b9aac54def7"
+    },
+    {
+     "path": "models/gh_innkeeper/textures/gh_innkeeper_skin1.png",
+     "bytes": 73785,
+     "sha256": "4c6ac008a8b6a2b89e500245080e064d20033a31133ea3580e97723feb94c016"
+    },
+    {
+     "path": "models/gh_innkeeper/textures/gh_innkeeper_skin2.png",
+     "bytes": 73469,
+     "sha256": "6ed2ee4d79ee87e61234b4c03aac437b980504081dedd428a28ac672d8756390"
+    },
+    {
+     "path": "models/gh_innkeeper/gh_innkeeper_skin0.glb",
+     "bytes": 2604144,
+     "sha256": "382a013d348677fa74c3cda33eda86401c68af612afc3854b3b807cb85c1f7e2"
+    },
+    {
+     "path": "models/gh_innkeeper/gh_innkeeper_skin1.glb",
+     "bytes": 166860,
+     "sha256": "72d56f1ad593090d72e391c4539e3af14b5d9939e10510e77cd1c1717488f455"
+    },
+    {
+     "path": "models/gh_innkeeper/gh_innkeeper_skin2.glb",
+     "bytes": 166544,
+     "sha256": "e5fa007e1a890784fc495758831c17e8e56416b0ade0875d6ca81e397b6355bd"
+    },
+    {
+     "path": "models/gh_innkeeper/gh_innkeeper.fbx",
+     "bytes": 13083452,
+     "sha256": "fd3985c999adee866fbe83009b8668cb3cd453983c399a5e1f01651d8be46c54"
+    },
+    {
+     "path": "models/gh_innkeeper/gh_innkeeper.obj",
+     "bytes": 122589,
+     "sha256": "b95798812f8d24f00fc1680b33faafa9b8c6e7d846e7ceba513b4649325eb7f9"
+    },
+    {
+     "path": "models/gh_innkeeper/gh_innkeeper.mtl",
+     "bytes": 258,
+     "sha256": "345e043ccd2d4d26aadbf8c12a6185acfda49db8d043ec187816798a6f6bdc5d"
+    },
+    {
+     "path": "blender_source/gh_innkeeper.blend",
+     "bytes": 11462527,
+     "sha256": "a7b3189e9a011ac37ffea6f38d2fa7e448efaf24506f6fe682e738f9ac05cc30"
+    }
+   ],
+   "fromPack": {
+    "name": "Greyhollow",
+    "folder": "Greyhollow",
+    "packId": "p3-greyhollow-14-psx-medieval-townsfolk",
+    "url": "https://csaf.itch.io/greyhollow-psx-townsfolk",
+    "theme": "medieval townsfolk",
+    "basesInPack": 14,
+    "entitiesInPack": 42
+   }
+  },
+  {
+   "id": "ds_engineer",
+   "kind": "human",
+   "name": "Station engineer",
+   "tris": 1499,
+   "verts": 750,
+   "bones": 53,
+   "clips": 46,
+   "clipNames": [
+    "A_TPose",
+    "Crouch_Fwd_Loop",
+    "Crouch_Idle_Loop",
+    "Dance_Loop",
+    "Death01",
+    "Driving_Loop",
+    "Fixing_Kneeling",
+    "Hit_Chest",
+    "Hit_Head",
+    "Idle_Loop",
+    "Idle_Talking_Loop",
+    "Idle_Torch_Loop",
+    "Interact",
+    "Jog_Fwd_Loop",
+    "Jump_Land",
+    "Jump_Loop",
+    "Jump_Start",
+    "PickUp_Table",
+    "Pistol_Aim_Down",
+    "Pistol_Aim_Neutral",
+    "Pistol_Aim_Up",
+    "Pistol_Idle_Loop",
+    "Pistol_Reload",
+    "Pistol_Shoot",
+    "Punch_Cross",
+    "Punch_Enter",
+    "Punch_Jab",
+    "Push_Loop",
+    "Roll",
+    "Roll_RM",
+    "Sitting_Enter",
+    "Sitting_Exit",
+    "Sitting_Idle_Loop",
+    "Sitting_Talking_Loop",
+    "Spell_Simple_Enter",
+    "Spell_Simple_Exit",
+    "Spell_Simple_Idle_Loop",
+    "Spell_Simple_Shoot",
+    "Sprint_Loop",
+    "Swim_Fwd_Loop",
+    "Swim_Idle_Loop",
+    "Sword_Attack",
+    "Sword_Attack_RM",
+    "Sword_Idle",
+    "Walk_Formal_Loop",
+    "Walk_Loop"
+   ],
+   "skins": 3,
+   "texture": 256,
+   "files": [
+    {
+     "path": "models/ds_engineer/textures/ds_engineer_skin0.png",
+     "bytes": 65034,
+     "sha256": "be4626b8de79863134eff4fd27fc76e510976f6bac262c9c8351ede5fcd09c94"
+    },
+    {
+     "path": "models/ds_engineer/textures/ds_engineer_skin1.png",
+     "bytes": 64630,
+     "sha256": "909e7cb4005752705be7eeb0aadc365af91ab8151b0b4294222b94c1da2446e7"
+    },
+    {
+     "path": "models/ds_engineer/textures/ds_engineer_skin2.png",
+     "bytes": 65231,
+     "sha256": "3d105df7600f38c67d927fc791a71de76292a4b4f1b8c77cbe3aead969bb050f"
+    },
+    {
+     "path": "models/ds_engineer/ds_engineer_skin0.glb",
+     "bytes": 2597228,
+     "sha256": "a17a32e357ef8b0a7ff9b485973649d00c1a9f889930520819467f41be9138f0"
+    },
+    {
+     "path": "models/ds_engineer/ds_engineer_skin1.glb",
+     "bytes": 160156,
+     "sha256": "93a4420b264737c14bc5a094b855f20892e5a2f46aabc23e8456e52373c21a4c"
+    },
+    {
+     "path": "models/ds_engineer/ds_engineer_skin2.glb",
+     "bytes": 160756,
+     "sha256": "4fb0014285cabfe0d0b8dfe37b0b5130af61628f0a4532cabbf6d693109a357f"
+    },
+    {
+     "path": "models/ds_engineer/ds_engineer.fbx",
+     "bytes": 13083756,
+     "sha256": "bb9924ad07d7beea09972b86084369b28621393271c239c1543dde7dca0f0b3d"
+    },
+    {
+     "path": "models/ds_engineer/ds_engineer.obj",
+     "bytes": 123672,
+     "sha256": "4a9311979a16e3469e3009f4ab7b0ef9424ec3f68900242a7c97da58f882206c"
+    },
+    {
+     "path": "models/ds_engineer/ds_engineer.mtl",
+     "bytes": 256,
+     "sha256": "2265e627221b0185a37d2d093c75021a15e10c41f329598a540bbabc6495a652"
+    },
+    {
+     "path": "blender_source/ds_engineer.blend",
+     "bytes": 11453464,
+     "sha256": "59203188e0b9d2030ea25d5d6e8e57f481792604240442dccde3b96336805eba"
+    }
+   ],
+   "fromPack": {
+    "name": "Deep Station",
+    "folder": "DeepStation",
+    "packId": "p3-deep-station-14-psx-space-horror-crew",
+    "url": "https://csaf.itch.io/deep-station-psx-space-horror-crew",
+    "theme": "sci-fi horror",
+    "basesInPack": 14,
+    "entitiesInPack": 42
+   }
+  },
+  {
+   "id": "pg_plague_doctor",
+   "kind": "human",
+   "name": "Plague doctor",
+   "tris": 1496,
+   "verts": 741,
+   "bones": 53,
+   "clips": 46,
+   "clipNames": [
+    "A_TPose",
+    "Crouch_Fwd_Loop",
+    "Crouch_Idle_Loop",
+    "Dance_Loop",
+    "Death01",
+    "Driving_Loop",
+    "Fixing_Kneeling",
+    "Hit_Chest",
+    "Hit_Head",
+    "Idle_Loop",
+    "Idle_Talking_Loop",
+    "Idle_Torch_Loop",
+    "Interact",
+    "Jog_Fwd_Loop",
+    "Jump_Land",
+    "Jump_Loop",
+    "Jump_Start",
+    "PickUp_Table",
+    "Pistol_Aim_Down",
+    "Pistol_Aim_Neutral",
+    "Pistol_Aim_Up",
+    "Pistol_Idle_Loop",
+    "Pistol_Reload",
+    "Pistol_Shoot",
+    "Punch_Cross",
+    "Punch_Enter",
+    "Punch_Jab",
+    "Push_Loop",
+    "Roll",
+    "Roll_RM",
+    "Sitting_Enter",
+    "Sitting_Exit",
+    "Sitting_Idle_Loop",
+    "Sitting_Talking_Loop",
+    "Spell_Simple_Enter",
+    "Spell_Simple_Exit",
+    "Spell_Simple_Idle_Loop",
+    "Spell_Simple_Shoot",
+    "Sprint_Loop",
+    "Swim_Fwd_Loop",
+    "Swim_Idle_Loop",
+    "Sword_Attack",
+    "Sword_Attack_RM",
+    "Sword_Idle",
+    "Walk_Formal_Loop",
+    "Walk_Loop"
+   ],
+   "skins": 3,
+   "texture": 256,
+   "files": [
+    {
+     "path": "models/pg_plague_doctor/textures/pg_plague_doctor_skin0.png",
+     "bytes": 62050,
+     "sha256": "c7777375ca572dfbd4f63f04b766f9ca5bb940a257fec38a04690c067d75d721"
+    },
+    {
+     "path": "models/pg_plague_doctor/textures/pg_plague_doctor_skin1.png",
+     "bytes": 55805,
+     "sha256": "4d8adefd435ed48cb006922b3b646d541be25e656acfb5752018d192f1b9c026"
+    },
+    {
+     "path": "models/pg_plague_doctor/textures/pg_plague_doctor_skin2.png",
+     "bytes": 58213,
+     "sha256": "3c68c725495cedba0d85036e7ff75ed1f5e2e0c308354f9ac9fa7b5958c027d6"
+    },
+    {
+     "path": "models/pg_plague_doctor/pg_plague_doctor_skin0.glb",
+     "bytes": 2592372,
+     "sha256": "ce1a9e62f33eecf2b4421bcf8983f02e32549e24033dfe63464b7f02ac0b8929"
+    },
+    {
+     "path": "models/pg_plague_doctor/pg_plague_doctor_skin1.glb",
+     "bytes": 149464,
+     "sha256": "dc6ac960fe598df52b5bb08fea586ab603fbb87ac417d7989e28917bdf111c3e"
+    },
+    {
+     "path": "models/pg_plague_doctor/pg_plague_doctor_skin2.glb",
+     "bytes": 151872,
+     "sha256": "f94e2e2da66700a52059cae2db79a1bf877a3bd2e81849a8e117bace20520c8a"
+    },
+    {
+     "path": "models/pg_plague_doctor/pg_plague_doctor.fbx",
+     "bytes": 13083916,
+     "sha256": "68935d887688e350321a2306731efcf180ad228c42e9290f67b029f009fc9a40"
+    },
+    {
+     "path": "models/pg_plague_doctor/pg_plague_doctor.obj",
+     "bytes": 121800,
+     "sha256": "27b77b98339b053e5f41e352b4cc843b19a70246cacfb8eaf24e302c5c54deaa"
+    },
+    {
+     "path": "models/pg_plague_doctor/pg_plague_doctor.mtl",
+     "bytes": 266,
+     "sha256": "908666b70a44a9aa52a749910ae79c5283f72280b95f9fd1e55e5a1ca3499836"
+    },
+    {
+     "path": "blender_source/pg_plague_doctor.blend",
+     "bytes": 11439404,
+     "sha256": "dc084bf73bb1449183bd31c8910b7376db91723578103c9f2fba94cd6fcb9205"
+    }
+   ],
+   "fromPack": {
+    "name": "Pale Hours",
+    "folder": "PaleHours",
+    "packId": "p3-pale-hours-14-psx-ghosts-spirits-and-possessed-humanoid",
+    "url": "https://csaf.itch.io/pale-hours-psx-ghosts",
+    "theme": "supernatural horror",
+    "basesInPack": 14,
+    "entitiesInPack": 42
+   }
+  },
+  {
+   "id": "op_sergeant",
+   "kind": "human",
+   "name": "Marine sergeant",
+   "tris": 1496,
+   "verts": 752,
+   "bones": 53,
+   "clips": 46,
+   "clipNames": [
+    "A_TPose",
+    "Crouch_Fwd_Loop",
+    "Crouch_Idle_Loop",
+    "Dance_Loop",
+    "Death01",
+    "Driving_Loop",
+    "Fixing_Kneeling",
+    "Hit_Chest",
+    "Hit_Head",
+    "Idle_Loop",
+    "Idle_Talking_Loop",
+    "Idle_Torch_Loop",
+    "Interact",
+    "Jog_Fwd_Loop",
+    "Jump_Land",
+    "Jump_Loop",
+    "Jump_Start",
+    "PickUp_Table",
+    "Pistol_Aim_Down",
+    "Pistol_Aim_Neutral",
+    "Pistol_Aim_Up",
+    "Pistol_Idle_Loop",
+    "Pistol_Reload",
+    "Pistol_Shoot",
+    "Punch_Cross",
+    "Punch_Enter",
+    "Punch_Jab",
+    "Push_Loop",
+    "Roll",
+    "Roll_RM",
+    "Sitting_Enter",
+    "Sitting_Exit",
+    "Sitting_Idle_Loop",
+    "Sitting_Talking_Loop",
+    "Spell_Simple_Enter",
+    "Spell_Simple_Exit",
+    "Spell_Simple_Idle_Loop",
+    "Spell_Simple_Shoot",
+    "Sprint_Loop",
+    "Swim_Fwd_Loop",
+    "Swim_Idle_Loop",
+    "Sword_Attack",
+    "Sword_Attack_RM",
+    "Sword_Idle",
+    "Walk_Formal_Loop",
+    "Walk_Loop"
+   ],
+   "skins": 3,
+   "texture": 256,
+   "files": [
+    {
+     "path": "models/op_sergeant/textures/op_sergeant_skin0.png",
+     "bytes": 71149,
+     "sha256": "0de82e14e1c73b40f96b57305db8b4e26f8d2ca278317be583c8dc81f2998d78"
+    },
+    {
+     "path": "models/op_sergeant/textures/op_sergeant_skin1.png",
+     "bytes": 70563,
+     "sha256": "3d96c4334d3d42a171ce5f403bfd5fe603bc1cc65453bbd3b9aa29fbda636676"
+    },
+    {
+     "path": "models/op_sergeant/textures/op_sergeant_skin2.png",
+     "bytes": 71133,
+     "sha256": "3251aef4758c34cc35d78f2944e8c32e2db05b15b5e20cbd8174ceb2252552ea"
+    },
+    {
+     "path": "models/op_sergeant/op_sergeant_skin0.glb",
+     "bytes": 2601828,
+     "sha256": "fff6b145c36912f5d98565026bb5d635e458b833a531f07374c52302f8a1576c"
+    },
+    {
+     "path": "models/op_sergeant/op_sergeant_skin1.glb",
+     "bytes": 164560,
+     "sha256": "21c09a8fb41fe9b4860e5db898bd993dbe71a70e7980ebc537f56ce6b0f4b278"
+    },
+    {
+     "path": "models/op_sergeant/op_sergeant_skin2.glb",
+     "bytes": 165132,
+     "sha256": "5dec810a91bf83aac442e95a51c95346022e38921ecd8ff2fefc24441675d872"
+    },
+    {
+     "path": "models/op_sergeant/op_sergeant.fbx",
+     "bytes": 13083308,
+     "sha256": "abaa95e2aad00d2f36dfa16d1e40b267a988313e919313b7e862862f81cc478b"
+    },
+    {
+     "path": "models/op_sergeant/op_sergeant.obj",
+     "bytes": 123308,
+     "sha256": "c3ee02d8477744c2378253258dcbdff6005a70351505c8a0cf00bfa92d366f51"
+    },
+    {
+     "path": "models/op_sergeant/op_sergeant.mtl",
+     "bytes": 256,
+     "sha256": "7d3b5f338f86611b4eb6866d88421c6924c410cdd2689d4e6082c3896f56c310"
+    },
+    {
+     "path": "blender_source/op_sergeant.blend",
+     "bytes": 11456998,
+     "sha256": "9d0cdd337c63cc0cee3cfe14920c003562f14b2c9cefda566149f4b494bb31cd"
+    }
+   ],
+   "fromPack": {
+    "name": "Outpost",
+    "folder": "Outpost",
+    "packId": "p3-outpost-14-psx-sci-fi-colony-marines-and-crew",
+    "url": "https://csaf.itch.io/outpost-psx-sci-fi-marines",
+    "theme": "sci-fi colony",
+    "basesInPack": 14,
+    "entitiesInPack": 42
+   }
+  },
+  {
+   "id": "gs_warrior",
+   "kind": "human",
+   "name": "Orc warrior",
+   "tris": 1499,
+   "verts": 745,
+   "bones": 53,
+   "clips": 46,
+   "clipNames": [
+    "A_TPose",
+    "Crouch_Fwd_Loop",
+    "Crouch_Idle_Loop",
+    "Dance_Loop",
+    "Death01",
+    "Driving_Loop",
+    "Fixing_Kneeling",
+    "Hit_Chest",
+    "Hit_Head",
+    "Idle_Loop",
+    "Idle_Talking_Loop",
+    "Idle_Torch_Loop",
+    "Interact",
+    "Jog_Fwd_Loop",
+    "Jump_Land",
+    "Jump_Loop",
+    "Jump_Start",
+    "PickUp_Table",
+    "Pistol_Aim_Down",
+    "Pistol_Aim_Neutral",
+    "Pistol_Aim_Up",
+    "Pistol_Idle_Loop",
+    "Pistol_Reload",
+    "Pistol_Shoot",
+    "Punch_Cross",
+    "Punch_Enter",
+    "Punch_Jab",
+    "Push_Loop",
+    "Roll",
+    "Roll_RM",
+    "Sitting_Enter",
+    "Sitting_Exit",
+    "Sitting_Idle_Loop",
+    "Sitting_Talking_Loop",
+    "Spell_Simple_Enter",
+    "Spell_Simple_Exit",
+    "Spell_Simple_Idle_Loop",
+    "Spell_Simple_Shoot",
+    "Sprint_Loop",
+    "Swim_Fwd_Loop",
+    "Swim_Idle_Loop",
+    "Sword_Attack",
+    "Sword_Attack_RM",
+    "Sword_Idle",
+    "Walk_Formal_Loop",
+    "Walk_Loop"
+   ],
+   "skins": 3,
+   "texture": 256,
+   "files": [
+    {
+     "path": "models/gs_warrior/textures/gs_warrior_skin0.png",
+     "bytes": 66841,
+     "sha256": "6e86116f98b136cf83cd509290fb87bb7d7607a4413c6e47f7f48f6fa9e7ca43"
+    },
+    {
+     "path": "models/gs_warrior/textures/gs_warrior_skin1.png",
+     "bytes": 67220,
+     "sha256": "312dd15db251eadc0e42d7d8b52005d9ccf541ca7051da2424667b3fc58ef955"
+    },
+    {
+     "path": "models/gs_warrior/textures/gs_warrior_skin2.png",
+     "bytes": 68283,
+     "sha256": "86e39a1d339e975432fd67f6cbf12fabff093259ced3fce47b380c657035f48e"
+    },
+    {
+     "path": "models/gs_warrior/gs_warrior_skin0.glb",
+     "bytes": 2594292,
+     "sha256": "e2cff8f1dd9f5433ede232fff52f0df3f9379de2dcc49964012118409ba3a041"
+    },
+    {
+     "path": "models/gs_warrior/gs_warrior_skin1.glb",
+     "bytes": 158004,
+     "sha256": "a2cb2fffda148af1b3f8671b44bc96e019a3c47d20e496f286986e4457879bd9"
+    },
+    {
+     "path": "models/gs_warrior/gs_warrior_skin2.glb",
+     "bytes": 159068,
+     "sha256": "2058b3f841802e8f09b339f7f8a5b057e7a2ae044cd1ecc4d1cc62b935fe859a"
+    },
+    {
+     "path": "models/gs_warrior/gs_warrior.fbx",
+     "bytes": 13082732,
+     "sha256": "efac57d95fa98c76b69e2f35837cce02965d748bf35b1bbad130a17be37223ab"
+    },
+    {
+     "path": "models/gs_warrior/gs_warrior.obj",
+     "bytes": 121018,
+     "sha256": "9a6d5c2e3d0d401d79f59bf790c948cac046a89d8a92489de3aacc72cdb2bb59"
+    },
+    {
+     "path": "models/gs_warrior/gs_warrior.mtl",
+     "bytes": 254,
+     "sha256": "eea753f0c4d4bf2aff173c885e341c7680df8eee6de6fd0f86fa1c3bd50cb62d"
+    },
+    {
+     "path": "blender_source/gs_warrior.blend",
+     "bytes": 11455107,
+     "sha256": "cdff308859d067e2fcfc13d2f90b1e5d959c664423d29d9e0637e714d91130ab"
+    }
+   ],
+   "fromPack": {
+    "name": "Grimsnout",
+    "folder": "Grimsnout",
+    "packId": "p3-grimsnout-14-psx-orcs-goblins-and-brutes-humanoid-bodies",
+    "url": "https://csaf.itch.io/grimsnout-psx-orcs-goblins",
+    "theme": "orc and goblin",
+    "basesInPack": 14,
+    "entitiesInPack": 42
+   }
+  },
+  {
+   "id": "nb_patrol",
+   "kind": "human",
+   "name": "Patrol officer",
+   "tris": 1496,
+   "verts": 748,
+   "bones": 53,
+   "clips": 46,
+   "clipNames": [
+    "A_TPose",
+    "Crouch_Fwd_Loop",
+    "Crouch_Idle_Loop",
+    "Dance_Loop",
+    "Death01",
+    "Driving_Loop",
+    "Fixing_Kneeling",
+    "Hit_Chest",
+    "Hit_Head",
+    "Idle_Loop",
+    "Idle_Talking_Loop",
+    "Idle_Torch_Loop",
+    "Interact",
+    "Jog_Fwd_Loop",
+    "Jump_Land",
+    "Jump_Loop",
+    "Jump_Start",
+    "PickUp_Table",
+    "Pistol_Aim_Down",
+    "Pistol_Aim_Neutral",
+    "Pistol_Aim_Up",
+    "Pistol_Idle_Loop",
+    "Pistol_Reload",
+    "Pistol_Shoot",
+    "Punch_Cross",
+    "Punch_Enter",
+    "Punch_Jab",
+    "Push_Loop",
+    "Roll",
+    "Roll_RM",
+    "Sitting_Enter",
+    "Sitting_Exit",
+    "Sitting_Idle_Loop",
+    "Sitting_Talking_Loop",
+    "Spell_Simple_Enter",
+    "Spell_Simple_Exit",
+    "Spell_Simple_Idle_Loop",
+    "Spell_Simple_Shoot",
+    "Sprint_Loop",
+    "Swim_Fwd_Loop",
+    "Swim_Idle_Loop",
+    "Sword_Attack",
+    "Sword_Attack_RM",
+    "Sword_Idle",
+    "Walk_Formal_Loop",
+    "Walk_Loop"
+   ],
+   "skins": 3,
+   "texture": 256,
+   "files": [
+    {
+     "path": "models/nb_patrol/textures/nb_patrol_skin0.png",
+     "bytes": 67040,
+     "sha256": "36a366942bea4cf076384faf963b88e32f073173dfc9447f4874f1cfc3254bc9"
+    },
+    {
+     "path": "models/nb_patrol/textures/nb_patrol_skin1.png",
+     "bytes": 63678,
+     "sha256": "f17ae15360e285857415fb059b1f10f62dd7e465889289b00e04382772b46c33"
+    },
+    {
+     "path": "models/nb_patrol/textures/nb_patrol_skin2.png",
+     "bytes": 58562,
+     "sha256": "3352918b0005d82a1ae02a2b8d1332b37c4ea874019de6b4db6e8badda4888b2"
+    },
+    {
+     "path": "models/nb_patrol/nb_patrol_skin0.glb",
+     "bytes": 2596760,
+     "sha256": "4db09ede3a09512985e5ee26b315586969508cb999df9838bc19563af642127a"
+    },
+    {
+     "path": "models/nb_patrol/nb_patrol_skin1.glb",
+     "bytes": 156732,
+     "sha256": "d955789379652ac5523d7915b0020716f69ac300c58e286a32230dcd060dbc6b"
+    },
+    {
+     "path": "models/nb_patrol/nb_patrol_skin2.glb",
+     "bytes": 151616,
+     "sha256": "9a87f1c9fbbe843ede5e139e2174d8e2c7a80e40570c5c4a07f39d83f3256b6d"
+    },
+    {
+     "path": "models/nb_patrol/nb_patrol.fbx",
+     "bytes": 13082716,
+     "sha256": "4ac33475efe47cd85a69944d5a66370cad42b454d723d2234fa0562e2129eb97"
+    },
+    {
+     "path": "models/nb_patrol/nb_patrol.obj",
+     "bytes": 122153,
+     "sha256": "f2ed691b1f70b71703c80fce3aaa73a5454726b66ec615481d8a57e3ed62b53e"
+    },
+    {
+     "path": "models/nb_patrol/nb_patrol.mtl",
+     "bytes": 252,
+     "sha256": "52d8cdd0a2e25660c12e320c1aa981cc22aa10a6e6b773a32defa27bf93630b8"
+    },
+    {
+     "path": "blender_source/nb_patrol.blend",
+     "bytes": 11455351,
+     "sha256": "dcc9cbef8c53d7ba1426caf866d4a45ceae218ca87c4e36842325e9f0b444c8b"
+    }
+   ],
+   "fromPack": {
+    "name": "Night Beat",
+    "folder": "NightBeat",
+    "packId": "p3-precinct-14-psx-police-detectives-and-swat",
+    "url": "https://csaf.itch.io/night-beat-psx-police",
+    "theme": "police",
+    "basesInPack": 14,
+    "entitiesInPack": 42
+   }
+  },
+  {
+   "id": "hf_nutcracker",
+   "kind": "human",
+   "name": "Nutcracker soldier",
+   "tris": 1498,
+   "verts": 758,
+   "bones": 53,
+   "clips": 46,
+   "clipNames": [
+    "A_TPose",
+    "Crouch_Fwd_Loop",
+    "Crouch_Idle_Loop",
+    "Dance_Loop",
+    "Death01",
+    "Driving_Loop",
+    "Fixing_Kneeling",
+    "Hit_Chest",
+    "Hit_Head",
+    "Idle_Loop",
+    "Idle_Talking_Loop",
+    "Idle_Torch_Loop",
+    "Interact",
+    "Jog_Fwd_Loop",
+    "Jump_Land",
+    "Jump_Loop",
+    "Jump_Start",
+    "PickUp_Table",
+    "Pistol_Aim_Down",
+    "Pistol_Aim_Neutral",
+    "Pistol_Aim_Up",
+    "Pistol_Idle_Loop",
+    "Pistol_Reload",
+    "Pistol_Shoot",
+    "Punch_Cross",
+    "Punch_Enter",
+    "Punch_Jab",
+    "Push_Loop",
+    "Roll",
+    "Roll_RM",
+    "Sitting_Enter",
+    "Sitting_Exit",
+    "Sitting_Idle_Loop",
+    "Sitting_Talking_Loop",
+    "Spell_Simple_Enter",
+    "Spell_Simple_Exit",
+    "Spell_Simple_Idle_Loop",
+    "Spell_Simple_Shoot",
+    "Sprint_Loop",
+    "Swim_Fwd_Loop",
+    "Swim_Idle_Loop",
+    "Sword_Attack",
+    "Sword_Attack_RM",
+    "Sword_Idle",
+    "Walk_Formal_Loop",
+    "Walk_Loop"
+   ],
+   "skins": 3,
+   "texture": 256,
+   "files": [
+    {
+     "path": "models/hf_nutcracker/textures/hf_nutcracker_skin0.png",
+     "bytes": 73479,
+     "sha256": "ffdc18995c523e16bf7abb4893790335adfb29379919a651939c43dfd8257d0b"
+    },
+    {
+     "path": "models/hf_nutcracker/textures/hf_nutcracker_skin1.png",
+     "bytes": 68830,
+     "sha256": "a97da3e2ea1e6301255499beacf8e353c3fd8cc44008bce293c99f0f867cbc82"
+    },
+    {
+     "path": "models/hf_nutcracker/textures/hf_nutcracker_skin2.png",
+     "bytes": 68317,
+     "sha256": "a34d1a185cee5276ee0ae2b096e9ccc1038b9bf39f9e5154415a05b2a518fc89"
+    },
+    {
+     "path": "models/hf_nutcracker/hf_nutcracker_skin0.glb",
+     "bytes": 2603292,
+     "sha256": "dfbc24462fe3b35de2363047e82d6979fde6d71284bc2580bcc05c4f972e5096"
+    },
+    {
+     "path": "models/hf_nutcracker/hf_nutcracker_skin1.glb",
+     "bytes": 161968,
+     "sha256": "fe9ff9b25c7b63a6ec0cfc3e058653d211a65b042ba69481fbdd7cf4247be208"
+    },
+    {
+     "path": "models/hf_nutcracker/hf_nutcracker_skin2.glb",
+     "bytes": 161456,
+     "sha256": "a140925b1578f61018c8cd26961fb27b3eaa6fae25ea126dd6ec940e30d2ec49"
+    },
+    {
+     "path": "models/hf_nutcracker/hf_nutcracker.fbx",
+     "bytes": 13082716,
+     "sha256": "2d0c0478af56bdc2b1d5c046e55e53986a057a88966395f2bd7cfeee65f53a6b"
+    },
+    {
+     "path": "models/hf_nutcracker/hf_nutcracker.obj",
+     "bytes": 121628,
+     "sha256": "fcab5058956571bad2080e2ce226d67096de49287c56fe29fd052920371d2303"
+    },
+    {
+     "path": "models/hf_nutcracker/hf_nutcracker.mtl",
+     "bytes": 260,
+     "sha256": "2890320cda28667f586baec1f3ccd011df451f8673b3cf647c63b8c5f2be2bc7"
+    },
+    {
+     "path": "blender_source/hf_nutcracker.blend",
+     "bytes": 11457398,
+     "sha256": "54d4852da282e3994b226e9e0043ae4d9b86b810ca1708d600360718dd557925"
+    }
+   ],
+   "fromPack": {
+    "name": "Hollyfrost",
+    "folder": "Hollyfrost",
+    "packId": "p3-hollyfrost-14-psx-christmas-characters-santa-elves-krampus-and-the-carolers",
+    "url": "https://csaf.itch.io/hollyfrost-psx-christmas-characters",
+    "theme": "Christmas",
+    "basesInPack": 14,
+    "entitiesInPack": 42
+   }
+  },
+  {
+   "id": "bw_shambler",
+   "kind": "human",
+   "name": "Shambler",
+   "tris": 1496,
+   "verts": 749,
+   "bones": 53,
+   "clips": 46,
+   "clipNames": [
+    "A_TPose",
+    "Crouch_Fwd_Loop",
+    "Crouch_Idle_Loop",
+    "Dance_Loop",
+    "Death01",
+    "Driving_Loop",
+    "Fixing_Kneeling",
+    "Hit_Chest",
+    "Hit_Head",
+    "Idle_Loop",
+    "Idle_Talking_Loop",
+    "Idle_Torch_Loop",
+    "Interact",
+    "Jog_Fwd_Loop",
+    "Jump_Land",
+    "Jump_Loop",
+    "Jump_Start",
+    "PickUp_Table",
+    "Pistol_Aim_Down",
+    "Pistol_Aim_Neutral",
+    "Pistol_Aim_Up",
+    "Pistol_Idle_Loop",
+    "Pistol_Reload",
+    "Pistol_Shoot",
+    "Punch_Cross",
+    "Punch_Enter",
+    "Punch_Jab",
+    "Push_Loop",
+    "Roll",
+    "Roll_RM",
+    "Sitting_Enter",
+    "Sitting_Exit",
+    "Sitting_Idle_Loop",
+    "Sitting_Talking_Loop",
+    "Spell_Simple_Enter",
+    "Spell_Simple_Exit",
+    "Spell_Simple_Idle_Loop",
+    "Spell_Simple_Shoot",
+    "Sprint_Loop",
+    "Swim_Fwd_Loop",
+    "Swim_Idle_Loop",
+    "Sword_Attack",
+    "Sword_Attack_RM",
+    "Sword_Idle",
+    "Walk_Formal_Loop",
+    "Walk_Loop"
+   ],
+   "skins": 3,
+   "texture": 256,
+   "files": [
+    {
+     "path": "models/bw_shambler/textures/bw_shambler_skin0.png",
+     "bytes": 78650,
+     "sha256": "6346064046d029dc312ec6203b5ee3e5e2d907b5d909ce6ef36f8a259798daf0"
+    },
+    {
+     "path": "models/bw_shambler/textures/bw_shambler_skin1.png",
+     "bytes": 74683,
+     "sha256": "71be167d503d47b17ceb0015ace6b24ed716bc1f13ad677ae13fc128e55fe8cb"
+    },
+    {
+     "path": "models/bw_shambler/textures/bw_shambler_skin2.png",
+     "bytes": 77632,
+     "sha256": "0edcb5cb40deae4a4b68f5505b1e7019214aeff2044652911a342e5ec1c5c507"
+    },
+    {
+     "path": "models/bw_shambler/bw_shambler_skin0.glb",
+     "bytes": 2611636,
+     "sha256": "9e473fdc34a79e9d511e3a77811a945b71230df98087ea7a0128abb8c9c0a177"
+    },
+    {
+     "path": "models/bw_shambler/bw_shambler_skin1.glb",
+     "bytes": 170968,
+     "sha256": "245d08ff63cccca36db3efc0824a06949170c02535ea043d7e4b13eb4352f1be"
+    },
+    {
+     "path": "models/bw_shambler/bw_shambler_skin2.glb",
+     "bytes": 173916,
+     "sha256": "d5f211b10e0a2c1df659f3f679114ccefc1bc4203a70a29f441a331f2809c059"
+    },
+    {
+     "path": "models/bw_shambler/bw_shambler.fbx",
+     "bytes": 13083484,
+     "sha256": "eb6931e5252690eb5403a6a7ca26a20f58174c896ae55a6fc3c1e4cc2b3a8bd4"
+    },
+    {
+     "path": "models/bw_shambler/bw_shambler.obj",
+     "bytes": 123896,
+     "sha256": "38b2ce10774271d19fe9e8ae991be17ab0d34b05717a2260ffdb88db72d8d646"
+    },
+    {
+     "path": "models/bw_shambler/bw_shambler.mtl",
+     "bytes": 256,
+     "sha256": "fbdbf5efe523ed86ba762adebcd5bee36428d29a76b4f0b6c8118bffc70e4766"
+    },
+    {
+     "path": "blender_source/bw_shambler.blend",
+     "bytes": 11467208,
+     "sha256": "ab69c6f72527eba1bf36955b801ede2315ff1499c8cc5a579c1f0ae03796999b"
+    }
+   ],
+   "fromPack": {
+    "name": "Blackwater",
+    "folder": "Blackwater",
+    "packId": "p3-blackwater-14-psx-infected-and-zombies-humanoid",
+    "url": "https://csaf.itch.io/blackwater-psx-zombies",
+    "theme": "infected and zombie",
+    "basesInPack": 14,
+    "entitiesInPack": 42
+   }
+  },
+  {
+   "id": "ct_builder",
+   "kind": "human",
+   "name": "Construction worker",
+   "tris": 1498,
+   "verts": 748,
+   "bones": 53,
+   "clips": 46,
+   "clipNames": [
+    "A_TPose",
+    "Crouch_Fwd_Loop",
+    "Crouch_Idle_Loop",
+    "Dance_Loop",
+    "Death01",
+    "Driving_Loop",
+    "Fixing_Kneeling",
+    "Hit_Chest",
+    "Hit_Head",
+    "Idle_Loop",
+    "Idle_Talking_Loop",
+    "Idle_Torch_Loop",
+    "Interact",
+    "Jog_Fwd_Loop",
+    "Jump_Land",
+    "Jump_Loop",
+    "Jump_Start",
+    "PickUp_Table",
+    "Pistol_Aim_Down",
+    "Pistol_Aim_Neutral",
+    "Pistol_Aim_Up",
+    "Pistol_Idle_Loop",
+    "Pistol_Reload",
+    "Pistol_Shoot",
+    "Punch_Cross",
+    "Punch_Enter",
+    "Punch_Jab",
+    "Push_Loop",
+    "Roll",
+    "Roll_RM",
+    "Sitting_Enter",
+    "Sitting_Exit",
+    "Sitting_Idle_Loop",
+    "Sitting_Talking_Loop",
+    "Spell_Simple_Enter",
+    "Spell_Simple_Exit",
+    "Spell_Simple_Idle_Loop",
+    "Spell_Simple_Shoot",
+    "Sprint_Loop",
+    "Swim_Fwd_Loop",
+    "Swim_Idle_Loop",
+    "Sword_Attack",
+    "Sword_Attack_RM",
+    "Sword_Idle",
+    "Walk_Formal_Loop",
+    "Walk_Loop"
+   ],
+   "skins": 3,
+   "texture": 256,
+   "files": [
+    {
+     "path": "models/ct_builder/textures/ct_builder_skin0.png",
+     "bytes": 75663,
+     "sha256": "30a6a9fee6e6bc217e7c91434c67aff3d3a36e2702b3e9f1a10f777e1c3518ce"
+    },
+    {
+     "path": "models/ct_builder/textures/ct_builder_skin1.png",
+     "bytes": 74330,
+     "sha256": "bc078a8d98a26878fd5315183dbf2724abadbfe73534169c7d23ef82c1d41552"
+    },
+    {
+     "path": "models/ct_builder/textures/ct_builder_skin2.png",
+     "bytes": 75016,
+     "sha256": "9a9bf5739bb36d1c97938fead03ec83d058a14fb7edf3eb2306fcfc52c6619c4"
+    },
+    {
+     "path": "models/ct_builder/ct_builder_skin0.glb",
+     "bytes": 2607496,
+     "sha256": "8dd371e66ddbc338dd4c305e99900e61c7da8cd4637669e8089fbb59c573bf53"
+    },
+    {
+     "path": "models/ct_builder/ct_builder_skin1.glb",
+     "bytes": 169480,
+     "sha256": "94867d4781663604f48a4b565571c1dc242a7e3202e988196d504778e1b8577f"
+    },
+    {
+     "path": "models/ct_builder/ct_builder_skin2.glb",
+     "bytes": 170164,
+     "sha256": "b68344a0a9223e56a85d96ad62b19490533d47d48f8037c74d5f363c36b9df66"
+    },
+    {
+     "path": "models/ct_builder/ct_builder.fbx",
+     "bytes": 13083660,
+     "sha256": "1f916d8e6bde814a808053175d7e9e92d9649c130e96a402ddea9c5ac92c0ac7"
+    },
+    {
+     "path": "models/ct_builder/ct_builder.obj",
+     "bytes": 123362,
+     "sha256": "a9a127e936c595d6c1cdbfb9a4fb9da9871534d83955eee1529a5b38dcd9de27"
+    },
+    {
+     "path": "models/ct_builder/ct_builder.mtl",
+     "bytes": 254,
+     "sha256": "f07d0cb8d9b99eee15d3b5a90da07de7ae53eab6c42acd4cb4e8322c173f28ac"
+    },
+    {
+     "path": "blender_source/ct_builder.blend",
+     "bytes": 11464209,
+     "sha256": "361f7c54170509e7910e378a1d402ddbafa8e9123266ab7d7b77591413d2421c"
+    }
+   ],
+   "fromPack": {
+    "name": "Crosstown",
+    "folder": "Crosstown",
+    "packId": "p3-crosstown-14-psx-modern-city-civilians",
+    "url": "https://csaf.itch.io/crosstown-psx-city-civilians",
+    "theme": "modern city",
+    "basesInPack": 14,
+    "entitiesInPack": 42
+   }
+  },
+  {
+   "id": "so_head_nurse",
+   "kind": "human",
+   "name": "Head nurse",
+   "tris": 1498,
+   "verts": 760,
+   "bones": 53,
+   "clips": 46,
+   "clipNames": [
+    "A_TPose",
+    "Crouch_Fwd_Loop",
+    "Crouch_Idle_Loop",
+    "Dance_Loop",
+    "Death01",
+    "Driving_Loop",
+    "Fixing_Kneeling",
+    "Hit_Chest",
+    "Hit_Head",
+    "Idle_Loop",
+    "Idle_Talking_Loop",
+    "Idle_Torch_Loop",
+    "Interact",
+    "Jog_Fwd_Loop",
+    "Jump_Land",
+    "Jump_Loop",
+    "Jump_Start",
+    "PickUp_Table",
+    "Pistol_Aim_Down",
+    "Pistol_Aim_Neutral",
+    "Pistol_Aim_Up",
+    "Pistol_Idle_Loop",
+    "Pistol_Reload",
+    "Pistol_Shoot",
+    "Punch_Cross",
+    "Punch_Enter",
+    "Punch_Jab",
+    "Push_Loop",
+    "Roll",
+    "Roll_RM",
+    "Sitting_Enter",
+    "Sitting_Exit",
+    "Sitting_Idle_Loop",
+    "Sitting_Talking_Loop",
+    "Spell_Simple_Enter",
+    "Spell_Simple_Exit",
+    "Spell_Simple_Idle_Loop",
+    "Spell_Simple_Shoot",
+    "Sprint_Loop",
+    "Swim_Fwd_Loop",
+    "Swim_Idle_Loop",
+    "Sword_Attack",
+    "Sword_Attack_RM",
+    "Sword_Idle",
+    "Walk_Formal_Loop",
+    "Walk_Loop"
+   ],
+   "skins": 3,
+   "texture": 256,
+   "files": [
+    {
+     "path": "models/so_head_nurse/textures/so_head_nurse_skin0.png",
+     "bytes": 62853,
+     "sha256": "2c6a9403b324119de5b5cc17e5d697fc86edf960c9059fedbc5af276ace35186"
+    },
+    {
+     "path": "models/so_head_nurse/textures/so_head_nurse_skin1.png",
+     "bytes": 59022,
+     "sha256": "c45fe57d6807e87466056ffd076a6483fbd6a586ef13122c6c881a47836b76f3"
+    },
+    {
+     "path": "models/so_head_nurse/textures/so_head_nurse_skin2.png",
+     "bytes": 58983,
+     "sha256": "a3c029aaf5b98ac04c5ba92b62614f6d06068426cb0dd619c3783d1d615dc3e2"
+    },
+    {
+     "path": "models/so_head_nurse/so_head_nurse_skin0.glb",
+     "bytes": 2591504,
+     "sha256": "42df04c0072edfb5179f52dad272dc6baf725f70efba4d7000ab85c3169214f7"
+    },
+    {
+     "path": "models/so_head_nurse/so_head_nurse_skin1.glb",
+     "bytes": 151016,
+     "sha256": "ade27153cf2fc46853ff52ee91809c9d057f4578b98abc3d9a67ba467bc607bb"
+    },
+    {
+     "path": "models/so_head_nurse/so_head_nurse_skin2.glb",
+     "bytes": 150976,
+     "sha256": "3b41d545ab8a8914756fab17a80684c6a7d620894826d59f7681632e2c2a290e"
+    },
+    {
+     "path": "models/so_head_nurse/so_head_nurse.fbx",
+     "bytes": 13083068,
+     "sha256": "f0a6fc8b2e35e8cea330535abe8047dd67f995de97198d993e8e025535e508db"
+    },
+    {
+     "path": "models/so_head_nurse/so_head_nurse.obj",
+     "bytes": 121860,
+     "sha256": "b281d8f7e0fd0b98db54861efe2008caa9b21133f95c0547c739cd1df46fd5d9"
+    },
+    {
+     "path": "models/so_head_nurse/so_head_nurse.mtl",
+     "bytes": 260,
+     "sha256": "e94d90321cd3f824015088f02b5d8cbe9c87511155e012f403bf96899a0f1763"
+    },
+    {
+     "path": "blender_source/so_head_nurse.blend",
+     "bytes": 11440366,
+     "sha256": "35bea13d1c32fa7625f0659b8ad534868eda8faf6bf73148018e594225d07192"
+    }
+   ],
+   "fromPack": {
+    "name": "Saint Oswin",
+    "folder": "SaintOswin",
+    "packId": "p3-saint-oswin-14-psx-asylum-staff-and-patients",
+    "url": "https://csaf.itch.io/saint-oswin-psx-asylum",
+    "theme": "asylum horror",
+    "basesInPack": 14,
+    "entitiesInPack": 42
+   }
+  },
+  {
+   "id": "cr_stranger",
+   "kind": "human",
+   "name": "The stranger",
+   "tris": 1497,
+   "verts": 741,
+   "bones": 53,
+   "clips": 46,
+   "clipNames": [
+    "A_TPose",
+    "Crouch_Fwd_Loop",
+    "Crouch_Idle_Loop",
+    "Dance_Loop",
+    "Death01",
+    "Driving_Loop",
+    "Fixing_Kneeling",
+    "Hit_Chest",
+    "Hit_Head",
+    "Idle_Loop",
+    "Idle_Talking_Loop",
+    "Idle_Torch_Loop",
+    "Interact",
+    "Jog_Fwd_Loop",
+    "Jump_Land",
+    "Jump_Loop",
+    "Jump_Start",
+    "PickUp_Table",
+    "Pistol_Aim_Down",
+    "Pistol_Aim_Neutral",
+    "Pistol_Aim_Up",
+    "Pistol_Idle_Loop",
+    "Pistol_Reload",
+    "Pistol_Shoot",
+    "Punch_Cross",
+    "Punch_Enter",
+    "Punch_Jab",
+    "Push_Loop",
+    "Roll",
+    "Roll_RM",
+    "Sitting_Enter",
+    "Sitting_Exit",
+    "Sitting_Idle_Loop",
+    "Sitting_Talking_Loop",
+    "Spell_Simple_Enter",
+    "Spell_Simple_Exit",
+    "Spell_Simple_Idle_Loop",
+    "Spell_Simple_Shoot",
+    "Sprint_Loop",
+    "Swim_Fwd_Loop",
+    "Swim_Idle_Loop",
+    "Sword_Attack",
+    "Sword_Attack_RM",
+    "Sword_Idle",
+    "Walk_Formal_Loop",
+    "Walk_Loop"
+   ],
+   "skins": 3,
+   "texture": 256,
+   "files": [
+    {
+     "path": "models/cr_stranger/textures/cr_stranger_skin0.png",
+     "bytes": 74837,
+     "sha256": "8e7e838ff46e357324e15920ef4762c059f8b45fc7e6db61c4494bba0228b75f"
+    },
+    {
+     "path": "models/cr_stranger/textures/cr_stranger_skin1.png",
+     "bytes": 72428,
+     "sha256": "83612a71f0dd9c9acb0397e402851ab255512fde6d959bce0f7cc60794953bfe"
+    },
+    {
+     "path": "models/cr_stranger/textures/cr_stranger_skin2.png",
+     "bytes": 73175,
+     "sha256": "b9494a9ced7e8c793668d443c2bb05c0d841e1fd65b7300c0dfa52babf25035e"
+    },
+    {
+     "path": "models/cr_stranger/cr_stranger_skin0.glb",
+     "bytes": 2603668,
+     "sha256": "a395ee7487e4733bf4e296cd5c5b46d0cba9d75d737b7830ed481fd50ad8b2aa"
+    },
+    {
+     "path": "models/cr_stranger/cr_stranger_skin1.glb",
+     "bytes": 164580,
+     "sha256": "8e73d9041ab021b6c9c32c1c1df210fb728c73c2e134f95ff190ec3457d5aec7"
+    },
+    {
+     "path": "models/cr_stranger/cr_stranger_skin2.glb",
+     "bytes": 165328,
+     "sha256": "fb7b59ab999f782f96fdcc2d3e9e17835bf86b93fd2085dd98555804bd228725"
+    },
+    {
+     "path": "models/cr_stranger/cr_stranger.fbx",
+     "bytes": 13082652,
+     "sha256": "a1270e7fc27d67824dc3e5aa0cb811a1c522ef7e7f46d4a3b29c3576851b9224"
+    },
+    {
+     "path": "models/cr_stranger/cr_stranger.obj",
+     "bytes": 120909,
+     "sha256": "3b70c85495f764eddcf00fd04a1da9b44c271492e1c44c69722f6640146740cb"
+    },
+    {
+     "path": "models/cr_stranger/cr_stranger.mtl",
+     "bytes": 256,
+     "sha256": "ea86e82462bea65ef7d7a5b15b192c6d45739529c30537da09f811b12f59ff5f"
+    },
+    {
+     "path": "blender_source/cr_stranger.blend",
+     "bytes": 11462855,
+     "sha256": "16e85a250a1a0469f93834299a045ca207876b23e1efcd100f80ad5a933f5d26"
+    }
+   ],
+   "fromPack": {
+    "name": "Camp Redfern",
+    "folder": "CampRedfern",
+    "packId": "p3-camp-redfern-14-psx-summer-camp-cast",
+    "url": "https://csaf.itch.io/camp-redfern-psx-summer-camp",
+    "theme": "summer camp horror",
+    "basesInPack": 14,
+    "entitiesInPack": 42
+   }
+  },
+  {
+   "id": "af_scavenger",
+   "kind": "human",
+   "name": "Scavenger",
+   "tris": 1497,
+   "verts": 755,
+   "bones": 53,
+   "clips": 46,
+   "clipNames": [
+    "A_TPose",
+    "Crouch_Fwd_Loop",
+    "Crouch_Idle_Loop",
+    "Dance_Loop",
+    "Death01",
+    "Driving_Loop",
+    "Fixing_Kneeling",
+    "Hit_Chest",
+    "Hit_Head",
+    "Idle_Loop",
+    "Idle_Talking_Loop",
+    "Idle_Torch_Loop",
+    "Interact",
+    "Jog_Fwd_Loop",
+    "Jump_Land",
+    "Jump_Loop",
+    "Jump_Start",
+    "PickUp_Table",
+    "Pistol_Aim_Down",
+    "Pistol_Aim_Neutral",
+    "Pistol_Aim_Up",
+    "Pistol_Idle_Loop",
+    "Pistol_Reload",
+    "Pistol_Shoot",
+    "Punch_Cross",
+    "Punch_Enter",
+    "Punch_Jab",
+    "Push_Loop",
+    "Roll",
+    "Roll_RM",
+    "Sitting_Enter",
+    "Sitting_Exit",
+    "Sitting_Idle_Loop",
+    "Sitting_Talking_Loop",
+    "Spell_Simple_Enter",
+    "Spell_Simple_Exit",
+    "Spell_Simple_Idle_Loop",
+    "Spell_Simple_Shoot",
+    "Sprint_Loop",
+    "Swim_Fwd_Loop",
+    "Swim_Idle_Loop",
+    "Sword_Attack",
+    "Sword_Attack_RM",
+    "Sword_Idle",
+    "Walk_Formal_Loop",
+    "Walk_Loop"
+   ],
+   "skins": 3,
+   "texture": 256,
+   "files": [
+    {
+     "path": "models/af_scavenger/textures/af_scavenger_skin0.png",
+     "bytes": 79228,
+     "sha256": "4db2fb22a04315831693ff66d62cba9bcf97b43e3571b106ebef0e0223d48300"
+    },
+    {
+     "path": "models/af_scavenger/textures/af_scavenger_skin1.png",
+     "bytes": 79899,
+     "sha256": "5208666c868bd8a239516bfde4058ae783dacb4a995863abfbd6a1570d1d4171"
+    },
+    {
+     "path": "models/af_scavenger/textures/af_scavenger_skin2.png",
+     "bytes": 81136,
+     "sha256": "31fd308b1b42bc75ffbf0d4798a62e0d2603d79bbc19f7a65a09f656f4657a37"
+    },
+    {
+     "path": "models/af_scavenger/af_scavenger_skin0.glb",
+     "bytes": 2606488,
+     "sha256": "11841a12ab47ca2b591b11ab6a522ed292c05623115f2ab30f22e4f821985d27"
+    },
+    {
+     "path": "models/af_scavenger/af_scavenger_skin1.glb",
+     "bytes": 170476,
+     "sha256": "0bfa378aaf3bfc6ed0a44f4cc2517d3651d43f85ecc251511cf16828207db0eb"
+    },
+    {
+     "path": "models/af_scavenger/af_scavenger_skin2.glb",
+     "bytes": 171712,
+     "sha256": "d1aebccd648888e28b7cd2c2798db2e4938d5d0426d8dccf41453e64c314abe1"
+    },
+    {
+     "path": "models/af_scavenger/af_scavenger.fbx",
+     "bytes": 13082988,
+     "sha256": "b3f8c418e70d29e144bbc59f3d1084f0137d4cd04638c33e3065f0a65ed7cd16"
+    },
+    {
+     "path": "models/af_scavenger/af_scavenger.obj",
+     "bytes": 120866,
+     "sha256": "656c95d62a97b1baa812f0dca7dcc4babd10130823aaed59e1cd0a6b544c3ef9"
+    },
+    {
+     "path": "models/af_scavenger/af_scavenger.mtl",
+     "bytes": 258,
+     "sha256": "a4f055fe01079b4764ae914e6ac88bbd742703687c974d568e57e0e0e07b579b"
+    },
+    {
+     "path": "blender_source/af_scavenger.blend",
+     "bytes": 11467619,
+     "sha256": "595f8e3367841dadaed9a7dbef32e0e4dcec060696c3b1f4f323e8debec42d8b"
+    }
+   ],
+   "fromPack": {
+    "name": "Ashfall",
+    "folder": "Ashfall",
+    "packId": "p3-ashfall-14-psx-post-apocalyptic-raiders-and-wastelanders",
+    "url": "https://csaf.itch.io/ashfall-psx-wastelanders",
+    "theme": "post-apocalyptic",
+    "basesInPack": 14,
+    "entitiesInPack": 42
+   }
+  },
+  {
+   "id": "sy_boss",
+   "kind": "human",
+   "name": "Syndicate boss",
+   "tris": 1494,
+   "verts": 752,
+   "bones": 53,
+   "clips": 46,
+   "clipNames": [
+    "A_TPose",
+    "Crouch_Fwd_Loop",
+    "Crouch_Idle_Loop",
+    "Dance_Loop",
+    "Death01",
+    "Driving_Loop",
+    "Fixing_Kneeling",
+    "Hit_Chest",
+    "Hit_Head",
+    "Idle_Loop",
+    "Idle_Talking_Loop",
+    "Idle_Torch_Loop",
+    "Interact",
+    "Jog_Fwd_Loop",
+    "Jump_Land",
+    "Jump_Loop",
+    "Jump_Start",
+    "PickUp_Table",
+    "Pistol_Aim_Down",
+    "Pistol_Aim_Neutral",
+    "Pistol_Aim_Up",
+    "Pistol_Idle_Loop",
+    "Pistol_Reload",
+    "Pistol_Shoot",
+    "Punch_Cross",
+    "Punch_Enter",
+    "Punch_Jab",
+    "Push_Loop",
+    "Roll",
+    "Roll_RM",
+    "Sitting_Enter",
+    "Sitting_Exit",
+    "Sitting_Idle_Loop",
+    "Sitting_Talking_Loop",
+    "Spell_Simple_Enter",
+    "Spell_Simple_Exit",
+    "Spell_Simple_Idle_Loop",
+    "Spell_Simple_Shoot",
+    "Sprint_Loop",
+    "Swim_Fwd_Loop",
+    "Swim_Idle_Loop",
+    "Sword_Attack",
+    "Sword_Attack_RM",
+    "Sword_Idle",
+    "Walk_Formal_Loop",
+    "Walk_Loop"
+   ],
+   "skins": 3,
+   "texture": 256,
+   "files": [
+    {
+     "path": "models/sy_boss/textures/sy_boss_skin0.png",
+     "bytes": 61595,
+     "sha256": "ab3d52ccf9363d76c641a2587013aba7cfd86e5a507f13cb95f125cc5c881a45"
+    },
+    {
+     "path": "models/sy_boss/textures/sy_boss_skin1.png",
+     "bytes": 59432,
+     "sha256": "c8db65fe896c5789924de1aa64a0b994f24e19eebd3b913160f949640f8fbec0"
+    },
+    {
+     "path": "models/sy_boss/textures/sy_boss_skin2.png",
+     "bytes": 59194,
+     "sha256": "f7ed7d04eb1a84721ef2758831fcc82f63a73422077a6773e84ed831fff0df3d"
+    },
+    {
+     "path": "models/sy_boss/sy_boss_skin0.glb",
+     "bytes": 2590032,
+     "sha256": "e9bbf8120e64f7d6d5922742f5b43ef8f93f6816cf76f2eef718c989718db1cf"
+    },
+    {
+     "path": "models/sy_boss/sy_boss_skin1.glb",
+     "bytes": 151212,
+     "sha256": "b1b452cd38b1a9c9ed936f6bab94b552447322f7df7fe487f9e0123306c85422"
+    },
+    {
+     "path": "models/sy_boss/sy_boss_skin2.glb",
+     "bytes": 150976,
+     "sha256": "612a46b64d60c511008cb95887591aa21fd0e27e6a8152595c17e0bf5cfe1b6f"
+    },
+    {
+     "path": "models/sy_boss/sy_boss.fbx",
+     "bytes": 13082460,
+     "sha256": "928411b0b674149b22387ac96aac8b2454be68a7a42897e0b38aa005deffd66d"
+    },
+    {
+     "path": "models/sy_boss/sy_boss.obj",
+     "bytes": 122016,
+     "sha256": "ced61e2d5964c12381b08399702afc53745a3e0623334ec50291034bef964950"
+    },
+    {
+     "path": "models/sy_boss/sy_boss.mtl",
+     "bytes": 248,
+     "sha256": "6f1bf0ea30836f7a482308ea5f8dbe607b10b32c281c33b43780be295437ff21"
+    },
+    {
+     "path": "blender_source/sy_boss.blend",
+     "bytes": 11440344,
+     "sha256": "eaf71abc57f605be1256dd9bfe58161ed2b70357727db78b2adc99b903088a4b"
+    }
+   ],
+   "fromPack": {
+    "name": "Syndicate",
+    "folder": "Syndicate",
+    "packId": "p3-syndicate-14-psx-gangsters-hitmen-and-enforcers",
+    "url": "https://csaf.itch.io/syndicate-psx-gangsters",
+    "theme": "crime syndicate",
+    "basesInPack": 14,
+    "entitiesInPack": 42
+   }
+  },
+  {
+   "id": "fx_uk_rifleman",
+   "kind": "human",
+   "name": "British rifleman",
+   "tris": 1497,
+   "verts": 750,
+   "bones": 53,
+   "clips": 46,
+   "clipNames": [
+    "A_TPose",
+    "Crouch_Fwd_Loop",
+    "Crouch_Idle_Loop",
+    "Dance_Loop",
+    "Death01",
+    "Driving_Loop",
+    "Fixing_Kneeling",
+    "Hit_Chest",
+    "Hit_Head",
+    "Idle_Loop",
+    "Idle_Talking_Loop",
+    "Idle_Torch_Loop",
+    "Interact",
+    "Jog_Fwd_Loop",
+    "Jump_Land",
+    "Jump_Loop",
+    "Jump_Start",
+    "PickUp_Table",
+    "Pistol_Aim_Down",
+    "Pistol_Aim_Neutral",
+    "Pistol_Aim_Up",
+    "Pistol_Idle_Loop",
+    "Pistol_Reload",
+    "Pistol_Shoot",
+    "Punch_Cross",
+    "Punch_Enter",
+    "Punch_Jab",
+    "Push_Loop",
+    "Roll",
+    "Roll_RM",
+    "Sitting_Enter",
+    "Sitting_Exit",
+    "Sitting_Idle_Loop",
+    "Sitting_Talking_Loop",
+    "Spell_Simple_Enter",
+    "Spell_Simple_Exit",
+    "Spell_Simple_Idle_Loop",
+    "Spell_Simple_Shoot",
+    "Sprint_Loop",
+    "Swim_Fwd_Loop",
+    "Swim_Idle_Loop",
+    "Sword_Attack",
+    "Sword_Attack_RM",
+    "Sword_Idle",
+    "Walk_Formal_Loop",
+    "Walk_Loop"
+   ],
+   "skins": 3,
+   "texture": 256,
+   "files": [
+    {
+     "path": "models/fx_uk_rifleman/textures/fx_uk_rifleman_skin0.png",
+     "bytes": 71345,
+     "sha256": "8dc652b44c577f59bfefe18e4bb9a1868abcddb2cef393d1c908428c1e79eeb9"
+    },
+    {
+     "path": "models/fx_uk_rifleman/textures/fx_uk_rifleman_skin1.png",
+     "bytes": 71830,
+     "sha256": "8b4b22289613971f49ae11398a0df0d9c5fd38f6d8a3410df7688406cd7b09f0"
+    },
+    {
+     "path": "models/fx_uk_rifleman/textures/fx_uk_rifleman_skin2.png",
+     "bytes": 70154,
+     "sha256": "ba6f24b0dbddd44ac457b0d057898467e9602525973e933e05afafa168df9ffe"
+    },
+    {
+     "path": "models/fx_uk_rifleman/fx_uk_rifleman_skin0.glb",
+     "bytes": 2602336,
+     "sha256": "bda565ec44caa3b7be007c59e19affd423166f9a231853c968b6c0ed1364e303"
+    },
+    {
+     "path": "models/fx_uk_rifleman/fx_uk_rifleman_skin1.glb",
+     "bytes": 166144,
+     "sha256": "2f57134dc643f5fc5bee1e2cb89da18deaf3092f7c263fb1927062a7ece82071"
+    },
+    {
+     "path": "models/fx_uk_rifleman/fx_uk_rifleman_skin2.glb",
+     "bytes": 164468,
+     "sha256": "246254e1bb49c84c85478dda4214b89ca0100cd83375a31152ab00996c46f5aa"
+    },
+    {
+     "path": "models/fx_uk_rifleman/fx_uk_rifleman.fbx",
+     "bytes": 13082332,
+     "sha256": "6dc310831840f1c37a14e53864df86271b60505bc0ce09e54f4cbd80bec49652"
+    },
+    {
+     "path": "models/fx_uk_rifleman/fx_uk_rifleman.obj",
+     "bytes": 121676,
+     "sha256": "81ef7a6c27b2ac24a7c2443a79fe6b1c3efeead696f90436954259e964f320cf"
+    },
+    {
+     "path": "models/fx_uk_rifleman/fx_uk_rifleman.mtl",
+     "bytes": 262,
+     "sha256": "4e34d680c4be73badbd207ac8b0251edfa19900b7da51c0e9473c8a3db72139a"
+    },
+    {
+     "path": "blender_source/fx_uk_rifleman.blend",
+     "bytes": 11454359,
+     "sha256": "3b444484f0352d7ed2d6d5d51f9ca01ccd8c597aa75f3f357300fa59d1d199d7"
+    }
+   ],
+   "fromPack": {
+    "name": "Foxhole",
+    "folder": "Foxhole",
+    "packId": "p3-foxhole-14-psx-ww2-soldiers-allied-and-axis",
+    "url": "https://csaf.itch.io/foxhole-psx-ww2-soldiers",
+    "theme": "WW2",
+    "basesInPack": 14,
+    "entitiesInPack": 42
+   }
+  },
+  {
+   "id": "ea_fire_fiend",
+   "kind": "human",
+   "name": "Fire fiend",
+   "tris": 1496,
+   "verts": 750,
+   "bones": 53,
+   "clips": 46,
+   "clipNames": [
+    "A_TPose",
+    "Crouch_Fwd_Loop",
+    "Crouch_Idle_Loop",
+    "Dance_Loop",
+    "Death01",
+    "Driving_Loop",
+    "Fixing_Kneeling",
+    "Hit_Chest",
+    "Hit_Head",
+    "Idle_Loop",
+    "Idle_Talking_Loop",
+    "Idle_Torch_Loop",
+    "Interact",
+    "Jog_Fwd_Loop",
+    "Jump_Land",
+    "Jump_Loop",
+    "Jump_Start",
+    "PickUp_Table",
+    "Pistol_Aim_Down",
+    "Pistol_Aim_Neutral",
+    "Pistol_Aim_Up",
+    "Pistol_Idle_Loop",
+    "Pistol_Reload",
+    "Pistol_Shoot",
+    "Punch_Cross",
+    "Punch_Enter",
+    "Punch_Jab",
+    "Push_Loop",
+    "Roll",
+    "Roll_RM",
+    "Sitting_Enter",
+    "Sitting_Exit",
+    "Sitting_Idle_Loop",
+    "Sitting_Talking_Loop",
+    "Spell_Simple_Enter",
+    "Spell_Simple_Exit",
+    "Spell_Simple_Idle_Loop",
+    "Spell_Simple_Shoot",
+    "Sprint_Loop",
+    "Swim_Fwd_Loop",
+    "Swim_Idle_Loop",
+    "Sword_Attack",
+    "Sword_Attack_RM",
+    "Sword_Idle",
+    "Walk_Formal_Loop",
+    "Walk_Loop"
+   ],
+   "skins": 3,
+   "texture": 256,
+   "files": [
+    {
+     "path": "models/ea_fire_fiend/textures/ea_fire_fiend_skin0.png",
+     "bytes": 82336,
+     "sha256": "84d1824e721db0d052129fa1ceddb813905dc6b0f4d8300643bc2920be48ea9f"
+    },
+    {
+     "path": "models/ea_fire_fiend/textures/ea_fire_fiend_skin1.png",
+     "bytes": 83511,
+     "sha256": "8b78bbd5041248c0e332de45475505e5be6ba41879785956ff46a1049cf82df3"
+    },
+    {
+     "path": "models/ea_fire_fiend/textures/ea_fire_fiend_skin2.png",
+     "bytes": 83723,
+     "sha256": "014728e473eda25bd8fd9667335d2f6fb12c931bb2eb83b6c40b27f98b0502be"
+    },
+    {
+     "path": "models/ea_fire_fiend/ea_fire_fiend_skin0.glb",
+     "bytes": 2612892,
+     "sha256": "f2a5f1109e95552c9d32e8ebe1d91b3779064d1e6849d88a3b057e64879c68c8"
+    },
+    {
+     "path": "models/ea_fire_fiend/ea_fire_fiend_skin1.glb",
+     "bytes": 177364,
+     "sha256": "c398d20cf1469872f166e5766619ff6d3b8f5a06476b80d215b4f31a9da0ac7d"
+    },
+    {
+     "path": "models/ea_fire_fiend/ea_fire_fiend_skin2.glb",
+     "bytes": 177576,
+     "sha256": "de0b636232cd425ad9cd179c7693e3ac59233b7dc7f92600ba4c41f0c1bd981c"
+    },
+    {
+     "path": "models/ea_fire_fiend/ea_fire_fiend.fbx",
+     "bytes": 13082092,
+     "sha256": "794fda40af564a030d59f051cd29d1b7bff92d98186e1bb8bd1d70dc3a8af67c"
+    },
+    {
+     "path": "models/ea_fire_fiend/ea_fire_fiend.obj",
+     "bytes": 120912,
+     "sha256": "f1e2327bc02668cd1eb0b7989497c27fe5ab7994b5651430afc1ab91fda8a756"
+    },
+    {
+     "path": "models/ea_fire_fiend/ea_fire_fiend.mtl",
+     "bytes": 260,
+     "sha256": "e69fdfc5683aea37d70a48414b721b9f771eb67dd397fa7fc098cc8d930c1528"
+    },
+    {
+     "path": "blender_source/ea_fire_fiend.blend",
+     "bytes": 11468800,
+     "sha256": "137ccf1adc3153a59b3afa0abc49e76addd73a9c633a75ec88fcb2a78e8c9736"
+    }
+   ],
+   "fromPack": {
+    "name": "Eight Angles",
+    "folder": "EightAngles",
+    "packId": "p3-eight-angles-14-retro-fps-enemies-8-direction-billboard-sprites",
+    "url": "https://csaf.itch.io/eight-angles-retro-fps-enemies",
+    "theme": "retro FPS enemies",
+    "basesInPack": 14,
+    "entitiesInPack": 42
+   }
+  },
+  {
+   "id": "of_black_knight",
+   "kind": "human",
+   "name": "Black knight",
+   "tris": 1496,
+   "verts": 750,
+   "bones": 53,
+   "clips": 46,
+   "clipNames": [
+    "A_TPose",
+    "Crouch_Fwd_Loop",
+    "Crouch_Idle_Loop",
+    "Dance_Loop",
+    "Death01",
+    "Driving_Loop",
+    "Fixing_Kneeling",
+    "Hit_Chest",
+    "Hit_Head",
+    "Idle_Loop",
+    "Idle_Talking_Loop",
+    "Idle_Torch_Loop",
+    "Interact",
+    "Jog_Fwd_Loop",
+    "Jump_Land",
+    "Jump_Loop",
+    "Jump_Start",
+    "PickUp_Table",
+    "Pistol_Aim_Down",
+    "Pistol_Aim_Neutral",
+    "Pistol_Aim_Up",
+    "Pistol_Idle_Loop",
+    "Pistol_Reload",
+    "Pistol_Shoot",
+    "Punch_Cross",
+    "Punch_Enter",
+    "Punch_Jab",
+    "Push_Loop",
+    "Roll",
+    "Roll_RM",
+    "Sitting_Enter",
+    "Sitting_Exit",
+    "Sitting_Idle_Loop",
+    "Sitting_Talking_Loop",
+    "Spell_Simple_Enter",
+    "Spell_Simple_Exit",
+    "Spell_Simple_Idle_Loop",
+    "Spell_Simple_Shoot",
+    "Sprint_Loop",
+    "Swim_Fwd_Loop",
+    "Swim_Idle_Loop",
+    "Sword_Attack",
+    "Sword_Attack_RM",
+    "Sword_Idle",
+    "Walk_Formal_Loop",
+    "Walk_Loop"
+   ],
+   "skins": 3,
+   "texture": 256,
+   "files": [
+    {
+     "path": "models/of_black_knight/textures/of_black_knight_skin0.png",
+     "bytes": 61700,
+     "sha256": "be9bc522cd43b490cda7ce6b2e0cb48f7e6f04d7bc40a82aaea46364ccaf11f9"
+    },
+    {
+     "path": "models/of_black_knight/textures/of_black_knight_skin1.png",
+     "bytes": 62126,
+     "sha256": "74100c5bf6066441a359252ec83edc42014939cd7a25541a19c3db0955229fb5"
+    },
+    {
+     "path": "models/of_black_knight/textures/of_black_knight_skin2.png",
+     "bytes": 63384,
+     "sha256": "e3078c9a5b36eb56599a7d3e5a546aa9aa86352f95c447e292586e5e1f75b7d4"
+    },
+    {
+     "path": "models/of_black_knight/of_black_knight_skin0.glb",
+     "bytes": 2590504,
+     "sha256": "68b923c19755f355e630ad898352ca03ff688612cf427f2916287907e855590b"
+    },
+    {
+     "path": "models/of_black_knight/of_black_knight_skin1.glb",
+     "bytes": 154276,
+     "sha256": "13e49f33ff5114e23131d2e569937e9a695bf277ff6b3838052d3847eaa17dab"
+    },
+    {
+     "path": "models/of_black_knight/of_black_knight_skin2.glb",
+     "bytes": 155532,
+     "sha256": "ec6d36bbcb49dcfa3d8842adf9ec68fa350d54decaa89d690e24080153be9ed8"
+    },
+    {
+     "path": "models/of_black_knight/of_black_knight.fbx",
+     "bytes": 13082796,
+     "sha256": "c13ffaa884e99d27121e7ed678a581f03f60a01a169f2347bb878be44234bcff"
+    },
+    {
+     "path": "models/of_black_knight/of_black_knight.obj",
+     "bytes": 120356,
+     "sha256": "6b10ee6689ba1266289d3398da3e1f746fa761e5bc620c40c831397c88d83940"
+    },
+    {
+     "path": "models/of_black_knight/of_black_knight.mtl",
+     "bytes": 264,
+     "sha256": "af2707bb5d258808c71c789a63cebc657f2b92964a31b6fc828888f2072d79f2"
+    },
+    {
+     "path": "blender_source/of_black_knight.blend",
+     "bytes": 11437543,
+     "sha256": "6dcf5d6132664f58ea940bf3b7b3c45f8c74787710f113442f0dc7280cc2291d"
+    }
+   ],
+   "fromPack": {
+    "name": "Oathfall",
+    "folder": "Oathfall",
+    "packId": "p3-oathfall-14-psx-dark-fantasy-knights-and-hollow-warriors",
+    "url": "https://csaf.itch.io/oathfall-psx-dark-knights",
+    "theme": "dark fantasy",
+    "basesInPack": 14,
+    "entitiesInPack": 42
+   }
+  },
+  {
+   "id": "pw_witch_finder",
+   "kind": "human",
+   "name": "Witch finder",
+   "tris": 1498,
+   "verts": 750,
+   "bones": 53,
+   "clips": 46,
+   "clipNames": [
+    "A_TPose",
+    "Crouch_Fwd_Loop",
+    "Crouch_Idle_Loop",
+    "Dance_Loop",
+    "Death01",
+    "Driving_Loop",
+    "Fixing_Kneeling",
+    "Hit_Chest",
+    "Hit_Head",
+    "Idle_Loop",
+    "Idle_Talking_Loop",
+    "Idle_Torch_Loop",
+    "Interact",
+    "Jog_Fwd_Loop",
+    "Jump_Land",
+    "Jump_Loop",
+    "Jump_Start",
+    "PickUp_Table",
+    "Pistol_Aim_Down",
+    "Pistol_Aim_Neutral",
+    "Pistol_Aim_Up",
+    "Pistol_Idle_Loop",
+    "Pistol_Reload",
+    "Pistol_Shoot",
+    "Punch_Cross",
+    "Punch_Enter",
+    "Punch_Jab",
+    "Push_Loop",
+    "Roll",
+    "Roll_RM",
+    "Sitting_Enter",
+    "Sitting_Exit",
+    "Sitting_Idle_Loop",
+    "Sitting_Talking_Loop",
+    "Spell_Simple_Enter",
+    "Spell_Simple_Exit",
+    "Spell_Simple_Idle_Loop",
+    "Spell_Simple_Shoot",
+    "Sprint_Loop",
+    "Swim_Fwd_Loop",
+    "Swim_Idle_Loop",
+    "Sword_Attack",
+    "Sword_Attack_RM",
+    "Sword_Idle",
+    "Walk_Formal_Loop",
+    "Walk_Loop"
+   ],
+   "skins": 3,
+   "texture": 256,
+   "files": [
+    {
+     "path": "models/pw_witch_finder/textures/pw_witch_finder_skin0.png",
+     "bytes": 61508,
+     "sha256": "c043d1e40e95619a16eb3c9f22d69b9237c7f409388b1ab60daa58e05c22606c"
+    },
+    {
+     "path": "models/pw_witch_finder/textures/pw_witch_finder_skin1.png",
+     "bytes": 60808,
+     "sha256": "5ed131c34b0dba040ee087bf18517497757bc94e5207b32d7b4bcf4e1ad13cf2"
+    },
+    {
+     "path": "models/pw_witch_finder/textures/pw_witch_finder_skin2.png",
+     "bytes": 59817,
+     "sha256": "80b0c309e10eecc5967d95bb5d3c359c15dcfdafbf782acd3261ed7e4eb01faf"
+    },
+    {
+     "path": "models/pw_witch_finder/pw_witch_finder_skin0.glb",
+     "bytes": 2589592,
+     "sha256": "7a911e489815155319c5474565cd64573c9b294c74b1089094d5811d747a553c"
+    },
+    {
+     "path": "models/pw_witch_finder/pw_witch_finder_skin1.glb",
+     "bytes": 152236,
+     "sha256": "9fb3e491d4e0357a1c13596388f3024a1b88c71cc49be676ec8573ab0afffcac"
+    },
+    {
+     "path": "models/pw_witch_finder/pw_witch_finder_skin2.glb",
+     "bytes": 151248,
+     "sha256": "29128d16c64b9aa7a9dc30546cb615f7fe621e9c5c17674bb002258612cd69c3"
+    },
+    {
+     "path": "models/pw_witch_finder/pw_witch_finder.fbx",
+     "bytes": 13083132,
+     "sha256": "bf1285fec739f4f60ce0ed2d07b9924ae2658c254a8ae24b99704a9122a19b46"
+    },
+    {
+     "path": "models/pw_witch_finder/pw_witch_finder.obj",
+     "bytes": 120889,
+     "sha256": "d84685c960e6ada6bebe0fb7764fb1578bf8d7c48b20f4105b34ce9619d206de"
+    },
+    {
+     "path": "models/pw_witch_finder/pw_witch_finder.mtl",
+     "bytes": 264,
+     "sha256": "7779bf78b02404977453ddbea1f63038093597560fced5bde09f46edbbe9984d"
+    },
+    {
+     "path": "blender_source/pw_witch_finder.blend",
+     "bytes": 11438183,
+     "sha256": "84245f25b965b0355ce47afd8c9157f4038872e9ee8730d14568d3c6bc6c01ec"
+    }
+   ],
+   "fromPack": {
+    "name": "Plaguewick",
+    "folder": "Plaguewick",
+    "packId": "p3-plaguewick-14-psx-plague-village-characters",
+    "url": "https://csaf.itch.io/plaguewick-psx-plague-village",
+    "theme": "plague village",
+    "basesInPack": 14,
+    "entitiesInPack": 42
+   }
+  },
+  {
+   "id": "hc_king",
+   "kind": "human",
+   "name": "King",
+   "tris": 1498,
+   "verts": 765,
+   "bones": 53,
+   "clips": 46,
+   "clipNames": [
+    "A_TPose",
+    "Crouch_Fwd_Loop",
+    "Crouch_Idle_Loop",
+    "Dance_Loop",
+    "Death01",
+    "Driving_Loop",
+    "Fixing_Kneeling",
+    "Hit_Chest",
+    "Hit_Head",
+    "Idle_Loop",
+    "Idle_Talking_Loop",
+    "Idle_Torch_Loop",
+    "Interact",
+    "Jog_Fwd_Loop",
+    "Jump_Land",
+    "Jump_Loop",
+    "Jump_Start",
+    "PickUp_Table",
+    "Pistol_Aim_Down",
+    "Pistol_Aim_Neutral",
+    "Pistol_Aim_Up",
+    "Pistol_Idle_Loop",
+    "Pistol_Reload",
+    "Pistol_Shoot",
+    "Punch_Cross",
+    "Punch_Enter",
+    "Punch_Jab",
+    "Push_Loop",
+    "Roll",
+    "Roll_RM",
+    "Sitting_Enter",
+    "Sitting_Exit",
+    "Sitting_Idle_Loop",
+    "Sitting_Talking_Loop",
+    "Spell_Simple_Enter",
+    "Spell_Simple_Exit",
+    "Spell_Simple_Idle_Loop",
+    "Spell_Simple_Shoot",
+    "Sprint_Loop",
+    "Swim_Fwd_Loop",
+    "Swim_Idle_Loop",
+    "Sword_Attack",
+    "Sword_Attack_RM",
+    "Sword_Idle",
+    "Walk_Formal_Loop",
+    "Walk_Loop"
+   ],
+   "skins": 3,
+   "texture": 256,
+   "files": [
+    {
+     "path": "models/hc_king/textures/hc_king_skin0.png",
+     "bytes": 83369,
+     "sha256": "c7f364e666179a8969dc6f07e812f1fefb3ea3422893623a4b3301eb49ada520"
+    },
+    {
+     "path": "models/hc_king/textures/hc_king_skin1.png",
+     "bytes": 85141,
+     "sha256": "22fe81b8f4f17945de16e32d70b7e03f92cc35bb9efa876fe05e6b037b0dcf6a"
+    },
+    {
+     "path": "models/hc_king/textures/hc_king_skin2.png",
+     "bytes": 84796,
+     "sha256": "3d6aa8d8c7fa13f3972dd27be56cafdb4e2504565d49c91d041390ff4c1df5b7"
+    },
+    {
+     "path": "models/hc_king/hc_king_skin0.glb",
+     "bytes": 2617060,
+     "sha256": "7a6dd1ca8c7c51a80e5e0ae679ef20d2f6b82c5df4729b3be5971c7fec50e778"
+    },
+    {
+     "path": "models/hc_king/hc_king_skin1.glb",
+     "bytes": 182124,
+     "sha256": "83c5b73b45226c240574a76a289f0c588bee32fbcd78291940459a326dab29be"
+    },
+    {
+     "path": "models/hc_king/hc_king_skin2.glb",
+     "bytes": 181776,
+     "sha256": "7aae0be064f3ae43fd63a15b2639f72b0bf03d67e8ddb5a18c67347d71a08536"
+    },
+    {
+     "path": "models/hc_king/hc_king.fbx",
+     "bytes": 13082204,
+     "sha256": "2897b02f7ddcadf930ffc7ddc3205fc74d554fd8af391813fd0986f7f3a1c182"
+    },
+    {
+     "path": "models/hc_king/hc_king.obj",
+     "bytes": 123880,
+     "sha256": "b2253fc54af187a2f7e7b66286721cbdf76d4c66e3c27565ad460b9822e67634"
+    },
+    {
+     "path": "models/hc_king/hc_king.mtl",
+     "bytes": 248,
+     "sha256": "73430f629692d478a614b6fd9e08af9cd6eb89c7c9a3100380f5d8c3930cea26"
+    },
+    {
+     "path": "blender_source/hc_king.blend",
+     "bytes": 11470980,
+     "sha256": "4a65cc0bb7ad0b49332d798444435372e63800c95dc3650d9ecd222771d9ee3a"
+    }
+   ],
+   "fromPack": {
+    "name": "Highcourt",
+    "folder": "Highcourt",
+    "packId": "p3-highcourt-14-psx-royal-court-and-nobles",
+    "url": "https://csaf.itch.io/highcourt-psx-royal-court",
+    "theme": "royal court",
+    "basesInPack": 14,
+    "entitiesInPack": 42
+   }
+  },
+  {
+   "id": "bs_containment_specialist",
+   "kind": "human",
+   "name": "Containment specialist",
+   "tris": 1499,
+   "verts": 745,
+   "bones": 53,
+   "clips": 46,
+   "clipNames": [
+    "A_TPose",
+    "Crouch_Fwd_Loop",
+    "Crouch_Idle_Loop",
+    "Dance_Loop",
+    "Death01",
+    "Driving_Loop",
+    "Fixing_Kneeling",
+    "Hit_Chest",
+    "Hit_Head",
+    "Idle_Loop",
+    "Idle_Talking_Loop",
+    "Idle_Torch_Loop",
+    "Interact",
+    "Jog_Fwd_Loop",
+    "Jump_Land",
+    "Jump_Loop",
+    "Jump_Start",
+    "PickUp_Table",
+    "Pistol_Aim_Down",
+    "Pistol_Aim_Neutral",
+    "Pistol_Aim_Up",
+    "Pistol_Idle_Loop",
+    "Pistol_Reload",
+    "Pistol_Shoot",
+    "Punch_Cross",
+    "Punch_Enter",
+    "Punch_Jab",
+    "Push_Loop",
+    "Roll",
+    "Roll_RM",
+    "Sitting_Enter",
+    "Sitting_Exit",
+    "Sitting_Idle_Loop",
+    "Sitting_Talking_Loop",
+    "Spell_Simple_Enter",
+    "Spell_Simple_Exit",
+    "Spell_Simple_Idle_Loop",
+    "Spell_Simple_Shoot",
+    "Sprint_Loop",
+    "Swim_Fwd_Loop",
+    "Swim_Idle_Loop",
+    "Sword_Attack",
+    "Sword_Attack_RM",
+    "Sword_Idle",
+    "Walk_Formal_Loop",
+    "Walk_Loop"
+   ],
+   "skins": 3,
+   "texture": 256,
+   "files": [
+    {
+     "path": "models/bs_containment_specialist/textures/bs_containment_specialist_skin0.png",
+     "bytes": 69491,
+     "sha256": "bcae7338736c9eb9a7c8c0f10b84622c47d9b6a18119aa737385c1a33861b012"
+    },
+    {
+     "path": "models/bs_containment_specialist/textures/bs_containment_specialist_skin1.png",
+     "bytes": 60323,
+     "sha256": "dfaf5843b12d4ad156b272e6b5fafdfba6a2cea45b01366ede6af0991bb6b19d"
+    },
+    {
+     "path": "models/bs_containment_specialist/textures/bs_containment_specialist_skin2.png",
+     "bytes": 61210,
+     "sha256": "01cb9221d1a670aa7a7eb1a8025b9b7016627de15e40efc6f3082ca066be2a4b"
+    },
+    {
+     "path": "models/bs_containment_specialist/bs_containment_specialist_skin0.glb",
+     "bytes": 2599024,
+     "sha256": "14ff17289b728dcfde17b0478d5f628c52f4fb7afa8f0522f2966d7d36b007da"
+    },
+    {
+     "path": "models/bs_containment_specialist/bs_containment_specialist_skin1.glb",
+     "bytes": 153188,
+     "sha256": "9cb097f34737aecb281cd0f8eed970ecee230aacc567bb0cfc9e6909f0e264c4"
+    },
+    {
+     "path": "models/bs_containment_specialist/bs_containment_specialist_skin2.glb",
+     "bytes": 154076,
+     "sha256": "7263619e3c959bc05ee18a40b4f39045c89431f6f8ee79a700073dd824e4306d"
+    },
+    {
+     "path": "models/bs_containment_specialist/bs_containment_specialist.fbx",
+     "bytes": 13085612,
+     "sha256": "785546a1eca2997cdd68296c400becaedffef2800ef95acbe6563d72fd7977ec"
+    },
+    {
+     "path": "models/bs_containment_specialist/bs_containment_specialist.obj",
+     "bytes": 121228,
+     "sha256": "e5e8447740cc99bbb75b60508b5e41d56437e58b41c6f6fd8213634bf6c79cd9"
+    },
+    {
+     "path": "models/bs_containment_specialist/bs_containment_specialist.mtl",
+     "bytes": 284,
+     "sha256": "3004e557c3ba57777e668d0f62342ed39454fce69ea1e52c2d6f0e1334ce71c8"
+    },
+    {
+     "path": "blender_source/bs_containment_specialist.blend",
+     "bytes": 11457179,
+     "sha256": "28cd643da082d93ed693d8f91806bd17cbdf15763c40be4063fa4d0b72d9300c"
+    }
+   ],
+   "fromPack": {
+    "name": "Black Site",
+    "folder": "BlackSite",
+    "packId": "p3-black-site-14-psx-containment-facility-staff-and-response-team",
+    "url": "https://csaf.itch.io/black-site-psx-containment-facility",
+    "theme": "containment facility",
+    "basesInPack": 14,
+    "entitiesInPack": 42
+   }
+  },
+  {
+   "id": "bn_rabbit",
+   "kind": "human",
+   "name": "Rabbit mask",
+   "tris": 1498,
+   "verts": 761,
+   "bones": 53,
+   "clips": 46,
+   "clipNames": [
+    "A_TPose",
+    "Crouch_Fwd_Loop",
+    "Crouch_Idle_Loop",
+    "Dance_Loop",
+    "Death01",
+    "Driving_Loop",
+    "Fixing_Kneeling",
+    "Hit_Chest",
+    "Hit_Head",
+    "Idle_Loop",
+    "Idle_Talking_Loop",
+    "Idle_Torch_Loop",
+    "Interact",
+    "Jog_Fwd_Loop",
+    "Jump_Land",
+    "Jump_Loop",
+    "Jump_Start",
+    "PickUp_Table",
+    "Pistol_Aim_Down",
+    "Pistol_Aim_Neutral",
+    "Pistol_Aim_Up",
+    "Pistol_Idle_Loop",
+    "Pistol_Reload",
+    "Pistol_Shoot",
+    "Punch_Cross",
+    "Punch_Enter",
+    "Punch_Jab",
+    "Push_Loop",
+    "Roll",
+    "Roll_RM",
+    "Sitting_Enter",
+    "Sitting_Exit",
+    "Sitting_Idle_Loop",
+    "Sitting_Talking_Loop",
+    "Spell_Simple_Enter",
+    "Spell_Simple_Exit",
+    "Spell_Simple_Idle_Loop",
+    "Spell_Simple_Shoot",
+    "Sprint_Loop",
+    "Swim_Fwd_Loop",
+    "Swim_Idle_Loop",
+    "Sword_Attack",
+    "Sword_Attack_RM",
+    "Sword_Idle",
+    "Walk_Formal_Loop",
+    "Walk_Loop"
+   ],
+   "skins": 3,
+   "texture": 256,
+   "files": [
+    {
+     "path": "models/bn_rabbit/textures/bn_rabbit_skin0.png",
+     "bytes": 68514,
+     "sha256": "1259947d3f5eb96342f7dbd8e32e02028dcddd0b85c7ec3f7c4f2044a19f7eb9"
+    },
+    {
+     "path": "models/bn_rabbit/textures/bn_rabbit_skin1.png",
+     "bytes": 64942,
+     "sha256": "24141e8c27a38dfec0f5dbf3bd19db4f47b0315abb326a85a274a144db69a165"
+    },
+    {
+     "path": "models/bn_rabbit/textures/bn_rabbit_skin2.png",
+     "bytes": 65055,
+     "sha256": "a2790d8ef690f9284fc48da17766d8cb2d19b5cf244db15bf4e4cc9c5e6035a0"
+    },
+    {
+     "path": "models/bn_rabbit/bn_rabbit_skin0.glb",
+     "bytes": 2597032,
+     "sha256": "55241645c7816eb1e38ae75cccedab5ab54f7b2afea23b214b37ec5ebdcd1807"
+    },
+    {
+     "path": "models/bn_rabbit/bn_rabbit_skin1.glb",
+     "bytes": 156792,
+     "sha256": "d378188bf7f2f992724884736aa6ca87ee34c4282cdf5b5b4e026d5ebe7101e8"
+    },
+    {
+     "path": "models/bn_rabbit/bn_rabbit_skin2.glb",
+     "bytes": 156904,
+     "sha256": "b7b6d80960cfcb9c78534ab33b297fd6e7e2ece30d6ecafa784daac80b8a4923"
+    },
+    {
+     "path": "models/bn_rabbit/bn_rabbit.fbx",
+     "bytes": 13081356,
+     "sha256": "806c7b67110c6e97bfd7d504bf7f2676dd2648b343e1c93b4fcfa16c01674dd4"
+    },
+    {
+     "path": "models/bn_rabbit/bn_rabbit.obj",
+     "bytes": 120523,
+     "sha256": "74876d2638d2c045efef0c733c6157cf5dfcbec2c3499bce0b249a0cd95d4cc8"
+    },
+    {
+     "path": "models/bn_rabbit/bn_rabbit.mtl",
+     "bytes": 252,
+     "sha256": "3beee6f64ac4187639087cf35237c7ce8f69c9e8307edb094659b5c8090e11af"
+    },
+    {
+     "path": "blender_source/bn_rabbit.blend",
+     "bytes": 11454833,
+     "sha256": "17647d091a60946c118751092a2f222c994b075ed0e3f2c4b6ec63d00a45497c"
+    }
+   ],
+   "fromPack": {
+    "name": "Butcher's Night",
+    "folder": "ButchersNight",
+    "packId": "p3-butchers-night-14-psx-slasher-killers-and-masked-maniacs",
+    "url": "https://csaf.itch.io/butchers-night-psx-slasher-villains",
+    "theme": "slasher horror",
+    "basesInPack": 14,
+    "entitiesInPack": 42
+   }
+  },
+  {
+   "id": "sd_faceless_man",
+   "kind": "human",
+   "name": "Faceless man",
+   "tris": 1496,
+   "verts": 743,
+   "bones": 53,
+   "clips": 46,
+   "clipNames": [
+    "A_TPose",
+    "Crouch_Fwd_Loop",
+    "Crouch_Idle_Loop",
+    "Dance_Loop",
+    "Death01",
+    "Driving_Loop",
+    "Fixing_Kneeling",
+    "Hit_Chest",
+    "Hit_Head",
+    "Idle_Loop",
+    "Idle_Talking_Loop",
+    "Idle_Torch_Loop",
+    "Interact",
+    "Jog_Fwd_Loop",
+    "Jump_Land",
+    "Jump_Loop",
+    "Jump_Start",
+    "PickUp_Table",
+    "Pistol_Aim_Down",
+    "Pistol_Aim_Neutral",
+    "Pistol_Aim_Up",
+    "Pistol_Idle_Loop",
+    "Pistol_Reload",
+    "Pistol_Shoot",
+    "Punch_Cross",
+    "Punch_Enter",
+    "Punch_Jab",
+    "Push_Loop",
+    "Roll",
+    "Roll_RM",
+    "Sitting_Enter",
+    "Sitting_Exit",
+    "Sitting_Idle_Loop",
+    "Sitting_Talking_Loop",
+    "Spell_Simple_Enter",
+    "Spell_Simple_Exit",
+    "Spell_Simple_Idle_Loop",
+    "Spell_Simple_Shoot",
+    "Sprint_Loop",
+    "Swim_Fwd_Loop",
+    "Swim_Idle_Loop",
+    "Sword_Attack",
+    "Sword_Attack_RM",
+    "Sword_Idle",
+    "Walk_Formal_Loop",
+    "Walk_Loop"
+   ],
+   "skins": 3,
+   "texture": 256,
+   "files": [
+    {
+     "path": "models/sd_faceless_man/textures/sd_faceless_man_skin0.png",
+     "bytes": 62563,
+     "sha256": "79c7d81ac301925c7a498ceaeca73f6c706af684749b576842d2e0e2f22cb233"
+    },
+    {
+     "path": "models/sd_faceless_man/textures/sd_faceless_man_skin1.png",
+     "bytes": 55479,
+     "sha256": "8972e9965ea3e17244c6aaeca57159ad71ba36e01ceb9d148a8740ca6faf0c85"
+    },
+    {
+     "path": "models/sd_faceless_man/textures/sd_faceless_man_skin2.png",
+     "bytes": 57714,
+     "sha256": "743906941722cb188241167bd1b3c821d30e3a0aa1bbe51b36e74168fca137bc"
+    },
+    {
+     "path": "models/sd_faceless_man/sd_faceless_man_skin0.glb",
+     "bytes": 2590952,
+     "sha256": "818c43226a17daa69bd423c24859bb1e3565cfc2b9d4ed24ee29faa73fe6de28"
+    },
+    {
+     "path": "models/sd_faceless_man/sd_faceless_man_skin1.glb",
+     "bytes": 147208,
+     "sha256": "707bef7d4a0086750eea073c40061d8128320c62685403088e8d290c2b7581ab"
+    },
+    {
+     "path": "models/sd_faceless_man/sd_faceless_man_skin2.glb",
+     "bytes": 149444,
+     "sha256": "6433333524e40ca44aec2f27244cbc55c7645981a3535e0be94cb715cbb15c6b"
+    },
+    {
+     "path": "models/sd_faceless_man/sd_faceless_man.fbx",
+     "bytes": 13083580,
+     "sha256": "16d77627e3e1051f39e27c4118c96e451f5d6a3b74680b6a4aa1a293ce131ba4"
+    },
+    {
+     "path": "models/sd_faceless_man/sd_faceless_man.obj",
+     "bytes": 120641,
+     "sha256": "339ff746cc0510bd4a65912d8f32eb4274075f8d11a3b5aea4c7b2930d80bdec"
+    },
+    {
+     "path": "models/sd_faceless_man/sd_faceless_man.mtl",
+     "bytes": 264,
+     "sha256": "30ed981a3fdcd90d5351bd6fa4daeb77bb9b43067b655e981ed9d9e06c6cf4d3"
+    },
+    {
+     "path": "blender_source/sd_faceless_man.blend",
+     "bytes": 11440909,
+     "sha256": "2bcaae0b10587c9d973ac5b1d4315b8e168aef29c7d9d447911f7536a3f50f4b"
+    }
+   ],
+   "fromPack": {
+    "name": "Showa Dusk",
+    "folder": "ShowaDusk",
+    "packId": "p3-showa-dusk-14-psx-japanese-horror-townsfolk",
+    "url": "https://csaf.itch.io/showa-dusk-psx-japanese-horror-townsfolk",
+    "theme": "Japanese horror",
+    "basesInPack": 14,
+    "entitiesInPack": 42
+   }
+  },
+  {
+   "id": "cy_babushka",
+   "kind": "human",
+   "name": "Babushka",
+   "tris": 1496,
+   "verts": 754,
+   "bones": 53,
+   "clips": 46,
+   "clipNames": [
+    "A_TPose",
+    "Crouch_Fwd_Loop",
+    "Crouch_Idle_Loop",
+    "Dance_Loop",
+    "Death01",
+    "Driving_Loop",
+    "Fixing_Kneeling",
+    "Hit_Chest",
+    "Hit_Head",
+    "Idle_Loop",
+    "Idle_Talking_Loop",
+    "Idle_Torch_Loop",
+    "Interact",
+    "Jog_Fwd_Loop",
+    "Jump_Land",
+    "Jump_Loop",
+    "Jump_Start",
+    "PickUp_Table",
+    "Pistol_Aim_Down",
+    "Pistol_Aim_Neutral",
+    "Pistol_Aim_Up",
+    "Pistol_Idle_Loop",
+    "Pistol_Reload",
+    "Pistol_Shoot",
+    "Punch_Cross",
+    "Punch_Enter",
+    "Punch_Jab",
+    "Push_Loop",
+    "Roll",
+    "Roll_RM",
+    "Sitting_Enter",
+    "Sitting_Exit",
+    "Sitting_Idle_Loop",
+    "Sitting_Talking_Loop",
+    "Spell_Simple_Enter",
+    "Spell_Simple_Exit",
+    "Spell_Simple_Idle_Loop",
+    "Spell_Simple_Shoot",
+    "Sprint_Loop",
+    "Swim_Fwd_Loop",
+    "Swim_Idle_Loop",
+    "Sword_Attack",
+    "Sword_Attack_RM",
+    "Sword_Idle",
+    "Walk_Formal_Loop",
+    "Walk_Loop"
+   ],
+   "skins": 3,
+   "texture": 256,
+   "files": [
+    {
+     "path": "models/cy_babushka/textures/cy_babushka_skin0.png",
+     "bytes": 66828,
+     "sha256": "80a60661935b370e2f1e0a94bfc1689aa132c526a9b683bca8158b123ff948f4"
+    },
+    {
+     "path": "models/cy_babushka/textures/cy_babushka_skin1.png",
+     "bytes": 63954,
+     "sha256": "9bace0e311a876ee85a4cfdb1b1829d16a6f23ff880330e7a02ec8862f7fb389"
+    },
+    {
+     "path": "models/cy_babushka/textures/cy_babushka_skin2.png",
+     "bytes": 63889,
+     "sha256": "88ad15354b82922a05192c5985303146a898db89b970b70a57d2450854faf90a"
+    },
+    {
+     "path": "models/cy_babushka/cy_babushka_skin0.glb",
+     "bytes": 2594440,
+     "sha256": "37dfe4992a9fbefd4f2e84eac62b435712e5bbb8a94bdbbe94ead094e5974385"
+    },
+    {
+     "path": "models/cy_babushka/cy_babushka_skin1.glb",
+     "bytes": 154904,
+     "sha256": "4aa40a5936a734f28fe24edf69ee6ce26346c4b862417afd6a606388e4630b8b"
+    },
+    {
+     "path": "models/cy_babushka/cy_babushka_skin2.glb",
+     "bytes": 154840,
+     "sha256": "a6f7aa7ca32a059b1268af52f8385e1dc7297cac6a589040d57e45f216d57eab"
+    },
+    {
+     "path": "models/cy_babushka/cy_babushka.fbx",
+     "bytes": 13082732,
+     "sha256": "e73c25af7a39d163a2703f1f9c2f7e52964356c795db9d6c40dd287645cf5f8f"
+    },
+    {
+     "path": "models/cy_babushka/cy_babushka.obj",
+     "bytes": 121189,
+     "sha256": "a7087b4fce8f7ceaf6a6c4609c7aba6e2522c12a661c749fa8aa6f4dba99c419"
+    },
+    {
+     "path": "models/cy_babushka/cy_babushka.mtl",
+     "bytes": 256,
+     "sha256": "efea7656d8e350375e955400e8034c3e7ea775c92b861c03ee3aa69c3ac81263"
+    },
+    {
+     "path": "blender_source/cy_babushka.blend",
+     "bytes": 11454877,
+     "sha256": "7083c86b4de260aff2d68d08233cfc97ebb460d83e03b0a4c55c7da1b5a67919"
+    }
+   ],
+   "fromPack": {
+    "name": "Courtyard",
+    "folder": "Courtyard",
+    "packId": "p3-courtyard-14-psx-post-soviet-residents",
+    "url": "https://csaf.itch.io/courtyard-psx-post-soviet-residents",
+    "theme": "post-Soviet",
+    "basesInPack": 14,
+    "entitiesInPack": 42
+   }
+  },
+  {
+   "id": "zn_liquidator",
+   "kind": "human",
+   "name": "Liquidator",
+   "tris": 1498,
+   "verts": 755,
+   "bones": 53,
+   "clips": 46,
+   "clipNames": [
+    "A_TPose",
+    "Crouch_Fwd_Loop",
+    "Crouch_Idle_Loop",
+    "Dance_Loop",
+    "Death01",
+    "Driving_Loop",
+    "Fixing_Kneeling",
+    "Hit_Chest",
+    "Hit_Head",
+    "Idle_Loop",
+    "Idle_Talking_Loop",
+    "Idle_Torch_Loop",
+    "Interact",
+    "Jog_Fwd_Loop",
+    "Jump_Land",
+    "Jump_Loop",
+    "Jump_Start",
+    "PickUp_Table",
+    "Pistol_Aim_Down",
+    "Pistol_Aim_Neutral",
+    "Pistol_Aim_Up",
+    "Pistol_Idle_Loop",
+    "Pistol_Reload",
+    "Pistol_Shoot",
+    "Punch_Cross",
+    "Punch_Enter",
+    "Punch_Jab",
+    "Push_Loop",
+    "Roll",
+    "Roll_RM",
+    "Sitting_Enter",
+    "Sitting_Exit",
+    "Sitting_Idle_Loop",
+    "Sitting_Talking_Loop",
+    "Spell_Simple_Enter",
+    "Spell_Simple_Exit",
+    "Spell_Simple_Idle_Loop",
+    "Spell_Simple_Shoot",
+    "Sprint_Loop",
+    "Swim_Fwd_Loop",
+    "Swim_Idle_Loop",
+    "Sword_Attack",
+    "Sword_Attack_RM",
+    "Sword_Idle",
+    "Walk_Formal_Loop",
+    "Walk_Loop"
+   ],
+   "skins": 3,
+   "texture": 256,
+   "files": [
+    {
+     "path": "models/zn_liquidator/textures/zn_liquidator_skin0.png",
+     "bytes": 63924,
+     "sha256": "89d541186420d8000cbd1f6e4bdfaa9a6faef41bcaf3820bd18e6c4eb9ece0bf"
+    },
+    {
+     "path": "models/zn_liquidator/textures/zn_liquidator_skin1.png",
+     "bytes": 60042,
+     "sha256": "d0c3767c4a617f85fec50213822d3da1d4a01cdc16a8b17bdf3c61b160de51e3"
+    },
+    {
+     "path": "models/zn_liquidator/textures/zn_liquidator_skin2.png",
+     "bytes": 58528,
+     "sha256": "7f0167dc7fe81da5947aadb1c2c92491021e541bcea30a2a958bf3b3e07a8d75"
+    },
+    {
+     "path": "models/zn_liquidator/zn_liquidator_skin0.glb",
+     "bytes": 2593932,
+     "sha256": "bec00611327347d7e8aa4deb004a7347fa2fa239f2fbc4e7eb9e1b453c3b13a2"
+    },
+    {
+     "path": "models/zn_liquidator/zn_liquidator_skin1.glb",
+     "bytes": 153388,
+     "sha256": "a99734d6779367106560680165914ac288ac419b2296b73bcb86beeaeed3b473"
+    },
+    {
+     "path": "models/zn_liquidator/zn_liquidator_skin2.glb",
+     "bytes": 151872,
+     "sha256": "2afae97171a13eca3334b8f1426b6a9619c9311168d51e66da9d2e3a4a3f419d"
+    },
+    {
+     "path": "models/zn_liquidator/zn_liquidator.fbx",
+     "bytes": 13082988,
+     "sha256": "6bbaa2dc72183661c073e9238e75a7b3c01124591843d317767fbcfc3bb6b17a"
+    },
+    {
+     "path": "models/zn_liquidator/zn_liquidator.obj",
+     "bytes": 122108,
+     "sha256": "1c294a5cbb3b655c103ed87efc08d32d67ce30ce4024bb778316e12283942e48"
+    },
+    {
+     "path": "models/zn_liquidator/zn_liquidator.mtl",
+     "bytes": 260,
+     "sha256": "0ecf4959035659cd1788fe089b8a50159111f8d3df9905abbff610af19d4c06a"
+    },
+    {
+     "path": "blender_source/zn_liquidator.blend",
+     "bytes": 11441202,
+     "sha256": "ded0db5cf7f7256840c8d105996d3cd6615c85d0a8250d7cf412d8443dcf6afc"
+    }
+   ],
+   "fromPack": {
+    "name": "Cordon",
+    "folder": "Cordon",
+    "packId": "p3-cordon-14-psx-exclusion-zone-characters",
+    "url": "https://csaf.itch.io/cordon-psx-exclusion-zone-characters",
+    "theme": "exclusion zone",
+    "basesInPack": 14,
+    "entitiesInPack": 42
+   }
+  },
+  {
+   "id": "kb_track_walker",
+   "kind": "human",
+   "name": "Track walker",
+   "tris": 1497,
+   "verts": 751,
+   "bones": 53,
+   "clips": 46,
+   "clipNames": [
+    "A_TPose",
+    "Crouch_Fwd_Loop",
+    "Crouch_Idle_Loop",
+    "Dance_Loop",
+    "Death01",
+    "Driving_Loop",
+    "Fixing_Kneeling",
+    "Hit_Chest",
+    "Hit_Head",
+    "Idle_Loop",
+    "Idle_Talking_Loop",
+    "Idle_Torch_Loop",
+    "Interact",
+    "Jog_Fwd_Loop",
+    "Jump_Land",
+    "Jump_Loop",
+    "Jump_Start",
+    "PickUp_Table",
+    "Pistol_Aim_Down",
+    "Pistol_Aim_Neutral",
+    "Pistol_Aim_Up",
+    "Pistol_Idle_Loop",
+    "Pistol_Reload",
+    "Pistol_Shoot",
+    "Punch_Cross",
+    "Punch_Enter",
+    "Punch_Jab",
+    "Push_Loop",
+    "Roll",
+    "Roll_RM",
+    "Sitting_Enter",
+    "Sitting_Exit",
+    "Sitting_Idle_Loop",
+    "Sitting_Talking_Loop",
+    "Spell_Simple_Enter",
+    "Spell_Simple_Exit",
+    "Spell_Simple_Idle_Loop",
+    "Spell_Simple_Shoot",
+    "Sprint_Loop",
+    "Swim_Fwd_Loop",
+    "Swim_Idle_Loop",
+    "Sword_Attack",
+    "Sword_Attack_RM",
+    "Sword_Idle",
+    "Walk_Formal_Loop",
+    "Walk_Loop"
+   ],
+   "skins": 3,
+   "texture": 256,
+   "files": [
+    {
+     "path": "models/kb_track_walker/textures/kb_track_walker_skin0.png",
+     "bytes": 63186,
+     "sha256": "a385192a246545d73515e46795aaaa55138016baf94d044e56c5d5b2a61403d7"
+    },
+    {
+     "path": "models/kb_track_walker/textures/kb_track_walker_skin1.png",
+     "bytes": 60486,
+     "sha256": "ba4266bb9cbb6350e96caf79d370525e199b9c2bfd7b2bc65375c47534615675"
+    },
+    {
+     "path": "models/kb_track_walker/textures/kb_track_walker_skin2.png",
+     "bytes": 61230,
+     "sha256": "07760fa0b64320ea17e0de4392d00d35085bbf9913458343545483abc48b3e08"
+    },
+    {
+     "path": "models/kb_track_walker/kb_track_walker_skin0.glb",
+     "bytes": 2593796,
+     "sha256": "1dd4ba322a3661a2441e4925ab3197964eefe34161b94badf16f2b7f70cf6ebe"
+    },
+    {
+     "path": "models/kb_track_walker/kb_track_walker_skin1.glb",
+     "bytes": 154436,
+     "sha256": "d3353da8055bb75331159a57b3dfc78c9b36cd8e3daf7f38d5efa7f63b96f230"
+    },
+    {
+     "path": "models/kb_track_walker/kb_track_walker_skin2.glb",
+     "bytes": 155180,
+     "sha256": "e58138838ff138b0423a57ac19957dfa2ff0f504a35d63ec49b254a4a3ce96f1"
+    },
+    {
+     "path": "models/kb_track_walker/kb_track_walker.fbx",
+     "bytes": 13083052,
+     "sha256": "28caa6ac55e8602457c60fb50bd0b0dd99351c08f6a042b06688cdb1ae514493"
+    },
+    {
+     "path": "models/kb_track_walker/kb_track_walker.obj",
+     "bytes": 121424,
+     "sha256": "f1e9dbdc03ad2da29879aa0a18f07a8e37258d0e3c9a14fd9f183d3d91a45450"
+    },
+    {
+     "path": "models/kb_track_walker/kb_track_walker.mtl",
+     "bytes": 264,
+     "sha256": "e88be43bd2b3714e24b7f486f8cbfef5a16f0796c8f5a933392a529992058885"
+    },
+    {
+     "path": "blender_source/kb_track_walker.blend",
+     "bytes": 11440337,
+     "sha256": "fc17ec219764463ccb3c37bb58f2aee904b07a51bdd569957150eb8829b94649"
+    }
+   ],
+   "fromPack": {
+    "name": "Kombinat",
+    "folder": "Kombinat",
+    "packId": "p3-kombinat-14-psx-soviet-factory-rail-and-metro-workers",
+    "url": "https://csaf.itch.io/kombinat-psx-soviet-factory-rail-and-metro-workers",
+    "theme": "Soviet industrial",
+    "basesInPack": 14,
+    "entitiesInPack": 42
+   }
+  }
+ ]
+}

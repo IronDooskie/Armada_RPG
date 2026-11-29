@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bas26410kgyac"
+path="res://.godot/imported/pw_witch_finder.obj-ba39aafd61f76c844b9699b9e74c147b.mesh"
+
+[deps]
+
+files=["res://.godot/imported/pw_witch_finder.obj-ba39aafd61f76c844b9699b9e74c147b.mesh"]
+
+source_file="res://Assets/Characters/psx/PSX_Characters_Sampler/models/pw_witch_finder/pw_witch_finder.obj"
+dest_files=["res://.godot/imported/pw_witch_finder.obj-ba39aafd61f76c844b9699b9e74c147b.mesh", "res://.godot/imported/pw_witch_finder.obj-ba39aafd61f76c844b9699b9e74c147b.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

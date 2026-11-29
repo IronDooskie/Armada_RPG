@@ -1,0 +1,48 @@
+[gd_scene load_steps=5 format=3 uid="uid://buxasqnkete4u"]
+
+[ext_resource type="Script" uid="uid://dela4bjsvybqu" path="res://Scripts/robot_dummy.gd" id="1_p01i2"]
+[ext_resource type="PackedScene" uid="uid://x0t1a2sdpe1w" path="res://Assets/SciFi_Props/glTF/Enemy_QuadShell.gltf" id="2_6jyky"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_p01i2"]
+height = 1.355
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_p01i2"]
+radius = 10.0
+
+[node name="Robot_dummy" type="CharacterBody3D" groups=["enemies"]]
+script = ExtResource("1_p01i2")
+
+[node name="Enemy_QuadShell" parent="." instance=ExtResource("2_6jyky")]
+
+[node name="Skeleton3D" parent="Enemy_QuadShell/Rig" index="0"]
+bones/6/position = Vector3(0, 0.66189706, 0)
+bones/8/rotation = Quaternion(-0.14913861, -0.39737046, -0.5519596, 0.717771)
+bones/9/rotation = Quaternion(0.13005303, 0.33220038, 0.74684983, 0.5611991)
+bones/10/rotation = Quaternion(-0.09691141, -0.31656438, -0.7786223, 0.5330502)
+bones/12/rotation = Quaternion(0.082635686, 0.44760552, -0.5649124, 0.6882548)
+bones/13/rotation = Quaternion(-0.056861576, -0.38419136, 0.75604546, 0.5268389)
+bones/14/rotation = Quaternion(0.09574711, 0.36397976, -0.77872616, 0.50193316)
+bones/16/rotation = Quaternion(-0.1491386, 0.3973705, 0.5519596, 0.7177709)
+bones/17/rotation = Quaternion(0.13005304, -0.3322004, -0.74684983, 0.5611991)
+bones/18/rotation = Quaternion(-0.09691138, 0.31656447, 0.7786223, 0.5330503)
+bones/20/rotation = Quaternion(0.08263571, -0.44760555, 0.5649124, 0.68825483)
+bones/21/rotation = Quaternion(-0.05686154, 0.38419127, -0.7560454, 0.5268389)
+bones/22/rotation = Quaternion(0.09574708, -0.36397976, 0.7787261, 0.5019332)
+bones/23/position = Vector3(0.2285085, 0.30428615, -0.071356624)
+bones/24/position = Vector3(-0.2285085, 0.30428615, -0.071356624)
+
+[node name="AnimationPlayer" parent="Enemy_QuadShell" index="1"]
+autoplay = "Idle"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.68, 0)
+shape = SubResource("CapsuleShape3D_p01i2")
+debug_color = Color(0.820676, 0.26660347, 0.7558011, 0.41960785)
+
+[node name="DetectionArea" type="Area3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DetectionArea"]
+visible = false
+shape = SubResource("SphereShape3D_p01i2")
+
+[editable path="Enemy_QuadShell"]

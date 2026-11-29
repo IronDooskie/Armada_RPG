@@ -1,0 +1,265 @@
+[gd_scene load_steps=10 format=3 uid="uid://bb8j3mb7bd5m4"]
+
+[ext_resource type="PackedScene" uid="uid://bidn6wo31m8h" path="res://Scenes/Enviroments/spaceship.tscn" id="1_6xalq"]
+[ext_resource type="PackedScene" uid="uid://rwof4ef76v5q" path="res://Scenes/Enviroments/hud.tscn" id="2_ledv1"]
+[ext_resource type="Script" uid="uid://b5phj0bhv75ja" path="res://Scripts/Combat/combat_manager.gd" id="3_ledv1"]
+[ext_resource type="Shader" uid="uid://bqp7ki41ss7w" path="res://Scripts/Combat/game_interface.gdshader" id="4_1fcfd"]
+[ext_resource type="FontFile" uid="uid://b8ak8e2acq4d" path="res://Assets/Fonts/TrueType (.ttf)/AlphaProta-Regular.ttf" id="5_eir3g"]
+[ext_resource type="FontFile" uid="uid://dvgrvi08rdybs" path="res://Assets/Fonts/TrueType (.ttf)/AlphaProta-Italic.ttf" id="6_q5jah"]
+[ext_resource type="Shader" uid="uid://bfkph8iwqycpe" path="res://Scripts/Combat/interference_background.gdshader" id="7_eir3g"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_nqake"]
+shader = ExtResource("4_1fcfd")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_q5jah"]
+shader = ExtResource("7_eir3g")
+
+[node name="GameInterface" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="SubViewportContainer" type="SubViewportContainer" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+stretch = true
+
+[node name="SubViewport" type="SubViewport" parent="HBoxContainer/SubViewportContainer"]
+handle_input_locally = false
+size = Vector2i(828, 648)
+render_target_update_mode = 4
+
+[node name="Spaceship" parent="HBoxContainer/SubViewportContainer/SubViewport" instance=ExtResource("1_6xalq")]
+
+[node name="HUD" parent="HBoxContainer" instance=ExtResource("2_ledv1")]
+custom_minimum_size = Vector2(320, 641)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Sidebar" parent="HBoxContainer/HUD" index="0"]
+anchors_preset = 15
+anchor_left = 0.0
+offset_left = 0.0
+offset_bottom = 0.0
+grow_horizontal = 2
+
+[node name="CombatManager" type="Node" parent="." groups=["combat_manager"]]
+script = ExtResource("3_ledv1")
+
+[node name="CombatUI" type="CanvasLayer" parent="CombatManager"]
+
+[node name="CombatAlert" type="Control" parent="CombatManager/CombatUI"]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="AlertBackground" type="ColorRect" parent="CombatManager/CombatUI/CombatAlert"]
+material = SubResource("ShaderMaterial_nqake")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="AlertTitle" type="Label" parent="CombatManager/CombatUI/CombatAlert"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -69.0
+offset_right = 69.0
+offset_bottom = 23.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.8392157, 0.6784314, 0.3764706, 1)
+theme_override_fonts/font = ExtResource("6_q5jah")
+theme_override_font_sizes/font_size = 36
+text = "⚠ SYSTEM ALERT"
+horizontal_alignment = 1
+
+[node name="AlertMessage" type="Label" parent="CombatManager/CombatUI/CombatAlert"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -282.0
+offset_top = -17.0
+offset_right = 282.0
+offset_bottom = 17.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.9098039, 0.3647059, 0.3647059, 1)
+theme_override_fonts/font = ExtResource("6_q5jah")
+theme_override_font_sizes/font_size = 24
+text = "THREAT DETECTED — COMBAT MODE ACTIVATED"
+
+[node name="AlertStatus" type="Label" parent="CombatManager/CombatUI/CombatAlert"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -165.0
+offset_top = -27.23999
+offset_right = 165.0
+offset_bottom = -4.23999
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.5411765, 0.60784316, 0.65882355, 1)
+theme_override_fonts/font = ExtResource("5_eir3g")
+theme_override_font_sizes/font_size = 21
+text = "TACTICAL SYSTEMS ONLINE"
+
+[node name="CombatInterference" type="Control" parent="CombatManager/CombatUI"]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="InterfaceBackground" type="ColorRect" parent="CombatManager/CombatUI/CombatInterference"]
+material = SubResource("ShaderMaterial_q5jah")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="CombatPanel" type="Control" parent="CombatManager/CombatUI"]
+custom_minimum_size = Vector2(260, 130)
+layout_mode = 3
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -451.0
+offset_top = -150.0
+offset_right = 149.0
+offset_bottom = -20.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CombatManager/CombatUI/CombatPanel"]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 12.0
+offset_top = 12.0
+offset_right = -12.0
+offset_bottom = -12.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CombatManager/CombatUI/CombatPanel/HBoxContainer"]
+custom_minimum_size = Vector2(178, 0)
+layout_mode = 2
+
+[node name="TurnLabel" type="Label" parent="CombatManager/CombatUI/CombatPanel/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ActionPointsLabel" type="Label" parent="CombatManager/CombatUI/CombatPanel/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="MoveButton" type="Button" parent="CombatManager/CombatUI/CombatPanel/HBoxContainer"]
+layout_mode = 2
+text = "MOVE
+"
+
+[node name="ShootButton" type="Button" parent="CombatManager/CombatUI/CombatPanel/HBoxContainer"]
+layout_mode = 2
+text = "SHOOT
+"
+
+[node name="EndTurnButton" type="Button" parent="CombatManager/CombatUI/CombatPanel/HBoxContainer"]
+layout_mode = 2
+text = "END TURN"
+
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/DormRoom"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/DormRoom/Enviroment/NavigationRegion3D/Platform_DarkPlates2"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/DormRoom/Enviroment/NavigationRegion3D/ShortWall_Band2_Straight4"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/DormRoom/Enviroment/NavigationRegion3D/ShortWall_Band2_Straight6"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/DormRoom/Enviroment/NavigationRegion3D/ShortWall_Band2_Straight15"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/DormRoom/Enviroment/NavigationRegion3D/Door_Frame_SquareTall2"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/Door_Frame_Square2"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_AccentStrip_Corner_Inner2"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_AccentStrip_Corner_Inner4"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_AccentStrip_Corner_Inner6"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_AccentStrip_Corner_Inner7"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_AccentStrip_Corner_Inner10"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_AccentStrip_Corner_Inner3"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_AccentStrip_Corner_Inner5"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_AccentStrip_Corner_Inner8"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_AccentStrip_Corner_Inner9"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_AccentStrip_Corner_Inner11"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Band2_Straight10"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Band2_Straight41"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_DarkMetal2_Straight2"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_DarkMetal2_Straight8"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Band2_Corner_Outer2"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Band2_Corner_Outer3"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Band2_Straight13"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Band2_Straight16"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Band2_Straight19"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Band2_Straight33"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Band2_Straight34"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Band2_Straight22"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Band2_Straight23"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Triangles_Straight2"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Triangles_Straight35"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Triangles_Straight15"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Triangles_Straight16"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Triangles_Corner_Outer2"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/Door_Frame_A2"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Metal2_Corner_Inner2"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Metal2_Corner_Inner3"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Triangles_Corner_Outer3"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/Door_Frame_SquareTall2"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Simple2_Straight2"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Simple2_Straight3"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Simple2_Straight4"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Simple2_Straight5"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Simple2_Straight6"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Simple2_Straight7"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Simple2_Straight8"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Simple2_Straight9"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Simple2_Straight10"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Simple2_Straight11"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/trainingroom_prop"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/trainingroo_prop2"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/trainingroom_prop3"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/NavigationRegion3D/trainingroom_prop4"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/Furniture/Prop_Desk_Small2"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/Furniture/Prop_Desk_Medium2"]
+[editable path="HBoxContainer/SubViewportContainer/SubViewport/Spaceship/NavigationRegion3D/MainHallway/Furniture/Prop_Rail_38"]
+[editable path="HBoxContainer/HUD"]

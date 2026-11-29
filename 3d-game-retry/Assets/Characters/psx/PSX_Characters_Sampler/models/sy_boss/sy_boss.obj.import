@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://jg5uev2ngk46"
+path="res://.godot/imported/sy_boss.obj-5c988cd1a01c7e2d4ae1d3521904bf3f.mesh"
+
+[deps]
+
+files=["res://.godot/imported/sy_boss.obj-5c988cd1a01c7e2d4ae1d3521904bf3f.mesh"]
+
+source_file="res://Assets/Characters/psx/PSX_Characters_Sampler/models/sy_boss/sy_boss.obj"
+dest_files=["res://.godot/imported/sy_boss.obj-5c988cd1a01c7e2d4ae1d3521904bf3f.mesh", "res://.godot/imported/sy_boss.obj-5c988cd1a01c7e2d4ae1d3521904bf3f.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

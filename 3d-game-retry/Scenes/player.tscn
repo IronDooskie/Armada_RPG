@@ -1,0 +1,115 @@
+[gd_scene load_steps=8 format=3 uid="uid://b54rwc42q53fb"]
+
+[ext_resource type="Script" uid="uid://bredptvkjvru4" path="res://Scripts/player.gd" id="1_cvnsp"]
+[ext_resource type="PackedScene" uid="uid://cdcawykjqwwf4" path="res://Assets/Characters/psx/PSX_Characters_Sampler/models/op_sergeant/op_sergeant_skin0.glb" id="2_vgqql"]
+[ext_resource type="Script" path="res://Scripts/inventory_manager.gd" id="3_6t5aa"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_cvnsp"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_6t5aa"]
+radius = 0.2
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6t5aa"]
+shading_mode = 0
+albedo_color = Color(0.8392157, 0.6784314, 0.3764706, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_vgqql"]
+material = SubResource("StandardMaterial3D_6t5aa")
+top_radius = 0.05
+bottom_radius = 0.05
+height = 1.0
+
+[node name="Player" type="CharacterBody3D" groups=["player"]]
+script = ExtResource("1_cvnsp")
+
+[node name="op_sergeant_skin0" parent="." instance=ExtResource("2_vgqql")]
+
+[node name="Skeleton3D" parent="op_sergeant_skin0/op_sergeant_rig" index="0"]
+bones/1/position = Vector3(-0.0023008643, 0.08669494, 0.8767469)
+bones/1/rotation = Quaternion(0.7568275, -0.08839979, -0.075131975, 0.6432362)
+bones/3/rotation = Quaternion(-0.030479599, 0.00011458078, 0.00012493465, 0.9995354)
+bones/4/rotation = Quaternion(0.13988417, 0.00031308958, 0.0003992157, 0.99016774)
+bones/5/rotation = Quaternion(0.017461356, -0.00023732567, -0.00024181348, 0.99984753)
+bones/6/rotation = Quaternion(0.00011216217, 0.09600191, -0.003021962, 0.9953766)
+bones/7/rotation = Quaternion(-0.59995586, -0.37315574, -0.39449233, 0.58752334)
+bones/8/rotation = Quaternion(-0.28540736, 0.6733943, -0.49669963, 0.46730322)
+bones/9/rotation = Quaternion(0.2830382, 0.041643184, -0.004648975, 0.9581929)
+bones/10/rotation = Quaternion(0.10600881, 0.006375758, -0.025674546, 0.9940133)
+bones/11/rotation = Quaternion(0.44519046, 0.54936886, -0.4451941, 0.54936475)
+bones/12/rotation = Quaternion(0.6233419, 3.176785e-08, 2.2279406e-07, 0.7819494)
+bones/13/rotation = Quaternion(0.62334144, -2.0009223e-07, 5.121413e-08, 0.78194976)
+bones/14/rotation = Quaternion(0.4320899, 0.53869975, -0.45804635, 0.5597271)
+bones/15/rotation = Quaternion(0.62334126, 0.00094345666, 0.0011836834, 0.7819485)
+bones/16/rotation = Quaternion(0.6233411, -0.0007043569, -0.0008834013, 0.78194934)
+bones/17/rotation = Quaternion(0.50405717, 0.5115413, -0.43515158, 0.54304236)
+bones/18/rotation = Quaternion(0.62316287, -0.020061523, 0.01492552, 0.7816923)
+bones/19/rotation = Quaternion(0.62334156, 0.00037984166, 0.00047663014, 0.7819494)
+bones/20/rotation = Quaternion(0.43533972, 0.54135597, -0.45490387, 0.5572033)
+bones/21/rotation = Quaternion(0.6233419, 7.3179135e-06, 9.58751e-06, 0.7819494)
+bones/22/rotation = Quaternion(0.6233412, -0.00066521653, -0.0008345073, 0.78194934)
+bones/23/rotation = Quaternion(0.29083866, 0.94964916, 0.11458322, 0.021216927)
+bones/24/rotation = Quaternion(0.21938989, 0.023802673, -0.0053045484, 0.9753325)
+bones/25/rotation = Quaternion(0.6873882, -0.00030979788, -0.00044535566, 0.7262901)
+bones/26/rotation = Quaternion(-0.6360745, 0.31024757, 0.32981998, 0.6247997)
+bones/27/rotation = Quaternion(-0.2936224, -0.68030876, 0.4707768, 0.4788894)
+bones/28/rotation = Quaternion(0.36733738, -0.152573, 0.061222535, 0.9154434)
+bones/29/rotation = Quaternion(0.11670908, 0.0029166285, 0.044778634, 0.992152)
+bones/30/rotation = Quaternion(0.44519106, -0.54936874, 0.4451941, 0.54936445)
+bones/31/rotation = Quaternion(0.62334144, 2.5142262e-07, 3.0152627e-08, 0.78194976)
+bones/32/rotation = Quaternion(0.62334144, 1.5245102e-07, -2.1438468e-07, 0.78194976)
+bones/33/rotation = Quaternion(0.43209007, -0.5386996, 0.45804664, 0.5597269)
+bones/34/rotation = Quaternion(0.6233408, -0.00094350486, -0.0011834368, 0.78194886)
+bones/35/rotation = Quaternion(0.6233416, 0.00070415717, 0.0008831485, 0.7819489)
+bones/36/rotation = Quaternion(0.50405705, -0.51154137, 0.43515167, 0.5430423)
+bones/37/rotation = Quaternion(0.6231632, 0.020061161, -0.014925343, 0.7816921)
+bones/38/rotation = Quaternion(0.6233418, -0.00038013177, -0.00047648718, 0.78194934)
+bones/39/rotation = Quaternion(0.43534002, -0.54135585, 0.45490408, 0.5572031)
+bones/40/rotation = Quaternion(0.6233412, -7.5467524e-06, -9.3664785e-06, 0.78195)
+bones/41/rotation = Quaternion(0.6233416, 0.0006649283, 0.00083434826, 0.78194886)
+bones/42/rotation = Quaternion(-0.290838, 0.9496492, 0.11458382, -0.021217294)
+bones/43/rotation = Quaternion(0.21939024, -0.023802593, 0.0053045396, 0.9753324)
+bones/44/rotation = Quaternion(0.68738836, 0.0003091445, 0.00044456587, 0.72628987)
+bones/45/rotation = Quaternion(0.96400666, 0.11425266, -0.014086988, 0.23966463)
+bones/46/rotation = Quaternion(0.17972308, -0.11193217, 0.020578153, 0.97711176)
+bones/47/rotation = Quaternion(-0.49313208, 0.020155506, 0.09662683, 0.8643366)
+bones/48/rotation = Quaternion(-0.00013713955, 0.9643068, -0.26478747, -0.000499535)
+bones/49/rotation = Quaternion(0.99336386, -0.11313746, 0.01394961, 0.015282422)
+bones/50/rotation = Quaternion(0.12315099, 0.35758698, -0.04764372, 0.9244975)
+bones/51/rotation = Quaternion(-0.58440375, -0.051524945, -0.16100985, 0.7936581)
+bones/52/rotation = Quaternion(-0.00013702954, 0.9643067, -0.26478767, -0.00049954193)
+
+[node name="PistolHipAttachment" type="BoneAttachment3D" parent="op_sergeant_skin0/op_sergeant_rig/Skeleton3D" index="1"]
+transform = Transform3D(0.94903636, -0.18914233, 0.25210193, -0.2264378, -0.9655803, 0.12798685, 0.21921647, -0.17854917, -0.9592018, -0.10040482, 0.89673525, -0.058650635)
+bone_name = "DEF-thigh.R"
+bone_idx = 49
+
+[node name="PistolHandAttachment" type="BoneAttachment3D" parent="op_sergeant_skin0/op_sergeant_rig/Skeleton3D" index="2"]
+transform = Transform3D(-0.98535645, -0.15205589, 0.07714606, 0.17037244, -0.86008674, 0.4808568, -0.0067649786, 0.48695904, 0.8733982, -0.2964418, 0.9220231, -0.20103285)
+bone_name = "DEF-hand.R"
+bone_idx = 29
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." groups=["player"]]
+transform = Transform3D(0.7499269, 0, 0.0104716355, 0, 0.75, 0, -0.0104716355, 0, 0.7499269, 0, 1, 0)
+shape = SubResource("CapsuleShape3D_cvnsp")
+
+[node name="SpringArm3D" type="SpringArm3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.90630776, 0.42261827, 0, -0.42261827, 0.90630776, 0, 1.5, 0)
+shape = SubResource("SphereShape3D_6t5aa")
+spring_length = 4.0
+
+[node name="Camera3D" type="Camera3D" parent="SpringArm3D"]
+transform = Transform3D(1, 0, 0, 0, 0.9659258, 0.25881904, 0, -0.25881904, 0.9659258, 0, 0, 0)
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="."]
+path_desired_distance = 0.7
+target_desired_distance = 0.2
+
+[node name="InventoryManager" type="Node" parent="."]
+script = ExtResource("3_6t5aa")
+
+[node name="MovementPreview" type="MeshInstance3D" parent="."]
+mesh = SubResource("CylinderMesh_vgqql")
+
+[node name="MovementPreviewAgent" type="NavigationAgent3D" parent="."]
+
+[editable path="op_sergeant_skin0"]

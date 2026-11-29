@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dpj4lmx7d7cd0"
+path="res://.godot/imported/zn_liquidator.obj-4b385dcca2df568d85c5668ce061ee4d.mesh"
+
+[deps]
+
+files=["res://.godot/imported/zn_liquidator.obj-4b385dcca2df568d85c5668ce061ee4d.mesh"]
+
+source_file="res://Assets/Characters/psx/PSX_Characters_Sampler/models/zn_liquidator/zn_liquidator.obj"
+dest_files=["res://.godot/imported/zn_liquidator.obj-4b385dcca2df568d85c5668ce061ee4d.mesh", "res://.godot/imported/zn_liquidator.obj-4b385dcca2df568d85c5668ce061ee4d.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

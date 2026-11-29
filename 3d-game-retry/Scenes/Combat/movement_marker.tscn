@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://d2cjf8kcg354y"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_efjfj"]
+top_radius = 0.35
+bottom_radius = 0.35
+height = 0.025
+radial_segments = 32
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mgvg1"]
+shading_mode = 0
+albedo_color = Color(0.8392157, 0.6784314, 0.3764706, 1)
+
+[node name="MovementMarker" type="Node3D"]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("CylinderMesh_efjfj")
+surface_material_override/0 = SubResource("StandardMaterial3D_mgvg1")

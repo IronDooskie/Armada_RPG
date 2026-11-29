@@ -1,0 +1,134 @@
+[gd_scene load_steps=14 format=3 uid="uid://gygkatrdr4qy"]
+
+[ext_resource type="PackedScene" uid="uid://dwsw5rq1qpinq" path="res://Scenes/dorm_room.tscn" id="1_5ajj3"]
+[ext_resource type="PackedScene" path="res://Scenes/main_hallway.tscn" id="2_qkqkj"]
+[ext_resource type="PackedScene" uid="uid://b54rwc42q53fb" path="res://Scenes/player.tscn" id="3_1hcmv"]
+[ext_resource type="PackedScene" uid="uid://b016r8qg2irdo" path="res://Assets/Props/Prop_Crate4.gltf" id="3_cuawo"]
+[ext_resource type="PackedScene" uid="uid://dkr6kev3ig5w7" path="res://Assets/Columns/Column_Pipes.gltf" id="4_luvb1"]
+[ext_resource type="PackedScene" uid="uid://cpukabfddikar" path="res://Assets/Props/Prop_Cable_3.gltf" id="5_0mddh"]
+[ext_resource type="PackedScene" uid="uid://cn4jylxs28m4q" path="res://Assets/Props/Prop_Cable_1.gltf" id="6_myq56"]
+[ext_resource type="PackedScene" uid="uid://1cmndjs4ob1y" path="res://Assets/Props/Prop_Barrel_Large.gltf" id="7_5mumi"]
+[ext_resource type="PackedScene" path="res://Scenes/npc_engineer.tscn" id="9_luvb1"]
+[ext_resource type="PackedScene" path="res://Scenes/npc_commander.tscn" id="10_0mddh"]
+
+[sub_resource type="Environment" id="Environment_5ajj3"]
+background_mode = 1
+ambient_light_source = 2
+ambient_light_color = Color(0.2520276, 0.25202766, 0.25202763, 1)
+
+[sub_resource type="NavigationMesh" id="NavigationMesh_1hcmv"]
+vertices = PackedVector3Array(14, 0.49999714, -36, 14, 0.49999714, -34.75, 15.25, 0.49999714, -35.75, 24.75, 0.49999714, -36, 26, 0.49999714, -34.75, 26, 0.49999714, -36, 19.25, 0.49999714, -20, 20.75, 0.49999714, -20, 21.25, 0.49999714, -21, 18.75, 0.49999714, -21, 25.5, 0.49999714, -20.5, 25.25, 0.49999714, -33, 24, 0.49999714, -34.75, 23, 0.49999714, -35.25, 17, 0.49999714, -35.25, 15.25, 0.49999714, -34, 14.75, 0.49999714, -33, 14.75, 0.49999714, -20.5, 17.75, 5.999997, -19.5, 14.5, 5.999997, -19.5, 17.25, 5.999997, -19, 17.75, 5.999997, -12.25, 17, 5.999997, -12.5, 6.5, 5.999997, -12.25, 7, 5.999997, -12.5, 6.75, 5.999997, -20.5, 6.25, 5.999997, -20.5, 18.5, 0.49999714, -18.5, 18.75, 0.49999714, -13.25, 21.25, 0.49999714, -13.25, 21.25, 0.49999714, -14.75, 33.25, 0.49999714, -13, 32, 0.49999714, -14.75, 31, 0.49999714, -15.25, 30.25, 0.49999714, -12.75, 30.5, 0.49999714, -9.5, 33.25, 0.49999714, -9.25, 22.75, 0.49999714, -13.25, 22.75, 0.49999714, -14.75, 23, 0.49999714, -12.75, 23, 0.49999714, -15.5, 22.5, 5.999997, -19.5, 22.25, 5.999997, -19, 22.25, 5.999997, -16.5, 25.75, 5.999997, -18.75, 25.5, 5.999997, -19.5, 29.5, 5.999997, -16.5, 29.5, 5.999997, -18.75, 5.75, 0.49999714, -8.5, 7.5, 0.49999714, -8.5, 7.5, 0.49999714, -11.25, 5.5, 0.49999714, -11.5, 5.5, 0.49999714, -17.5, -5.25, 0.49999714, -17.5, -5.25, 0.49999714, -7, 5.5, 0.49999714, -6.75, 32.75, 0.49999714, -16, 34, 0.49999714, -14.75, 34, 0.49999714, -16, 18.75, 0.49999714, -11.75, 21.25, 0.49999714, -11, 19, 0.49999714, -8.75, 18.25, 0.49999714, -11.25, 20.75, 0.49999714, -10, 22.25, 5.999997, -11.75, 22.25, 5.999997, -8.5, 29.5, 5.999997, -8.5, 29.5, 5.999997, -11.75, 34.25, 5.999997, -11.5, 34.25, 5.999997, -8.25, 37.5, 5.999997, -8.25, 37.5, 5.999997, -11.5, 35, 0.49999714, -4.75, 35, 0.49999714, -3.25, 36, 0.49999714, -2.75, 36, 0.49999714, -5.25, 38.5, 0.49999714, -11.25, 38.5, 0.49999714, -7.5, 38.75, 0.49999714, -0.25, 49.5, 0.49999714, 3.5, 49.5, 0.49999714, -11.25, 35.75, 0.49999714, -7.25, 35.75, 0.49999714, -0.75, 38.75, 0.49999714, 3.5, 34, 0.49999714, -6.75, 34.5, 0.49999714, -7.25, 33.25, 0.49999714, -7.5, 34, 0.49999714, -5.25, 34, 0.49999714, -2.75, 34, 0.49999714, -1.25, 30.25, 0.49999714, -7.5, 26.75, 0.49999714, -7.5, 26.75, 0.49999714, -0.75, 34.5, 0.49999714, -0.75, 6.5, 5.999997, -7.5, 6.5, 5.999997, 0, 7, 5.999997, -7.25, -0.75, 0.49999714, 0, 0.75, 0.49999714, 0, 1.25, 0.49999714, -1, -1.25, 0.49999714, -1, -5.25, 0.49999714, -0.5, 2.75, 0.49999714, -1, 3, 0.49999714, -0.5, 5.5, 0.49999714, -0.75, 5, 0.49999714, 18, 5, 0.49999714, 17.25, 4.5, 0.49999714, 17, -5, 0.49999714, 18, -1.25, 0.49999714, 1, 4.5, 0.49999714, 10.25, 1.25, 0.49999714, 1, -5, 0.49999714, 0.75, 5, 0.49999714, 10, 5, 0.49999714, 0.75, 26.5, 5.999997, 3.5, 37.5, 5.999997, 3.75, 37.5, 5.999997, 0.5, 26.5, 5.999997, 0.25)
+polygons = [PackedInt32Array(2, 1, 0), PackedInt32Array(5, 4, 3), PackedInt32Array(6, 9, 7), PackedInt32Array(7, 9, 8), PackedInt32Array(8, 11, 10), PackedInt32Array(13, 12, 11), PackedInt32Array(16, 15, 14), PackedInt32Array(13, 11, 14), PackedInt32Array(14, 11, 16), PackedInt32Array(16, 11, 8), PackedInt32Array(16, 8, 9), PackedInt32Array(17, 16, 9), PackedInt32Array(20, 19, 18), PackedInt32Array(22, 20, 21), PackedInt32Array(21, 20, 18), PackedInt32Array(24, 22, 23), PackedInt32Array(23, 22, 21), PackedInt32Array(25, 24, 26), PackedInt32Array(26, 24, 23), PackedInt32Array(6, 7, 27), PackedInt32Array(27, 7, 30), PackedInt32Array(27, 30, 29), PackedInt32Array(27, 29, 28), PackedInt32Array(33, 32, 34), PackedInt32Array(34, 32, 31), PackedInt32Array(34, 31, 35), PackedInt32Array(35, 31, 36), PackedInt32Array(30, 38, 29), PackedInt32Array(29, 38, 37), PackedInt32Array(37, 38, 39), PackedInt32Array(39, 38, 40), PackedInt32Array(39, 40, 34), PackedInt32Array(34, 40, 33), PackedInt32Array(42, 41, 43), PackedInt32Array(43, 41, 45), PackedInt32Array(43, 45, 44), PackedInt32Array(47, 46, 44), PackedInt32Array(44, 46, 43), PackedInt32Array(49, 48, 50), PackedInt32Array(50, 48, 51), PackedInt32Array(52, 51, 53), PackedInt32Array(53, 51, 54), PackedInt32Array(48, 55, 51), PackedInt32Array(51, 55, 54), PackedInt32Array(58, 57, 56), PackedInt32Array(28, 29, 59), PackedInt32Array(59, 29, 60), PackedInt32Array(50, 62, 49), PackedInt32Array(49, 62, 61), PackedInt32Array(59, 60, 62), PackedInt32Array(62, 60, 63), PackedInt32Array(62, 63, 61), PackedInt32Array(67, 66, 64), PackedInt32Array(64, 66, 65), PackedInt32Array(71, 70, 68), PackedInt32Array(68, 70, 69), PackedInt32Array(72, 75, 73), PackedInt32Array(73, 75, 74), PackedInt32Array(77, 76, 78), PackedInt32Array(78, 76, 80), PackedInt32Array(78, 80, 79), PackedInt32Array(75, 81, 77), PackedInt32Array(78, 82, 74), PackedInt32Array(75, 77, 74), PackedInt32Array(74, 77, 78), PackedInt32Array(79, 83, 78), PackedInt32Array(86, 85, 84), PackedInt32Array(73, 88, 72), PackedInt32Array(72, 88, 87), PackedInt32Array(86, 84, 87), PackedInt32Array(88, 89, 90), PackedInt32Array(90, 89, 91), PackedInt32Array(91, 89, 92), PackedInt32Array(36, 86, 35), PackedInt32Array(35, 86, 90), PackedInt32Array(89, 93, 92), PackedInt32Array(87, 88, 86), PackedInt32Array(86, 88, 90), PackedInt32Array(96, 95, 94), PackedInt32Array(97, 100, 98), PackedInt32Array(98, 100, 99), PackedInt32Array(100, 101, 54), PackedInt32Array(103, 102, 104), PackedInt32Array(104, 102, 55), PackedInt32Array(99, 100, 55), PackedInt32Array(55, 100, 54), PackedInt32Array(55, 102, 99), PackedInt32Array(106, 105, 107), PackedInt32Array(107, 105, 108), PackedInt32Array(98, 111, 97), PackedInt32Array(97, 111, 109), PackedInt32Array(109, 111, 110), PackedInt32Array(109, 110, 112), PackedInt32Array(112, 110, 107), PackedInt32Array(112, 107, 108), PackedInt32Array(113, 110, 114), PackedInt32Array(114, 110, 111), PackedInt32Array(118, 117, 115), PackedInt32Array(115, 117, 116)]
+geometry_parsed_geometry_type = 1
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0mddh"]
+size = Vector3(3, 2, 1)
+
+[node name="Spaceship" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_5ajj3")
+
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="."]
+navigation_mesh = SubResource("NavigationMesh_1hcmv")
+
+[node name="DormRoom" parent="NavigationRegion3D" instance=ExtResource("1_5ajj3")]
+
+[node name="MainHallway" parent="NavigationRegion3D" instance=ExtResource("2_qkqkj")]
+
+[node name="Furniture" type="Node3D" parent="NavigationRegion3D/MainHallway/NavigationRegion3D" index="77"]
+
+[node name="Prop_Crate42" parent="NavigationRegion3D/MainHallway/NavigationRegion3D" index="78" instance=ExtResource("3_cuawo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 1, -5)
+
+[node name="Column_Pipes2" parent="NavigationRegion3D/MainHallway/NavigationRegion3D" index="79" instance=ExtResource("4_luvb1")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -5, 1, -5)
+
+[node name="Prop_Cable_32" parent="NavigationRegion3D/MainHallway/NavigationRegion3D" index="80" instance=ExtResource("5_0mddh")]
+transform = Transform3D(0.86602545, 0, -0.50000006, 0, 1, 0, 0.50000006, 0, 0.86602545, -5, 0, -3)
+
+[node name="Prop_Cable_12" parent="NavigationRegion3D/MainHallway/NavigationRegion3D" index="81" instance=ExtResource("6_myq56")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -1)
+
+[node name="Prop_Barrel_Large2" parent="NavigationRegion3D/MainHallway/NavigationRegion3D" index="82" instance=ExtResource("7_5mumi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, -7)
+
+[node name="ChairPosition" type="Marker3D" parent="NavigationRegion3D/MainHallway/Furniture/office_chair_black2" index="1"]
+transform = Transform3D(-0.8987941, 0, -0.43837106, 0, 1, 0, 0.43837106, 0, -0.8987941, -0.043, 0, -0.295)
+
+[node name="Player" parent="." instance=ExtResource("3_1hcmv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32, 0, -7)
+
+[node name="NPC_Engineer" parent="." instance=ExtResource("9_luvb1")]
+transform = Transform3D(0.258819, 0, -0.96592593, 0, 1, 0, 0.96592593, 0, 0.258819, -4, 0, -3)
+
+[node name="npc_commander" parent="." instance=ExtResource("10_0mddh")]
+transform = Transform3D(-0.6547408, 0, -0.7558535, 0, 1, 0, 0.7558535, 0, -0.6547408, 24.37, 0, -22.89)
+
+[node name="CommanderRoomTrigger" type="Area3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 0, -20)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CommanderRoomTrigger"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+shape = SubResource("BoxShape3D_0mddh")
+
+[connection signal="body_entered" from="CommanderRoomTrigger" to="npc_commander" method="_on_commander_room_trigger_body_entered"]
+
+[editable path="NavigationRegion3D/DormRoom"]
+[editable path="NavigationRegion3D/DormRoom/Enviroment/NavigationRegion3D/Platform_DarkPlates2"]
+[editable path="NavigationRegion3D/DormRoom/Enviroment/NavigationRegion3D/ShortWall_Band2_Straight4"]
+[editable path="NavigationRegion3D/DormRoom/Enviroment/NavigationRegion3D/ShortWall_Band2_Straight6"]
+[editable path="NavigationRegion3D/DormRoom/Enviroment/NavigationRegion3D/ShortWall_Band2_Straight15"]
+[editable path="NavigationRegion3D/DormRoom/Enviroment/NavigationRegion3D/Door_Frame_SquareTall2"]
+[editable path="NavigationRegion3D/MainHallway"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/Door_Frame_Square2"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_AccentStrip_Corner_Inner2"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_AccentStrip_Corner_Inner4"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_AccentStrip_Corner_Inner6"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_AccentStrip_Corner_Inner7"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_AccentStrip_Corner_Inner10"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_AccentStrip_Corner_Inner3"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_AccentStrip_Corner_Inner5"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_AccentStrip_Corner_Inner8"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_AccentStrip_Corner_Inner9"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_AccentStrip_Corner_Inner11"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Band2_Straight10"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Band2_Straight41"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_DarkMetal2_Straight2"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_DarkMetal2_Straight8"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Band2_Corner_Outer2"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Band2_Corner_Outer3"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Band2_Straight13"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Band2_Straight16"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Band2_Straight19"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Band2_Straight33"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Band2_Straight34"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Band2_Straight22"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Band2_Straight23"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Triangles_Straight2"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Triangles_Straight35"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Triangles_Straight15"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Triangles_Straight16"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Triangles_Corner_Outer2"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/Door_Frame_A2"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Metal2_Corner_Inner2"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Metal2_Corner_Inner3"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Triangles_Corner_Outer3"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/Door_Frame_SquareTall2"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Simple2_Straight2"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Simple2_Straight3"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Simple2_Straight4"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Simple2_Straight5"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Simple2_Straight6"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Simple2_Straight7"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Simple2_Straight8"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Simple2_Straight9"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Simple2_Straight10"]
+[editable path="NavigationRegion3D/MainHallway/NavigationRegion3D/ShortWall_Simple2_Straight11"]
+[editable path="NavigationRegion3D/MainHallway/Furniture/Prop_Desk_Small2"]
+[editable path="NavigationRegion3D/MainHallway/Furniture/Prop_Desk_Medium2"]
+[editable path="NavigationRegion3D/MainHallway/Furniture/Prop_Rail_38"]
+[editable path="NavigationRegion3D/MainHallway/Furniture/Prop_PipeHolder2"]
+[editable path="NavigationRegion3D/MainHallway/Furniture/Prop_Crate42"]
+[editable path="NavigationRegion3D/MainHallway/Furniture/Prop_Crate_Tarp2"]
+[editable path="NavigationRegion3D/MainHallway/Furniture/Prop_Crate_Large2"]

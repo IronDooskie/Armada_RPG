@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://d0i6yl7r2abp8"
+path="res://.godot/imported/nb_patrol.obj-f11372f52c880470449ba0883c4eaeaa.mesh"
+
+[deps]
+
+files=["res://.godot/imported/nb_patrol.obj-f11372f52c880470449ba0883c4eaeaa.mesh"]
+
+source_file="res://Assets/Characters/psx/PSX_Characters_Sampler/models/nb_patrol/nb_patrol.obj"
+dest_files=["res://.godot/imported/nb_patrol.obj-f11372f52c880470449ba0883c4eaeaa.mesh", "res://.godot/imported/nb_patrol.obj-f11372f52c880470449ba0883c4eaeaa.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

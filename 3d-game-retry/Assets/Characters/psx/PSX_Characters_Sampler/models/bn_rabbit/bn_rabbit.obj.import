@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://8oh6w4yqkvdo"
+path="res://.godot/imported/bn_rabbit.obj-eb950b79553a3a213b11407e3801f3aa.mesh"
+
+[deps]
+
+files=["res://.godot/imported/bn_rabbit.obj-eb950b79553a3a213b11407e3801f3aa.mesh"]
+
+source_file="res://Assets/Characters/psx/PSX_Characters_Sampler/models/bn_rabbit/bn_rabbit.obj"
+dest_files=["res://.godot/imported/bn_rabbit.obj-eb950b79553a3a213b11407e3801f3aa.mesh", "res://.godot/imported/bn_rabbit.obj-eb950b79553a3a213b11407e3801f3aa.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

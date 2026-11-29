@@ -1,0 +1,46 @@
+[gd_scene load_steps=3 format=3 uid="uid://3i8sw5aedmd1"]
+
+[ext_resource type="PackedScene" uid="uid://gygkatrdr4qy" path="res://Scenes/spaceship.tscn" id="1_pcnj6"]
+[ext_resource type="PackedScene" uid="uid://bd6eis5d7bfpt" path="res://Scenes/hud.tscn" id="2_p428j"]
+
+[node name="GameInterface" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="SubViewportContainer" type="SubViewportContainer" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+stretch = true
+
+[node name="SubViewport" type="SubViewport" parent="HBoxContainer/SubViewportContainer"]
+handle_input_locally = false
+size = Vector2i(2, 2)
+render_target_update_mode = 4
+
+[node name="Spaceship" parent="HBoxContainer/SubViewportContainer/SubViewport" instance=ExtResource("1_pcnj6")]
+
+[node name="HUD" parent="HBoxContainer" instance=ExtResource("2_p428j")]
+custom_minimum_size = Vector2(320, 641)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Sidebar" parent="HBoxContainer/HUD" index="0"]
+anchors_preset = 15
+anchor_left = 0.0
+offset_left = 0.0
+offset_bottom = 0.0
+grow_horizontal = 2
+
+[editable path="HBoxContainer/HUD"]

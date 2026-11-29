@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://q4yrpf2jyisq"
+path="res://.godot/imported/ds_engineer.obj-e941aa55f658b10505f2ef33a61d1334.mesh"
+
+[deps]
+
+files=["res://.godot/imported/ds_engineer.obj-e941aa55f658b10505f2ef33a61d1334.mesh"]
+
+source_file="res://Assets/Characters/psx/PSX_Characters_Sampler/models/ds_engineer/ds_engineer.obj"
+dest_files=["res://.godot/imported/ds_engineer.obj-e941aa55f658b10505f2ef33a61d1334.mesh", "res://.godot/imported/ds_engineer.obj-e941aa55f658b10505f2ef33a61d1334.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

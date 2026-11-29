@@ -1,0 +1,76 @@
+[gd_scene load_steps=4 format=3 uid="uid://xy6dfokfrkka"]
+
+[ext_resource type="PackedScene" uid="uid://77e7252ukqtn" path="res://Assets/Characters/psx/PSX_Characters_Sampler/models/ds_engineer/ds_engineer_skin0.glb" id="1_epkle"]
+[ext_resource type="Script" uid="uid://bb5oaio443o13" path="res://Scripts/npc_engineer.gd" id="1_fgco2"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_epkle"]
+
+[node name="NPC_Engineer" type="CharacterBody3D" groups=["interactable", "radar_target"]]
+script = ExtResource("1_fgco2")
+
+[node name="ds_engineer_skin0" parent="." instance=ExtResource("1_epkle")]
+
+[node name="Skeleton3D" parent="ds_engineer_skin0/ds_engineer_rig" index="0"]
+bones/1/position = Vector3(3.1086245e-15, 0.05010003, 0.9167)
+bones/1/rotation = Quaternion(0.7904686, 3.650802e-08, 4.7115595e-08, 0.61250275)
+bones/3/rotation = Quaternion(-0.077279896, -1.0531461e-07, -1.3633027e-08, 0.99700946)
+bones/4/rotation = Quaternion(-0.00026863068, 2.9589094e-08, -2.6954595e-11, 1)
+bones/5/rotation = Quaternion(0.11098597, -4.880529e-09, 1.3878556e-08, 0.993822)
+bones/6/rotation = Quaternion(-0.07867406, 1.4970553e-08, -1.0633158e-08, 0.9969004)
+bones/7/rotation = Quaternion(-0.6040205, -0.3451029, -0.35671774, 0.6235509)
+bones/8/rotation = Quaternion(0.18026975, 0.68385, -0.17983657, 0.6837477)
+bones/9/rotation = Quaternion(0.017182184, -2.0447716e-05, 6.5909575e-07, 0.9998525)
+bones/10/rotation = Quaternion(-0.008619685, 1.9942636e-08, 2.1991283e-08, 0.99996287)
+bones/11/rotation = Quaternion(2.1967979e-07, 0.70710933, -2.2735541e-07, 0.7071042)
+bones/12/rotation = Quaternion(-2.9064464e-16, -1.6328488e-07, -7.4505744e-09, 1)
+bones/13/rotation = Quaternion(3.1672005e-14, 1.11712695e-13, -1.0933696e-15, 1)
+bones/14/rotation = Quaternion(-0.016702196, 0.70691204, -0.016702771, 0.706907)
+bones/15/rotation = Quaternion(-9.4712345e-09, -1.6368979e-07, 0.0015136142, 0.99999887)
+bones/16/rotation = Quaternion(7.6524005e-09, -2.5206124e-11, -0.0011297426, 0.99999934)
+bones/17/rotation = Quaternion(-0.02370581, 0.7067119, -0.023706432, 0.7067067)
+bones/18/rotation = Quaternion(5.008513e-09, -1.6409925e-07, -0.0008342941, 0.99999964)
+bones/19/rotation = Quaternion(-4.128168e-09, 1.664266e-11, 0.0006095433, 0.9999998)
+bones/20/rotation = Quaternion(-0.012588433, 0.7069973, -0.012588985, 0.70699215)
+bones/21/rotation = Quaternion(4.8314597e-10, -1.6368853e-07, 1.2187287e-05, 1)
+bones/22/rotation = Quaternion(7.228911e-09, -2.1446787e-11, -0.0010671668, 0.9999994)
+bones/23/rotation = Quaternion(0.24741355, 0.94579434, 0.20344116, 0.05358443)
+bones/24/rotation = Quaternion(-0.00013597682, -7.4000556e-05, 4.813247e-05, 1)
+bones/25/rotation = Quaternion(0.00024785293, 8.092581e-05, -0.0005362922, 0.9999998)
+bones/26/rotation = Quaternion(-0.60402054, 0.34510282, 0.35671768, 0.62355095)
+bones/27/rotation = Quaternion(0.18026981, -0.68385005, 0.17983654, 0.68374765)
+bones/28/rotation = Quaternion(0.017182251, 2.0687019e-05, -4.973523e-07, 0.9998525)
+bones/29/rotation = Quaternion(-0.008619737, -6.166503e-08, -2.4097866e-07, 0.99996287)
+bones/30/rotation = Quaternion(3.2526717e-07, -0.70710933, 2.4097722e-07, 0.7071042)
+bones/31/rotation = Quaternion(-3.2099855e-14, 1.6511046e-07, -1.2780299e-09, 1)
+bones/32/rotation = Quaternion(-4.983722e-17, -3.3606142e-13, -1.9135347e-13, 1)
+bones/33/rotation = Quaternion(-0.016702099, -0.7069121, 0.016702797, 0.7069069)
+bones/34/rotation = Quaternion(-1.044066e-08, 1.6571657e-07, -0.0015136179, 0.99999887)
+bones/35/rotation = Quaternion(7.677517e-09, 3.3114886e-11, 0.0011296914, 0.99999934)
+bones/36/rotation = Quaternion(-0.02370566, -0.70671195, 0.023706337, 0.70670664)
+bones/37/rotation = Quaternion(4.7490722e-09, 1.6567532e-07, 0.0008342531, 0.99999964)
+bones/38/rotation = Quaternion(-4.141495e-09, -1.9904682e-11, -0.0006094148, 0.9999998)
+bones/39/rotation = Quaternion(-0.012588368, -0.7069972, 0.012589004, 0.7069922)
+bones/40/rotation = Quaternion(2.2607265e-10, 1.6517902e-07, -1.2258068e-05, 1)
+bones/41/rotation = Quaternion(6.998839e-09, 3.2309235e-11, 0.0010671277, 0.9999994)
+bones/42/rotation = Quaternion(-0.24741276, 0.94579446, 0.20344163, -0.053584713)
+bones/43/rotation = Quaternion(-0.00013558008, 7.4147116e-05, -4.8248276e-05, 1)
+bones/44/rotation = Quaternion(0.00024800753, -8.1097045e-05, 0.0005352781, 0.9999998)
+bones/45/rotation = Quaternion(0.9924843, -9.544946e-09, 7.468291e-08, 0.12237252)
+bones/46/rotation = Quaternion(0.03658961, -0.00013118843, -4.8013794e-06, 0.9993304)
+bones/47/rotation = Quaternion(-0.5290731, -0.0003280915, 0.0003434501, 0.8485761)
+bones/48/rotation = Quaternion(-0.00013714461, 0.9643068, -0.26478747, -0.000499542)
+bones/49/rotation = Quaternion(0.9924843, 4.484992e-09, 1.12425255e-07, 0.12237251)
+bones/50/rotation = Quaternion(0.036589615, -0.00013122718, -4.7996327e-06, 0.9993304)
+bones/51/rotation = Quaternion(-0.52907306, -0.00032809595, 0.0003434578, 0.8485762)
+bones/52/rotation = Quaternion(-0.00013714463, 0.96430665, -0.26478758, -0.0004995419)
+
+[node name="AnimationPlayer" parent="ds_engineer_skin0" index="1"]
+autoplay = "Idle"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, 0, 1, 0)
+shape = SubResource("CapsuleShape3D_epkle")
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="."]
+
+[editable path="ds_engineer_skin0"]

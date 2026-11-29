@@ -1,0 +1,393 @@
+[gd_scene load_steps=6 format=3 uid="uid://rwof4ef76v5q"]
+
+[ext_resource type="Script" uid="uid://cwpcqgrq7orvo" path="res://Scripts/radar_graphics.gd" id="1_e0onf"]
+[ext_resource type="Script" uid="uid://qpmkb2xtxmnt" path="res://Scripts/hud.gd" id="1_fccik"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fccik"]
+bg_color = Color(0.09019608, 0.14509805, 0.12156863, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.32156864, 0.49019608, 0.34509805, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bjfho"]
+bg_color = Color(0.043137256, 0.09019608, 0.07058824, 1)
+corner_radius_top_left = 82
+corner_radius_top_right = 82
+corner_radius_bottom_right = 82
+corner_radius_bottom_left = 82
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6fbih"]
+bg_color = Color(0.1882353, 0.20392157, 0.22745098, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.39607844, 0.41960785, 0.4392157, 1)
+
+[node name="HUD" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1.0
+offset_bottom = 13.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_fccik")
+
+[node name="Sidebar" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -320.0
+offset_bottom = -16.0
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="SidebarContents" type="VBoxContainer" parent="Sidebar"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MinimapPanel" type="PanelContainer" parent="Sidebar/SidebarContents"]
+custom_minimum_size = Vector2(300, 220)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_fccik")
+
+[node name="MinimapContents" type="VBoxContainer" parent="Sidebar/SidebarContents/MinimapPanel"]
+custom_minimum_size = Vector2(0, 220)
+layout_mode = 2
+
+[node name="RadarTitle" type="Label" parent="Sidebar/SidebarContents/MinimapPanel/MinimapContents"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.4392157, 0.8352941, 0.54509807, 1)
+theme_override_font_sizes/font_size = 14
+text = "TACTICAL RADAR"
+horizontal_alignment = 1
+
+[node name="RadarCenter" type="CenterContainer" parent="Sidebar/SidebarContents/MinimapPanel/MinimapContents"]
+layout_mode = 2
+
+[node name="RadarDisplay" type="Panel" parent="Sidebar/SidebarContents/MinimapPanel/MinimapContents/RadarCenter"]
+custom_minimum_size = Vector2(260, 180)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_bjfho")
+
+[node name="RadarGraphics" type="Control" parent="Sidebar/SidebarContents/MinimapPanel/MinimapContents/RadarCenter/RadarDisplay"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_e0onf")
+
+[node name="InventoryPanel" type="PanelContainer" parent="Sidebar/SidebarContents"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="InventoryContents" type="VBoxContainer" parent="Sidebar/SidebarContents/InventoryPanel"]
+layout_mode = 2
+
+[node name="InventoryTitle" type="Label" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.8392157, 0.6784314, 0.3764706, 1)
+theme_override_font_sizes/font_size = 18
+text = "INVENTORY"
+horizontal_alignment = 1
+
+[node name="CenterContainer" type="CenterContainer" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents"]
+layout_mode = 2
+
+[node name="InventoryGrid" type="GridContainer" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer"]
+layout_mode = 2
+theme_override_constants/h_separation = 6
+theme_override_constants/v_separation = 6
+columns = 4
+
+[node name="InventorySlot1" type="Panel" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/InventoryGrid"]
+custom_minimum_size = Vector2(52, 52)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_6fbih")
+
+[node name="InventorySlot2" type="Panel" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/InventoryGrid"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_6fbih")
+
+[node name="InventorySlot3" type="Panel" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/InventoryGrid"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_6fbih")
+
+[node name="InventorySlot4" type="Panel" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/InventoryGrid"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_6fbih")
+
+[node name="InventorySlot5" type="Panel" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/InventoryGrid"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_6fbih")
+
+[node name="InventorySlot6" type="Panel" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/InventoryGrid"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_6fbih")
+
+[node name="InventorySlot7" type="Panel" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/InventoryGrid"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_6fbih")
+
+[node name="InventorySlot8" type="Panel" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/InventoryGrid"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_6fbih")
+
+[node name="InventorySlot9" type="Panel" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/InventoryGrid"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_6fbih")
+
+[node name="InventorySlot10" type="Panel" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/InventoryGrid"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_6fbih")
+
+[node name="InventorySlot11" type="Panel" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/InventoryGrid"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_6fbih")
+
+[node name="InventorySlot12" type="Panel" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/InventoryGrid"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_6fbih")
+
+[node name="InventorySlot13" type="Panel" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/InventoryGrid"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_6fbih")
+
+[node name="InventorySlot14" type="Panel" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/InventoryGrid"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_6fbih")
+
+[node name="InventorySlot15" type="Panel" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/InventoryGrid"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_6fbih")
+
+[node name="InventorySlot16" type="Panel" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/InventoryGrid"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_6fbih")
+
+[node name="InventorySlot17" type="Panel" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/InventoryGrid"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_6fbih")
+
+[node name="InventorySlot18" type="Panel" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/InventoryGrid"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_6fbih")
+
+[node name="InventorySlot19" type="Panel" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/InventoryGrid"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_6fbih")
+
+[node name="InventorySlot20" type="Panel" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/InventoryGrid"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_6fbih")
+
+[node name="GearPanel" type="PanelContainer" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer"]
+visible = false
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="GearGrid" type="GridContainer" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/GearPanel"]
+layout_mode = 2
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 8
+columns = 3
+
+[node name="EmptySlot1" type="Control" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/GearPanel/GearGrid"]
+custom_minimum_size = Vector2(78, 52)
+layout_mode = 2
+
+[node name="HeadSlot" type="Panel" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/GearPanel/GearGrid"]
+custom_minimum_size = Vector2(78, 52)
+layout_mode = 2
+
+[node name="SlotLabel" type="Label" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/GearPanel/GearGrid/HeadSlot"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Head"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EmptySlot2" type="Control" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/GearPanel/GearGrid"]
+custom_minimum_size = Vector2(78, 52)
+layout_mode = 2
+
+[node name="MainHandSlot" type="Panel" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/GearPanel/GearGrid"]
+custom_minimum_size = Vector2(90, 52)
+layout_mode = 2
+
+[node name="SlotLabel" type="Label" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/GearPanel/GearGrid/MainHandSlot"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Primary"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ItemIcon" type="TextureRect" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/GearPanel/GearGrid/MainHandSlot"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="BodySlot" type="Panel" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/GearPanel/GearGrid"]
+custom_minimum_size = Vector2(78, 52)
+layout_mode = 2
+
+[node name="SlotLabel" type="Label" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/GearPanel/GearGrid/BodySlot"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Body"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ItemIcon" type="TextureRect" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/GearPanel/GearGrid/BodySlot"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="SideArmSlot" type="Panel" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/GearPanel/GearGrid"]
+custom_minimum_size = Vector2(78, 52)
+layout_mode = 2
+
+[node name="SlotLabel" type="Label" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/GearPanel/GearGrid/SideArmSlot"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Sidearm"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EmptySlot3" type="Control" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/GearPanel/GearGrid"]
+custom_minimum_size = Vector2(78, 52)
+layout_mode = 2
+
+[node name="LegSlot" type="Panel" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/GearPanel/GearGrid"]
+custom_minimum_size = Vector2(78, 52)
+layout_mode = 2
+
+[node name="SlotLabel" type="Label" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/GearPanel/GearGrid/LegSlot"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Legs"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EmptySlot4" type="Control" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/GearPanel/GearGrid"]
+custom_minimum_size = Vector2(78, 52)
+layout_mode = 2
+
+[node name="EmptySlot5" type="Control" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/GearPanel/GearGrid"]
+custom_minimum_size = Vector2(78, 52)
+layout_mode = 2
+
+[node name="BootSlot" type="Panel" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/GearPanel/GearGrid"]
+custom_minimum_size = Vector2(90, 52)
+layout_mode = 2
+
+[node name="SlotLabel" type="Label" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/GearPanel/GearGrid/BootSlot"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Boots"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EmptySlot6" type="Control" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/CenterContainer/GearPanel/GearGrid"]
+custom_minimum_size = Vector2(78, 52)
+layout_mode = 2
+
+[node name="TabSpacer" type="Control" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="TabButtons" type="HBoxContainer" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents"]
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="InventoryTab" type="Button" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/TabButtons"]
+layout_mode = 2
+text = "Inventory"
+
+[node name="GearTab" type="Button" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/TabButtons"]
+layout_mode = 2
+text = "Gear"
+
+[node name="SkillsTab" type="Button" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/TabButtons"]
+layout_mode = 2
+text = "Skills"
+
+[node name="CommsTab" type="Button" parent="Sidebar/SidebarContents/InventoryPanel/InventoryContents/TabButtons"]
+layout_mode = 2
+text = "Comms"
+
+[node name="ItemContextMenu" type="PopupMenu" parent="."]
+oversampling_override = 1.0
