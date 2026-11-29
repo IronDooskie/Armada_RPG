@@ -1,8 +1,8 @@
 extends Node
 ## GameState is an "autoload" (also called a singleton).
 ## Godot creates this node ONCE when the game starts and never deletes it,
-## even when you change scenes. That makes it the place to store anything
-## that should survive a trip from the ship down to Earth and back.
+## even when you change levels. It stores everything that should survive
+## a trip from the ship down to Earth and back, and it handles level changes.
 
 # Sent out whenever the inventory or equipment changes,
 # so the HUD and the player's weapon model can update.
@@ -10,10 +10,23 @@ signal inventory_changed
 
 const INVENTORY_SIZE = 20
 
-# Where levels (the ship, Earth maps...) get loaded inside game_interface.tscn.
+# Where levels get loaded inside game_interface.tscn.
 const LEVEL_VIEWPORT_PATH = "HBoxContainer/SubViewportContainer/SubViewport"
 
-var debug_frame_counter := 0
+# Every level the game can travel to. Add Earth maps here later, e.g.
+#   "ruined_city": "res://Scenes/Earth/ruined_city.tscn",
+const LEVELS = {
+	"ship": "res://Scenes/Enviroments/spaceship.tscn",
+}
+
+# The levels above, loaded into memory once when the game starts.
+# Keeping them loaded means Godot never throws away the textures, models
+# and shaders when a level is deleted, so it never has to rebuild them all
+# (which can take a long time and makes the game look frozen).
+var _loaded_levels: Dictionary = {}
+
+# True while a level change is happening, so it can't be triggered twice.
+var is_changing_level := false
 
 # --- Player gear ---
 var inventory: Array[ItemData] = []
@@ -34,120 +47,57 @@ func _ready() -> void:
 		if slot != ItemData.EquipmentSlot.NONE:
 			equipment[slot] = null
 
+	# Load every level once and keep it in memory.
+	for level_name in LEVELS:
+		_loaded_levels[level_name] = load(LEVELS[level_name])
+
 	print("GameState loaded!")
 
 
-
-	# --- DEBUG: hunting down the F9 freeze. We'll delete this afterwards. ---
-# Any node in this list gets removed from the level just before it loads.
-# --- DEBUG: hunting down the F9 freeze. We'll delete this afterwards. ---
-# Any node in this list gets removed from the level just before it loads.
-var debug_remove: Array[String] = []
-
-var debug_disable_navigation := false
-var debug_load_empty := false
-
-# Swaps the 3D world (e.g. the Spaceship for an Earth map).
+# Swaps the 3D world, e.g. GameState.change_level("ship").
 # The HUD, radar and combat UI stay where they are. Only the level changes.
-func change_level(scene_path: String) -> void:
-	print("F9 TEST 1: Starting reload")
+func change_level(level_name: String) -> void:
+	if is_changing_level:
+		return
 
+	if not _loaded_levels.has(level_name):
+		push_error("change_level: there's no level called '" + level_name + "'. Add it to LEVELS in game_state.gd.")
+		return
+
+	is_changing_level = true
+	var start_time := Time.get_ticks_msec()
 	var viewport = get_tree().current_scene.get_node(LEVEL_VIEWPORT_PATH)
-	print("F9 TEST 2: Found viewport")
 
 	# 1. Take the old level out of the game and delete it.
 	for old_level in viewport.get_children():
-		print("F9 TEST 3: Removing old level: ", old_level.name)
 		viewport.remove_child(old_level)
 		old_level.queue_free()
 
-	print("F9 TEST 4: Old level removed")
-
-	# 2. Wait a few physics frames.
-	for i in range(3):
-		await get_tree().physics_frame
-		print("F9 TEST 5: Physics frame ", i + 1)
-
-	# 3. Load the new level.
-	print("F9 TEST 6: Loading scene")
-	var new_level = load(scene_path).instantiate()
-	print("F9 TEST 7: Scene instantiated")
-
-	# DEBUG: strip out the nodes listed in debug_remove.
-	for node_name in debug_remove:
-		var node = new_level.find_child(node_name, true, false)
-		if node:
-			node.get_parent().remove_child(node)
-			node.free()
-			print("DEBUG removed: ", node_name)
-
-		# DEBUG: switch off navigation.
-	if debug_disable_navigation:
-		for region in new_level.find_children("*", "NavigationRegion3D", true, false):
-			region.enabled = false
-			region.navigation_mesh = null
-			print("DEBUG disabled navigation on: ", region.name)
-
-	# 4. Put the new level in the viewport.
-	var new_player = new_level.find_child("Player", true, false)
-
-	if new_player:
-		print("RELOAD TEST: Player found in new scene")
-	else:
-		print("RELOAD TEST: NO PLAYER FOUND IN NEW SCENE")
-
-	new_level.process_mode = Node.PROCESS_MODE_DISABLED
-	viewport.add_child(new_level)
-	print("TEST: New level added")
-	await get_tree().process_frame
-	print("TEST: First process frame completed")
+	# 2. Give Godot a couple of frames to finish cleaning up.
+	#    (Later, a loading screen or dropship animation can go here.)
 	await get_tree().physics_frame
-	print("TEST: First physics frame completed")
-	print("VIEWPORT INPUT DISABLED: ", viewport.is_input_disabled())
-	print("VIEWPORT HANDLE INPUT LOCALLY: ", viewport.handle_input_locally)
+	await get_tree().physics_frame
 
-	if new_player:
-		print("RELOAD TEST: Player inside tree: ", new_player.is_inside_tree())
-		print("RELOAD TEST: Player processing: ", new_player.is_processing())
-		print("RELOAD TEST: Player physics processing: ", new_player.is_physics_processing())
+	# 3. Create the new level from the copy we already have in memory.
+	var new_level = _loaded_levels[level_name].instantiate()
+	viewport.add_child(new_level)
 
-	print("Loaded level: ", scene_path)
-	print("TREE PAUSED: ", get_tree().paused)
-	print("LEVEL COUNT: ", viewport.get_child_count())
-
-	for child in viewport.get_children():
-		print("LEVEL CHILD: ", child.name)
-
-	var players = get_tree().get_nodes_in_group("player")
-	print("PLAYER GROUP COUNT: ", players.size())
-
-	for player in players:
-		print("PLAYER: ", player.name, " | Inside tree: ", player.is_inside_tree())
+	print("Loaded level '", level_name, "' in ", Time.get_ticks_msec() - start_time, " ms")
+	is_changing_level = false
 
 
-func _input(event: InputEvent) -> void:
-	print("GAMESTATE INPUT: ", event.as_text())
+# Freeze detector: if a single frame takes longer than half a second,
+# say so in the Output panel. Handy for spotting slow loading.
+func _process(delta: float) -> void:
+	if delta > 0.5:
+		print("HITCH: the game was stuck for ", snappedf(delta, 0.1), " seconds")
 
-# TEMPORARY TEST: press F9 to reload the Spaceship level.
-# If everything works, your gear and health will still be there afterwards.
+
+# TEMPORARY TEST: press F9 to reload the ship.
+# Your gear and health should still be there afterwards.
 # We'll delete this once the dropship exists.
 func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventKey and event.pressed and not event.echo:
-		if event.keycode == KEY_F9:
+		if event.keycode == KEY_L:
 			print("Reloading the ship... your gear should still be there!")
-			change_level.call_deferred("res://Scenes/Enviroments/spaceship.tscn")
-
-		# DEBUG: F10 only REMOVES the current level and loads nothing.
-		if event.keycode == KEY_F10:
-			var viewport = get_tree().current_scene.get_node(LEVEL_VIEWPORT_PATH)
-			for old_level in viewport.get_children():
-				viewport.remove_child(old_level)
-				old_level.queue_free()
-			print("DEBUG: level removed, nothing loaded")
-
-func _process(_delta: float) -> void:
-	debug_frame_counter += 1
-
-	if debug_frame_counter >= 60:
-		print("GAME LOOP RUNNING")
-		debug_frame_counter = 0
+			change_level.call_deferred("ship")
